@@ -25,7 +25,7 @@
 "type": "flagship",
 
 "github": "",
-"live": "https://www.bitbuzz.club",
+"live": "https://www.bitbuzz.app",
 
 "featured": true,
 
@@ -144,7 +144,7 @@
 "type": "social-impact",
 
 "github": "",
-"live": "https://www.bitbuzz.club/flag-it",
+"live": "https://www.bitbuzz.app/flag-it",
 
 "featured": true,
 
@@ -240,7 +240,7 @@
 
 "github": "https://github.com/hridhaan-s/flagit-guardian",
 
-"live": "https://www.bitbuzz.club/flag-it",
+"live": "https://www.bitbuzz.app/flag-it",
 
 "featured": true,
 
@@ -296,7 +296,7 @@
 "type": "community",
 
 "github": "",
-"live": "https://www.bitbuzz.club/opportunity-feed",
+"live": "https://www.bitbuzz.app/opportunity",
 
 "featured": true,
 
@@ -570,7 +570,7 @@
 "type": "leadership",
 
 "github": "",
-"live": "https://www.bitbuzz.club/buzz-letter",
+"live": "https://www.bitbuzz.app/Ambassadors",
 
 "featured": true,
 
@@ -1279,7 +1279,7 @@
   "type": "ai",
 
   "github": "",
-  "live": "https://www.bitbuzz.club/chanakya-ai",
+  "live": "https://www.bitbuzz.app",
 
   "featured": true,
 
@@ -1431,7 +1431,7 @@
   "type": "web-app",
 
   "github": "",
-  "live": "https://www.bitbuzz.club/the-vote-master",
+  "live": "https://www.bitbuzz.app/toolbox",
 
   "featured": true,
 
@@ -1546,7 +1546,7 @@
   "type": "web-app",
 
   "github": "",
-  "live": "https://www.bitbuzz.club/weather",
+  "live": "https://www.bitbuzz.app/",
 
   "featured": true,
 
@@ -1601,7 +1601,7 @@
 "type": "community",
 
 "github": "",
-"live": "https://www.bitbuzz.club/the-school-wire-2026",
+"live": "https://www.bitbuzz.app/the-school-wire-2026",
 
 "featured": false,
 
@@ -1713,7 +1713,7 @@
 
 "github": "https://github.com/hridhaan-s/Bitbuzz-Store",
 
-"live": "https://store.bitbuzz.club/",
+"live": "https://store.bitbuzz.app/",
 
 "featured": false,
 
