@@ -29,7 +29,7 @@
 
 "featured": true,
 
-"coverImage": "https://www.hridhaan.me/Screenshot%202026-05-09%20172150.png",
+"coverImage": ""https://cdn.hackclub.com/01a0a171-5c5e-726a-911e-50925c691519/image.png"",
 
 "technologies": [
 "HTML",
@@ -51,21 +51,18 @@
 "bitbuzz"
 ],
 
-"gallery": [
-"https://cdn.hackclub.com/019e8f6d-d6f1-7c09-920b-ad3699495c11/screenshot_2026-06-04_030505.png",
-"https://cdn.hackclub.com/019e8f6d-dd8e-773e-833c-fa755f28c1c2/screenshot_2026-06-04_030516.png",
-"https://cdn.hackclub.com/019e8f6d-dfd3-72de-a23c-7b4dc9e2d9e3/screenshot_2026-06-04_030524.png",
-"https://cdn.hackclub.com/019e8f6d-e1f8-7d63-9bda-c066a1ecbe95/screenshot_2026-06-04_030537.png",
-"https://cdn.hackclub.com/019e8f6d-e456-7355-8802-c23ae113c1ff/screenshot_2026-06-04_030546.png",
-"https://cdn.hackclub.com/019e8f6d-e685-79d1-8a36-4f8bde4e3bf4/screenshot_2026-06-04_030552.png",
-"https://cdn.hackclub.com/019e8f6d-3fcf-76bd-838f-4e49481599d9/screenshot_2026-06-04_030557.png",
-"https://cdn.hackclub.com/019e8f6d-41dd-7c04-b4d2-70d1a62b9dc8/screenshot_2026-06-04_030614.png",
-"https://cdn.hackclub.com/019e8f6d-43ac-75d4-8417-8e2b66e3ce7a/screenshot_2026-06-04_030624.png",
-"https://cdn.hackclub.com/019e8f6d-45b8-7dbb-bb61-8e430b9f2466/screenshot_2026-06-04_030631.png",
-"https://cdn.hackclub.com/019e8f6d-486d-78be-9242-946cceaea221/screenshot_2026-06-04_030641.png",
-"https://cdn.hackclub.com/019e8f6d-4a79-7a52-b8f9-84c1196b65e2/screenshot_2026-06-04_030649.png",
-"https://cdn.hackclub.com/019e8f6d-4c6a-7f96-8feb-7d4c6cdc792a/screenshot_2026-06-04_030659.png"
-]
+ "gallery": [
+    "https://cdn.hackclub.com/01a0a171-5c5e-726a-911e-50925c691519/image.png",
+    "https://cdn.hackclub.com/01a0a171-61d3-7f7c-afce-766e8639f291/image.png",
+    "https://cdn.hackclub.com/01a0a171-65ce-7c24-9972-4e95250f6005/image.png",
+    "https://cdn.hackclub.com/01a0a171-6a37-7a12-b644-de8dd93db7b1/image.png",
+    "https://cdn.hackclub.com/01a0a171-6dca-7d35-9ea2-535539e1ffe0/image.png",
+    "https://cdn.hackclub.com/01a0a171-7164-7158-8149-d0e578adf8df/image.png",
+    "https://cdn.hackclub.com/01a0a171-7587-72b2-9efa-f5a0d05187fa/image.png",
+    "https://cdn.hackclub.com/01a0a171-7909-70e4-9761-91a6478c8397/image.png",
+    "https://cdn.hackclub.com/01a0a171-7cd7-7995-a5d0-4c47e23715dd/image.png",
+    "https://cdn.hackclub.com/01a0a171-8047-7b9a-9e1f-4370ef8b7488/image.png"
+  ]
 }
 ,
   {
