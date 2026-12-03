@@ -116,6 +116,86 @@
   ]
 }
 ,
+    {
+  "id": "hack-yap",
+  "title": "Hack Yap",
+  "slug": "hack-yap",
+
+  "description": "A free, self-hosted team chat app for hackers: channels, threads, calls, screen share, listen-together music, live canvases and no-login huddle rooms in one tab. Built with my friend Aditya and hosted on our own Raspberry Pi server in India.",
+
+  "story": "Hack Yap started because my friends and I were juggling a group chat, a call app and a shared playlist just to build things together at 3am. So Aditya and I built one place for all of it. It has workspaces with channels, private channels, threads and DMs; one-click voice and video calls with screen share, picture-in-picture, reactions and raise hand; and Frequency, a listen-together music player that streams from YouTube, YouTube Music and SoundCloud with synced lyrics. On top of that we added live collaborative canvases, custom badges and channel managers, illustrated character avatars I designed as SVGs, and Huddles: temporary rooms anyone can start from the homepage without an account, which delete themselves 3 hours after everyone leaves. Instead of renting cloud servers, we self-host the whole thing on a Raspberry Pi in India running Docker behind a Cloudflare Tunnel, so every conversation is stored on hardware we own, every connection is encrypted, and calls are never recorded. Every push to GitHub auto-deploys to the Pi. Building it taught me real-time systems with WebSockets and WebRTC, access control, database migrations, self-hosting, privacy-first design, and how to ship fast with a teammate without breaking production.",
+
+  "impact": [
+    "Self-hosted on our own Raspberry Pi server in India, with no third-party cloud storing chats",
+    "All connections encrypted (HTTPS, plus WebRTC DTLS-SRTP for calls); calls are never recorded",
+    "Huddle rooms and everything in them auto-delete 3 hours after everyone leaves",
+    "Users can delete messages, conversations, workspaces or their whole account themselves",
+    "No ads, no tracking, no selling data, with a plain-English privacy policy",
+    "Huddles: anyone can start a call room with chat and music, no login needed",
+    "Listen-together music synced for everyone in a channel, with lyrics",
+    "Multiple people can share screens at once, all shown big side by side",
+    "Live collaborative canvases, threads, private channels, badges and channel managers",
+    "Original SVG character avatars and workspace emblems, with no emoji in the UI",
+    "250 automated tests (180 end-to-end + 70 canvas)",
+    "Auto-deploys from GitHub to the Pi on every push",
+    "Built together with Aditya Singh"
+  ],
+
+  "date": "2026-12-03",
+
+  "status": "active",
+
+  "type": "flagship",
+
+  "github": "https://github.com/hridhaan-s/frequency",
+
+  "live": "",
+
+  "featured": true,
+
+  "coverImage": "https://cdn.hackclub.com/01a23c51-f2b7-7da2-9b03-68f2af7f38bd/00-cover.png",
+
+  "technologies": [
+    "Node.js",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "WebSockets",
+    "WebRTC",
+    "SQLite",
+    "yt-dlp",
+    "Web Push",
+    "Service Workers",
+    "Docker",
+    "Cloudflare Tunnel",
+    "Raspberry Pi",
+    "Self-Hosting"
+  ],
+
+  "tags": [
+    "flagship",
+    "chat",
+    "real-time",
+    "webrtc",
+    "music",
+    "self-hosted",
+    "raspberry-pi",
+    "privacy",
+    "open-source",
+    "hack-club",
+    "collab"
+  ],
+
+  "gallery": [
+    "https://cdn.hackclub.com/01a23c51-f68d-7eb9-b73b-d5b5c0dbc157/01-home.png",
+    "https://cdn.hackclub.com/01a23c51-f8a1-73cb-be67-7abf3e646c7d/02-huddle-join.png",
+    "https://cdn.hackclub.com/01a23c51-fab9-7e93-a96e-1b2c9a80142f/03-chat.png",
+    "https://cdn.hackclub.com/01a23c51-fd02-7bc4-9e8e-46ee84ccf514/04-huddle-room.png",
+    "https://cdn.hackclub.com/01a23c51-ff63-789b-9475-a1bf4ac79052/05-call.png",
+    "https://cdn.hackclub.com/01a23c52-01f9-7a85-b960-12545895f17d/06-canvas.png",
+    "https://cdn.hackclub.com/01a23c52-03dd-74ad-a5b1-1f6dd39171f9/07-privacy.png"
+  ]
+},
 {
 "id": "flag-it",
 "title": "Flag It",
