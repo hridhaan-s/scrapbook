@@ -988,6 +988,7 @@
     "featured": false,
     "coverImage": "https://cdn.hackclub.com/019e8f07-75a7-7d1b-8e7d-1e44318fefec/screenshot_2026-06-04_011610.png",
     "technologies": [],
+    "skills": [],
     "tags": [
       "open-source"
     ],
@@ -1001,7 +1002,10 @@
       "https://cdn.hackclub.com/019e8f10-fa0a-7895-8a8b-bf9e80ae2417/screenshot_2026-06-04_012624.png",
       "https://cdn.hackclub.com/019e8f10-fbcb-764e-9b7f-c4775aad40c6/screenshot_2026-06-04_012639.png"
     ],
-    "skills": []
+    "hackatime": [
+      "YSWS-Catalog"
+    ],
+    "hackatimeSeconds": 26107
   },
   {
     "id": "crchem",
