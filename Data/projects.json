@@ -175,6 +175,7 @@
     "github": "",
     "live": "https://www.bitbuzz.app",
     "featured": true,
+    "pinned": true,
     "coverImage": "https://cdn.hackclub.com/01a0a171-61d3-7f7c-afce-766e8639f291/image.png",
     "technologies": [
       "HTML",
