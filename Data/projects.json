@@ -1,5 +1,39 @@
 [
   {
+    "id": "ai-usage",
+    "title": "AI Usage Tracker",
+    "slug": "ai-usage",
+    "description": "GNOME top-bar extension that tracks your Claude, Codex and Antigravity usage limits in your top bar. Hover it and you get a card with your Claude and Antigravity usage limits, any Claude Code request that's still running, and your recent chats from both.\n\nI made it because I kept running /usage in the middle of work just to see how close I was to the session cap. Now I glance at the top bar instead.",
+    "story": "",
+    "impact": [],
+    "date": "2026-12-05",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/ai-usage",
+    "live": "",
+    "featured": true,
+    "coverImage": "uploads/ai-usage/mxfsfdsj-readme-1.webp",
+    "technologies": [
+      "JavaScript",
+      "CSS"
+    ],
+    "skills": [],
+    "tags": [
+      "ai",
+      "ai-limit",
+      "antigravity",
+      "claude",
+      "claude-code",
+      "cli",
+      "code",
+      "codex"
+    ],
+    "gallery": [
+      "uploads/ai-usage/mxfsfilg-readme-3.webp",
+      "uploads/ai-usage/mxfsfnn2-readme-2.webp"
+    ]
+  },
+  {
     "id": "bitbuzz",
     "title": "BitBuzz",
     "slug": "bitbuzz",
