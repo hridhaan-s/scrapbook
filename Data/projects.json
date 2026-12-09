@@ -3,9 +3,11 @@
     "id": "ai-usage",
     "title": "AI Usage Tracker",
     "slug": "ai-usage",
-    "description": "GNOME top-bar extension that tracks your Claude, Codex and Antigravity usage limits in your top bar. Hover it and you get a card with your Claude and Antigravity usage limits, any Claude Code request that's still running, and your recent chats from both.\n\nI made it because I kept running /usage in the middle of work just to see how close I was to the session cap. Now I glance at the top bar instead.",
-    "story": "",
-    "impact": [],
+    "description": "GNOME top-bar extension that tracks your Claude, Codex and Antigravity usage limits in your top bar.",
+    "story": "This let's me simply track my AI usage by Hovering it and you get a card with your Claude and Antigravity usage limits, any Claude Code and antigravity request that's still running, and your recent chats from both so you can access it faster :)\n\nI made it because I kept running /usage in the middle of work just to see how close I was to the session cap.",
+    "impact": [
+      "Used by me and a lot of my hacker friends and a really good Infra"
+    ],
     "date": "2026-12-05",
     "status": "active",
     "type": "web-app",
@@ -17,7 +19,11 @@
       "JavaScript",
       "CSS"
     ],
-    "skills": [],
+    "skills": [
+      "AI",
+      "linux",
+      "api"
+    ],
     "tags": [
       "ai",
       "ai-limit",
@@ -26,7 +32,8 @@
       "claude-code",
       "cli",
       "code",
-      "codex"
+      "codex",
+      "gnome"
     ],
     "gallery": [
       "uploads/ai-usage/mxfsfilg-readme-3.webp",
