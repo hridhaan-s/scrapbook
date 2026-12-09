@@ -133,7 +133,7 @@ function asset(src) {
   if (ed.uploads.has(src)) return ed.uploads.get(src).url;
   const safe = S.url(src);
   if (!safe) return "";
-  return /^https?:/i.test(safe) ? safe : `../${safe}`;
+  return /^https?:/i.test(safe) ? safe : `/${safe}`;
 }
 
 function known() {
@@ -253,7 +253,7 @@ function renderDash() {
             <span>${S.date(p.date, true)}</span>
             <span class="status s-${S.esc(p.status)}">${S.esc(S.statusLabel(p.status))}</span>
             ${p.hackatimeSeconds ? `<span>⏱ ${fmtSeconds(p.hackatimeSeconds)}</span>` : ""}
-            ${isDraft ? "" : `<a href="../project.html?slug=${encodeURIComponent(p.slug)}" target="_blank" rel="noopener">page ↗</a>`}
+            ${isDraft ? "" : `<a href="/project.html?slug=${encodeURIComponent(p.slug)}" target="_blank" rel="noopener">page ↗</a>`}
           </div>
         </div>
         <div class="row-actions">
