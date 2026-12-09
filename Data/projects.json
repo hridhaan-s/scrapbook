@@ -1,5 +1,32 @@
 [
   {
+    "id": "spy-on-the-gappies",
+    "title": "SpyonHQ",
+    "slug": "spy-on-the-gappies",
+    "description": "A chucklesome project to view how the Hack Club gap yearing fellows spend their budget using the HCB Api :)",
+    "story": "Basically lets Hack Clubber track and see how the gap yearers are doing and runs on HCB API since all gappies have their funds in their HCB orgs.",
+    "impact": [
+      "A internal community fun-tool basically"
+    ],
+    "date": "2026-11-15",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/Spy-on-the-Gappies",
+    "live": "https://spyonthegappies.vercel.app",
+    "featured": false,
+    "coverImage": "uploads/spy-on-the-gappies/mxfu5qd1-live-site.webp",
+    "technologies": [
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
+    "skills": [
+      "api"
+    ],
+    "tags": [],
+    "gallery": []
+  },
+  {
     "id": "twilara-mailbox",
     "title": "Twilara Mailbox",
     "slug": "twilara-mailbox",
