@@ -1,5 +1,32 @@
 [
   {
+    "id": "twilara-mailbox",
+    "title": "Twilara Mailbox",
+    "slug": "twilara-mailbox",
+    "description": "A Temporary Mail Service with Mailbox for a workshop i made this because the participants (School students did not have the access to their mails in side school)",
+    "story": "Let's the user choose a custom username for their mail too, it has a custom cloudflare worker on our twilara.lol domain",
+    "impact": [],
+    "date": "2026-07-08",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/twilara-mailbox",
+    "live": "https://twilara-mailbox.vercel.app",
+    "featured": false,
+    "coverImage": "uploads/twilara-mailbox/mxft9340-pasted.webp",
+    "technologies": [
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
+    "skills": [],
+    "tags": [
+      "DNS"
+    ],
+    "gallery": [
+      "uploads/twilara-mailbox/mxft96bz-live-site.webp"
+    ]
+  },
+  {
     "id": "bulk-certificator",
     "title": "Bulk Certificator",
     "slug": "bulk-certificator",
