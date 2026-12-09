@@ -1,5 +1,32 @@
 [
   {
+    "id": "bulk-certificator",
+    "title": "Bulk Certificator",
+    "slug": "bulk-certificator",
+    "description": "Its a minimal Internal team Infra to generate workshops and other certificates in bulk at once in zip to be printed or sent out as needed.",
+    "story": "This was for making certificates for the workshops and events i hosted it let's me bulk print certificates",
+    "impact": [
+      "Used in for more than 5+ In real life events."
+    ],
+    "date": "2026-08-03",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/Bulk-certificator-",
+    "live": "",
+    "featured": false,
+    "coverImage": "https://user-cdn.hackclub-assets.com/01a18e14-b675-7058-a25c-589a51b50dae/image.png",
+    "technologies": [
+      "HTML",
+      "css",
+      "js"
+    ],
+    "skills": [],
+    "tags": [
+      "community"
+    ],
+    "gallery": []
+  },
+  {
     "id": "mach",
     "title": "Mach",
     "slug": "mach",
