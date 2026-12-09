@@ -1237,7 +1237,7 @@
     "story": "Built in Grade 8 for a school exhibition, Delta was one of my earliest AI-related projects. The goal was to create a simple and engaging chatbot that could interact with users and make learning more fun. Looking back, what makes this project special is that it was created before ChatGPT and modern AI assistants became widely known, making it one of my first experiments with conversational technology.",
     "impact": [
       "Built for a school exhibition",
-      "Created in Grade 8",
+      "Created when i was in around Grade 8",
       "One of my earliest AI-related projects",
       "Built before ChatGPT became mainstream",
       "Introduced students to conversational technology"
@@ -1248,10 +1248,13 @@
     "github": "",
     "live": "https://studio.code.org/projects/applab/eFJQDYa32_soCLlC_LDQqevz9NOZDTksknNr-SSigYs",
     "featured": false,
-    "coverImage": "https://www.hridhaan.me/assets/images/delta-chatbot.png",
+    "coverImage": "https://user-cdn.hackclub-assets.com/019e8f40-f309-7abc-beea-612e3bba95d8/screenshot_2026-06-04_021953.png",
     "technologies": [
       "Code.org App Lab",
       "JavaScript"
+    ],
+    "skills": [
+      "UI Design"
     ],
     "tags": [
       "ai",
@@ -1267,9 +1270,6 @@
       "https://cdn.hackclub.com/019e8f40-f309-7abc-beea-612e3bba95d8/screenshot_2026-06-04_021953.png",
       "https://cdn.hackclub.com/019e8f40-f4de-7e4b-8638-be08651a7137/screenshot_2026-06-04_021957.png",
       "https://cdn.hackclub.com/019e8f40-f6ee-7095-8b4d-9abcfeced683/screenshot_2026-06-04_022008.png"
-    ],
-    "skills": [
-      "UI Design"
     ]
   },
   {
