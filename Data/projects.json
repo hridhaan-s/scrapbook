@@ -129,6 +129,7 @@
     "github": "https://github.com/hridhaan-s/ai-usage",
     "live": "",
     "featured": true,
+    "pinned": true,
     "coverImage": "uploads/ai-usage/mxfsfdsj-readme-1.webp",
     "technologies": [
       "JavaScript",
