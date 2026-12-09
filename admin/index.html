@@ -6,10 +6,10 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
   <title>Admin — The Scrapbook</title>
-  <link rel="icon" type="image/png" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
+  <link rel="icon" type="image/png" href="/assets/memoji.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/admin/admin.css">
   <script src="/shared.js"></script>
@@ -17,10 +17,10 @@
 <body class="admin">
   <div class="page">
     <header class="topbar">
-      <a class="logo" href="/">Hridhaan's Project Scrapbook <span class="admin-badge">admin</span></a>
+      <a class="logo" href="/">Hridhaan Sahay <span class="admin-badge">scrapbook admin</span></a>
       <nav>
         <a href="/" target="_blank" rel="noopener">View site ↗</a>
-        <button type="button" class="linkish" id="signOut" hidden>Sign out</button>
+        <button type="button" class="linkish" id="signOut" hidden>Lock</button>
         <button class="theme-toggle" id="themeToggle" type="button"></button>
       </nav>
     </header>
@@ -29,19 +29,44 @@
       <section class="gate" id="gate" hidden>
         <span class="type">Admin</span>
         <h1>Open the <span>scrapbook</span></h1>
-        <p class="prose-sm">Paste a GitHub token that can edit <code>hridhaan-s/scrapbook</code>. It's stored only in this browser and only ever sent to GitHub.</p>
-        <form id="gateForm" class="gate-form">
-          <input type="password" id="tokenInput" placeholder="github_pat_…" autocomplete="off" spellcheck="false" required aria-label="GitHub token">
-          <button class="btn btn-ink" type="submit">Unlock</button>
+        <p class="prose-sm">This page is for maintenance of this site, fellow hacker :)</p>
+        <p class="prose-sm">Don't worry, I won't save any GitHub PATs entered below. It's just to verify it's me and update the content of this site. Cheers!!!!</p>
+
+        <form id="unlockForm" class="gate-form" hidden>
+          <input type="text" name="username" value="scrapbook-admin" autocomplete="username" hidden>
+          <label class="gate-field">
+            <span>Encrypted login token pw</span>
+            <input type="password" id="unlockPass" autocomplete="current-password" required>
+          </label>
+          <button class="btn btn-ink" type="submit" id="unlockBtn">Unlock</button>
+          <button class="linkish gate-forget" type="button" id="forgetBtn">Forget this device</button>
         </form>
+
+        <form id="setupForm" class="gate-form" hidden>
+          <input type="text" name="username" value="scrapbook-admin" autocomplete="username" hidden>
+          <label class="gate-field" id="tokenField">
+            <span>GitHub token</span>
+            <input type="password" id="tokenInput" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+          </label>
+          <label class="gate-field">
+            <span>Encrypted login token pw</span>
+            <input type="password" id="setupPass" autocomplete="new-password" minlength="12" required>
+          </label>
+          <label class="gate-field">
+            <span>Encrypted login token pw</span>
+            <input type="password" id="setupPass2" aria-label="Confirm password" autocomplete="new-password" minlength="12" required>
+          </label>
+          <button class="btn btn-ink" type="submit" id="setupBtn">Lock it in</button>
+        </form>
+
         <p class="gate-error" id="gateError" role="alert"></p>
-        <details class="gate-help">
+        <details class="gate-help" id="gateHelp">
           <summary>How do I make a token?</summary>
           <ol>
             <li>Go to GitHub → Settings → Developer settings → <b>Fine-grained tokens</b> → Generate new token.</li>
             <li>Repository access: <b>Only select repositories</b> → <code>scrapbook</code>.</li>
             <li>Permissions → Repository → <b>Contents: Read and write</b>. Nothing else.</li>
-            <li>Generate, copy, paste it above.</li>
+            <li>Expiration: 90 days. Generate, copy, paste it above.</li>
           </ol>
         </details>
       </section>
@@ -175,6 +200,15 @@
                 <label class="btn btn-ghost file-btn">Upload images<input type="file" accept="image/png,image/jpeg,image/gif,image/webp,image/avif" multiple id="galleryFiles" hidden></label>
               </div>
               <div class="thumbs" id="galleryThumbs"></div>
+            </div>
+
+            <div class="field">
+              <span>Screenshot ideas <em>from the live site and the README. You can also paste one with Ctrl+V</em></span>
+              <div class="gallery-row">
+                <button type="button" class="btn btn-ghost" id="suggestBtn">Find screenshots</button>
+                <p class="suggest-status" id="suggestStatus" role="status"></p>
+              </div>
+              <div class="suggest-grid" id="suggestGrid"></div>
             </div>
           </div>
 

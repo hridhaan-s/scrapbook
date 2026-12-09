@@ -5,6 +5,10 @@ const BRANCH = "main";
 const PROJECTS_PATH = "Data/projects.json";
 const DRAFTS_PATH = "Data/drafts.json";
 const TOKEN_KEY = "scrapbook-admin-token";
+const VAULT_KEY = "scrapbook-admin-vault";
+const WAIT_KEY = "scrapbook-admin-wait";
+const PBKDF2_ROUNDS = 600000;
+const IDLE_LOCK_MS = 30 * 60 * 1000;
 const FIELD_ORDER = ["id", "title", "slug", "description", "story", "impact", "date", "status", "type", "github", "live", "featured", "coverImage", "technologies", "skills", "tags", "gallery", "hackatime", "hackatimeSeconds"];
 
 const $ = (id) => document.getElementById(id);
@@ -13,7 +17,55 @@ const ui = { tab: "inbox", filter: "" };
 const ed = { entry: null, origSlug: null, source: null, repo: null, lists: {}, hack: new Set(), uploads: new Map(), dirty: false };
 
 let token = "";
-try { token = localStorage.getItem(TOKEN_KEY) || ""; } catch (e) {}
+let legacyToken = "";
+let loaded = false;
+let lastView = "dash";
+try { legacyToken = localStorage.getItem(TOKEN_KEY) || ""; } catch (e) {}
+
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+  del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+};
+
+const b64 = {
+  from: (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))),
+  to: (str) => Uint8Array.from(atob(str), (c) => c.charCodeAt(0)),
+};
+
+async function vaultKey(pass, salt, rounds) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey(
+    { name: "PBKDF2", hash: "SHA-256", salt, iterations: rounds },
+    base,
+    { name: "AES-GCM", length: 256 },
+    false,
+    ["encrypt", "decrypt"]
+  );
+}
+
+async function sealVault(secret, pass) {
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const key = await vaultKey(pass, salt, PBKDF2_ROUNDS);
+  const ct = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(secret));
+  store.set(VAULT_KEY, JSON.stringify({ v: 1, rounds: PBKDF2_ROUNDS, salt: b64.from(salt), iv: b64.from(iv), ct: b64.from(ct) }));
+}
+
+async function openVault(pass) {
+  const vault = JSON.parse(store.get(VAULT_KEY));
+  const key = await vaultKey(pass, b64.to(vault.salt), vault.rounds);
+  const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64.to(vault.iv) }, key, b64.to(vault.ct));
+  return new TextDecoder().decode(pt);
+}
+
+function hasVault() {
+  try { return !!JSON.parse(store.get(VAULT_KEY)).ct; } catch (e) { return false; }
+}
+
+function waitState() {
+  try { return JSON.parse(store.get(WAIT_KEY)) || { fails: 0, until: 0 }; } catch (e) { return { fails: 0, until: 0 }; }
+}
 
 function toast(msg, ms = 2600) {
   const t = $("toast");
@@ -386,8 +438,15 @@ function openEditor(entry, source) {
   renderCover();
   renderGallery();
   renderPreview();
+  sugg.key = "";
+  sugg.seq++;
+  sugg.items.forEach((it) => URL.revokeObjectURL(it.url));
+  sugg.items = [];
+  renderSuggest();
+  $("suggestStatus").textContent = "";
   show("editor");
   f.title.focus();
+  if ((entry.live || entry.github) && !(entry.gallery || []).length) findShots(false);
 }
 
 function renderTokens(el) {
@@ -486,17 +545,12 @@ function collect() {
 
 function renderPreview() {
   const p = collect();
-  const tech = p.technologies || [];
-  $("cardPreview").innerHTML = `
-    <div class="card" style="--tilt:${S.tilt(p.slug || "x")}deg">
-      <span class="tape"></span>
-      <div class="card-img">${p.coverImage ? `<img src="${S.esc(asset(p.coverImage))}" alt="">` : ""}</div>
-      <div class="card-body">
-        <div class="card-meta"><span class="type">${S.esc(S.typeLabel(p.type))}</span><span class="status s-${S.esc(p.status)}">${S.esc(S.statusLabel(p.status))}</span></div>
-        <h3>${S.esc(p.title || "Untitled")}</h3>
-        <p class="desc">${S.esc(S.plain(p.description) || "a short description goes here")}</p>
-        <div class="card-foot"><span>${S.date(p.date)}</span><span class="stack-line">${S.esc(tech.slice(0, 3).join(" · "))}${tech.length > 3 ? ` <i>+${tech.length - 3}</i>` : ""}</span></div>
-      </div>
+    $("cardPreview").innerHTML = `
+    <div class="card project">
+      <span class="project-img">${p.coverImage ? `<img src="${S.esc(asset(p.coverImage))}" alt="">` : ""}</span>
+      <h3>${S.esc(p.title || "Untitled")}</h3>
+      <p class="desc">${S.esc(S.plain(p.description) || "A short description goes here.")}</p>
+      <p class="project-tag"><span><span class="status-dot s-${S.esc(p.status)}"></span>${S.esc(S.typeLabel(p.type))} · ${S.date(p.date)}</span><span class="go">Explore →</span></p>
     </div>`;
 }
 
@@ -614,34 +668,234 @@ function stageFile(file) {
   return path;
 }
 
+const MAX_FETCH = 15 * 1024 * 1024;
+const MAX_EDGE = 1920;
+const FETCHABLE = /^https:\/\/([a-z0-9-]+\.)*(microlink\.io|githubusercontent\.com)\//i;
+const sugg = { key: "", seq: 0, items: [] };
+
+function sniff(b) {
+  const at = (i, str) => [...str].every((c, j) => b[i + j] === c.charCodeAt(0));
+  if (b[0] === 0x89 && at(1, "PNG")) return "image/png";
+  if (b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return "image/jpeg";
+  if (at(0, "GIF8")) return "image/gif";
+  if (at(0, "RIFF") && at(8, "WEBP")) return "image/webp";
+  if (at(4, "ftypavi")) return "image/avif";
+  return null;
+}
+
+async function cleanImage(blob, name) {
+  if (blob.size > MAX_FETCH) throw new Error("That image is too big.");
+  const type = sniff(new Uint8Array(await blob.slice(0, 16).arrayBuffer()));
+  if (!type) throw new Error("Only PNG, JPG, GIF, WebP or AVIF images.");
+  if (type === "image/gif") {
+    if (blob.size > 5 * 1024 * 1024) throw new Error("That GIF is over 5 MB. Try a shorter or smaller one.");
+    const probe = await createImageBitmap(new Blob([blob], { type })).catch(() => null);
+    if (!probe) throw new Error("That doesn't look like a real image.");
+    probe.close();
+    return new File([blob], `${name}.gif`, { type });
+  }
+  const bmp = await createImageBitmap(new Blob([blob], { type })).catch(() => null);
+  if (!bmp) throw new Error("That doesn't look like a real image.");
+  const scale = Math.min(1, MAX_EDGE / bmp.width);
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.round(bmp.width * scale));
+  canvas.height = Math.max(1, Math.round(bmp.height * scale));
+  canvas.getContext("2d").drawImage(bmp, 0, 0, canvas.width, canvas.height);
+  bmp.close();
+  const encode = (t, q) => new Promise((r) => canvas.toBlob(r, t, q));
+  let out = await encode("image/webp", 0.86);
+  if (!out || out.type !== "image/webp") out = await encode("image/png");
+  if (out.size > 5 * 1024 * 1024 && out.type === "image/webp") out = await encode("image/webp", 0.7);
+  if (!out || out.size > 5 * 1024 * 1024) throw new Error("That image is still over 5 MB after shrinking.");
+  return new File([out], `${name}.${IMAGE_TYPES[out.type]}`, { type: out.type });
+}
+
+async function fetchImage(url, name) {
+  if (!FETCHABLE.test(url)) throw new Error("not fetchable");
+  const res = await fetch(url, { credentials: "omit", referrerPolicy: "no-referrer" });
+  if (!res.ok) throw new Error(`${res.status}`);
+  if (+res.headers.get("content-length") > MAX_FETCH) throw new Error("too big");
+  return cleanImage(await res.blob(), name);
+}
+
+function repoFrom(url) {
+  const m = /^https:\/\/github\.com\/([A-Za-z0-9-]+)\/([A-Za-z0-9._-]+?)(?:\.git)?\/?(?:[#?].*)?$/.exec(url || "");
+  return m ? { owner: m[1], repo: m[2] } : null;
+}
+
+function readmeImages(md, base) {
+  const found = [];
+  const add = (src) => {
+    try {
+      let u = new URL(src.trim(), base);
+      const blob = /^\/([^/]+)\/([^/]+)\/(?:blob|raw)\/(.+)$/.exec(u.hostname === "github.com" ? u.pathname : "");
+      if (blob) u = new URL(`https://raw.githubusercontent.com/${blob[1]}/${blob[2]}/${blob[3]}`);
+      u.search = "";
+      u.hash = "";
+      if (u.protocol === "https:" && !/\.svg$/i.test(u.pathname) && !found.includes(u.href)) found.push(u.href);
+    } catch (e) {}
+  };
+  for (const m of md.matchAll(/!\[[^\]]*\]\(\s*<?([^)\s>]+)>?(?:\s+["'][^"']*["'])?\s*\)/g)) add(m[1]);
+  for (const m of md.matchAll(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/gi)) add(m[1]);
+  return found;
+}
+
+async function liveShot(live) {
+  const res = await fetch(`https://api.microlink.io/?url=${encodeURIComponent(live)}&screenshot=true&meta=false`, { credentials: "omit", referrerPolicy: "no-referrer" });
+  if (res.status === 429) throw new Error("The screenshot service is busy. Try again in a bit.");
+  const body = await res.json().catch(() => ({}));
+  const url = body && body.data && body.data.screenshot && body.data.screenshot.url;
+  if (!res.ok || !url) throw new Error("Couldn't screenshot the live site.");
+  return fetchImage(url, "live-site");
+}
+
+async function findShots(force) {
+  const f = $("entryForm").elements;
+  const live = f.live.value.trim();
+  const repo = repoFrom(f.github.value.trim());
+  const key = `${live}|${repo ? repo.owner + "/" + repo.repo : ""}`;
+  if (!force && key === sugg.key) return;
+  sugg.key = key;
+  const seq = ++sugg.seq;
+  sugg.items.forEach((it) => URL.revokeObjectURL(it.url));
+  sugg.items = [];
+  renderSuggest();
+  const status = (t) => { if (seq === sugg.seq) $("suggestStatus").textContent = t; };
+  if (!/^https:\/\//.test(live) && !repo) return status("Add a live link or a GitHub link first.");
+  status("Looking…");
+  const notes = [];
+  const push = (label, file) => {
+    if (seq !== sugg.seq) return;
+    sugg.items.push({ label, file, url: URL.createObjectURL(file), used: false });
+    renderSuggest();
+  };
+  const jobs = [];
+  if (/^https:\/\//.test(live) && S.url(live)) {
+    jobs.push(liveShot(live).then((file) => push("Live site", file)).catch((e) => notes.push(e.message)));
+  }
+  if (repo) {
+    jobs.push((async () => {
+      const readme = await gh_readme(repo);
+      if (!readme) return notes.push("No README found.");
+      const base = readme.download_url.replace(/[^/]*$/, "");
+      const urls = readmeImages(decode(readme.content), base);
+      const ok = urls.filter((u) => FETCHABLE.test(u)).slice(0, 8);
+      if (urls.length > ok.length) notes.push(`${urls.length - ok.length} README image${urls.length - ok.length === 1 ? "" : "s"} live on other sites, so save and paste ${urls.length - ok.length === 1 ? "it" : "them"} if you want ${urls.length - ok.length === 1 ? "it" : "them"}.`);
+      await Promise.all(ok.map((u, i) => fetchImage(u, `readme-${i + 1}`).then((file) => push("README", file)).catch(() => {})));
+    })().catch((e) => notes.push(e.status === 404 ? "No README found." : "Couldn't read the README.")));
+  }
+  await Promise.all(jobs);
+  status(`${sugg.items.length ? `${sugg.items.length} found.` : "Nothing found."} ${notes.join(" ")}`.trim());
+}
+
+async function gh_readme(r) {
+  return gh(`/repos/${r.owner}/${r.repo}/readme`, { allow404: true });
+}
+
+function renderSuggest() {
+  $("suggestGrid").innerHTML = sugg.items
+    .map((it, i) => `<figure class="suggest${it.used ? " used" : ""}"><img src="${it.url}" alt=""><figcaption>${S.esc(it.label)}<div><button type="button" data-pick="cover" data-i="${i}">Cover</button><button type="button" data-pick="gallery" data-i="${i}">+ Gallery</button></div></figcaption></figure>`)
+    .join("");
+}
+
+function useImage(file, where) {
+  const form = $("entryForm").elements;
+  const path = stageFile(file);
+  if (!path) return false;
+  if (where === "cover") {
+    form.coverImage.value = path;
+    renderCover();
+  } else {
+    form.gallery.value = [...galleryList(), path].join("\n");
+    renderGallery();
+  }
+  markDirty();
+  renderPreview();
+  return true;
+}
+
 function bind() {
-  $("gateForm").addEventListener("submit", async (e) => {
+  $("setupForm").addEventListener("submit", async (e) => {
     e.preventDefault();
-    token = $("tokenInput").value.trim();
-    $("gateError").textContent = "";
-    if (!token.startsWith("github_pat_")) {
-      token = "";
-      $("gateError").textContent = "Use a fine-grained token (it starts with github_pat_). Classic tokens can reach every repo you own.";
+    const err = $("gateError");
+    err.textContent = "";
+    const candidate = legacyToken || $("tokenInput").value.trim();
+    const pass = $("setupPass").value;
+    if (!candidate.startsWith("github_pat_")) {
+      err.textContent = "Use a fine-grained token (it starts with github_pat_). Classic tokens can reach every repo you own.";
       return;
     }
+    if (pass.length < 12) {
+      err.textContent = "Make the password at least 12 characters.";
+      return;
+    }
+    if (pass !== $("setupPass2").value) {
+      err.textContent = "The two passwords don't match.";
+      return;
+    }
+    $("setupBtn").disabled = true;
     try {
+      token = candidate;
       const r = await gh(`/repos/${OWNER}/${REPO}`);
-      if (!r.permissions || !r.permissions.push) throw new Error("That token can read the repo but can't write to it. Give it Contents: Read and write.");
-      try { localStorage.setItem(TOKEN_KEY, token); } catch (err) {}
-      $("tokenInput").value = "";
-      show("dash");
-      await loadAll();
-    } catch (err) {
+      if (!r.permissions || !r.permissions.push) throw new Error("That token can't edit this scrapbook, so this desk stays shut.");
+      await sealVault(candidate, pass);
+      store.del(TOKEN_KEY);
+      legacyToken = "";
+      $("setupForm").reset();
+      await enter();
+    } catch (x) {
       token = "";
-      $("gateError").textContent = err.status === 401 ? "GitHub didn't accept that token." : err.message;
+      err.textContent = x.status === 401 || x.status === 404 ? "That token can't edit this scrapbook, so this desk stays shut." : x.message;
+    } finally {
+      $("setupBtn").disabled = false;
     }
   });
 
-  $("signOut").addEventListener("click", () => {
-    try { localStorage.removeItem(TOKEN_KEY); } catch (e) {}
-    token = "";
-    show("gate");
+  $("unlockForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const err = $("gateError");
+    const w = waitState();
+    if (w.until > Date.now()) {
+      err.textContent = `Too many wrong tries. Wait ${Math.ceil((w.until - Date.now()) / 1000)}s.`;
+      return;
+    }
+    err.textContent = "";
+    $("unlockBtn").disabled = true;
+    try {
+      token = await openVault($("unlockPass").value);
+      store.del(WAIT_KEY);
+      $("unlockForm").reset();
+      await enter();
+    } catch (x) {
+      token = "";
+      if (x.status) {
+        err.textContent = x.message;
+      } else {
+        const fails = w.fails + 1;
+        const until = fails >= 5 ? Date.now() + Math.min(2 ** (fails - 5) * 30, 3600) * 1000 : 0;
+        store.set(WAIT_KEY, JSON.stringify({ fails, until }));
+        err.textContent = until ? `Wrong password. Locked for ${Math.round((until - Date.now()) / 1000)}s.` : "Wrong password.";
+      }
+    } finally {
+      $("unlockBtn").disabled = false;
+    }
   });
+
+  $("forgetBtn").addEventListener("click", () => {
+    store.del(VAULT_KEY);
+    store.del(WAIT_KEY);
+    gate();
+  });
+
+  $("signOut").addEventListener("click", () => lock());
+
+  let idle;
+  const poke = () => {
+    clearTimeout(idle);
+    if (token) idle = setTimeout(() => lock("Locked after 30 minutes away."), IDLE_LOCK_MS);
+  };
+  ["pointerdown", "keydown", "scroll"].forEach((ev) => window.addEventListener(ev, poke, { passive: true }));
+  window.addEventListener("scrapbook-unlocked", poke);
 
   document.querySelector(".tabs").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-tab]");
@@ -774,24 +1028,83 @@ function bind() {
     markDirty();
   });
 
+  $("suggestBtn").addEventListener("click", () => findShots(true));
+  form.live.addEventListener("change", () => findShots(false));
+  form.github.addEventListener("change", () => findShots(false));
+
+  $("suggestGrid").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-pick]");
+    if (!b) return;
+    const it = sugg.items[+b.dataset.i];
+    if (!it) return;
+    if (useImage(it.file, b.dataset.pick)) {
+      it.used = true;
+      renderSuggest();
+      toast(b.dataset.pick === "cover" ? "Set as cover." : "Added to gallery.");
+    }
+  });
+
+  document.addEventListener("paste", async (e) => {
+    if ($("editor").hidden || !token) return;
+    const files = [...((e.clipboardData && e.clipboardData.files) || [])].filter((f) => f.type.startsWith("image/"));
+    if (!files.length) return;
+    e.preventDefault();
+    for (const file of files) {
+      try {
+        const clean = await cleanImage(file, "pasted");
+        const where = $("entryForm").elements.coverImage.value.trim() ? "gallery" : "cover";
+        useImage(clean, where);
+        toast(where === "cover" ? "Pasted as the cover." : "Pasted into the gallery.");
+      } catch (err) {
+        toast(err.message);
+      }
+    }
+  });
+
   window.addEventListener("beforeunload", (e) => {
     if (ed.dirty && !$("editor").hidden) e.preventDefault();
   });
 }
 
-bind();
-if (token) {
+function gate(message) {
+  const vault = hasVault();
+  $("unlockForm").hidden = !vault;
+  $("setupForm").hidden = vault;
+  $("tokenField").hidden = vault || !!legacyToken;
+  $("gateHelp").hidden = vault || !!legacyToken;
+  $("tokenInput").required = !vault && !legacyToken;
+  $("gateError").textContent = message || "";
+  show("gate");
+  (vault ? $("unlockPass") : legacyToken ? $("setupPass") : $("tokenInput")).focus();
+}
+
+function lock(message) {
+  if (!$("gate").hidden) return;
+  lastView = !$("editor").hidden ? "editor" : "dash";
+  token = "";
+  gate(message);
+}
+
+async function enter() {
+  window.dispatchEvent(new Event("scrapbook-unlocked"));
+  if (loaded) {
+    show(lastView);
+    return;
+  }
   show("dash");
-  loadAll().catch((err) => {
+  try {
+    await loadAll();
+    loaded = true;
+  } catch (err) {
     if (err.status === 401) {
-      try { localStorage.removeItem(TOKEN_KEY); } catch (e) {}
       token = "";
-      show("gate");
-      $("gateError").textContent = "Your token expired or was revoked. Paste a new one.";
+      store.del(VAULT_KEY);
+      gate("Your GitHub token expired or was revoked. Make a new one and set it up again.");
     } else {
       $("list").innerHTML = `<p class="hand muted-note">couldn't reach GitHub: ${S.esc(err.message)}</p>`;
     }
-  });
-} else {
-  show("gate");
+  }
 }
+
+bind();
+gate();

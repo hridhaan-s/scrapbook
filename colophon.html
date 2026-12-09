@@ -4,66 +4,50 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Colophon — The Scrapbook</title>
-  <meta name="description" content="About Hridhaan Sahay's project scrapbook.">
-  <meta name="theme-color" content="#f3efe6">
-  <link rel="icon" type="image/png" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
-  <link rel="apple-touch-icon" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
+  <meta name="description" content="How and why the scrapbook exists.">
+  <meta name="theme-color" content="#141413">
+  <link rel="icon" type="image/png" href="/assets/memoji.png">
+  <link rel="apple-touch-icon" href="/assets/memoji.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="shared.js"></script>
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
-      <a class="logo" href="index.html">Hridhaan's Project Scrapbook</a>
-      <nav>
+  <div class="wrap">
+    <header class="site-head">
+      <div class="head-row">
+        <a class="brand" href="index.html">Hridhaan's Scrapbook</a>
+        <button id="themeToggle" type="button" aria-label="Switch theme"></button>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
         <a href="index.html">Index</a>
-        <a href="colophon.html" aria-current="page">Colophon</a>
-        <a href="https://github.com/hridhaan-s/" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/hridhaan-sahay/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <button class="theme-toggle" id="themeToggle" type="button"></button>
+        <a href="colophon.html" class="active" aria-current="page">Colophon</a>
       </nav>
     </header>
 
-    <main class="colophon">
-      <span class="type">Colophon</span>
-      <h1>About the <span>archive</span></h1>
+    <main>
+      <section class="intro">
+        <h1>Colophon</h1>
+        <p class="tagline">About the archive</p>
+        <div class="prose">
+          <p>My main site keeps things tidy, only the projects I'm most proud of. This scrapbook is the honest version: <strong>everything</strong> I've ever built, in one place.</p>
+          <p>Each entry has a screenshot, a short note, the tools I used, and where the project lived in my life: school, a hackathon, a Hack Club program, a weekend experiment, a thing for a friend.</p>
+          <p>Most entries link back to GitHub, a live demo or archived screenshots. Some projects are polished. Some are weird experiments. Both deserve a place here.</p>
+          <p>Only I can add or edit entries. The rest of the world just reads.</p>
+        </div>
+      </section>
 
-      <div class="prose">
-        <p>My main site keeps things tidy, only the projects I'm most proud of. This scrapbook is the messy, honest version: <em>everything</em> I've ever built, in one place, in black and white.</p>
-        <p>Each entry has a thumbnail, a short note, the tools I used, and where the project lived in my life: school, a hackathon, a Hack Club program, a weekend experiment, a thing for a friend.</p>
-        <p>Most entries link back to GitHub, a live demo or archived screenshots. Some projects are polished. Some are weird experiments. Both deserve a place here.</p>
-        <p>Only I can add or edit entries. The rest of the world just reads.</p>
-      </div>
-
-      <div class="colophon-facts">
-        <div><h3>Type</h3><p>Cormorant Garamond for the big stuff, IBM Plex Mono for the labels, Caveat for the scribbles.</p></div>
-        <div><h3>Built with</h3><p>Plain HTML, CSS and JavaScript. No framework, no build step. Every project lives in one JSON file.</p></div>
-        <div><h3>Tricks</h3><p>Press <kbd>/</kbd> to search. Filters live in the URL, so you can share a filtered view. Try the moon in the corner.</p></div>
-      </div>
-
-      <a href="index.html" class="btn">← Back to the index</a>
+      <p class="intro-actions"><a href="index.html">← Back to the scrapbook</a></p>
     </main>
+
+    <footer class="site-foot">
+      <img src="assets/signature.svg" class="signature" alt="Signature">
+      <p>© 2026 Hridhaan Sahay.</p>
+      <p class="faint">Made during my summer vacation of 2026. Every entry is handmade by me.</p>
+      <p class="faint foot-links"><a href="https://github.com/hridhaan-s/scrapbook" target="_blank" rel="noopener">View the source on GitHub</a></p>
+    </footer>
   </div>
-
-  <footer class="site-footer">
-    <div class="footer-top">
-      <div class="footer-brand">THE SCRAPBOOK</div>
-      <div class="footer-links">
-        <a href="https://hridhaan.me">Main Site</a>
-        <a href="https://github.com/hridhaan-s">GitHub</a>
-        <a href="https://astro.hridhaan.me">Astrophotography</a>
-        <a href="https://www.linkedin.com/in/hridhaan-sahay">LinkedIn</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 Hridhaan Sahay. Made during my summer vacation of 2026.</span>
-      <span>ALL ENTRIES ARE HANDMADE BY ME :D</span>
-    </div>
-  </footer>
-
-  <script src="https://unpkg.com/lenis@1.1.16/dist/lenis.min.js" integrity="sha384-R/FyDBkOZ8bscdrJbVc2Mr4DELnBqEbcn/QB/u4HXLH8vOL0UV6Yv6PcIdTdLZlp" crossorigin="anonymous"></script>
 </body>
 </html>

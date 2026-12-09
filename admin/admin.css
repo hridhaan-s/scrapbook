@@ -1,12 +1,12 @@
 .admin-badge {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  border: 1px solid var(--ink);
-  padding: 2px 7px;
+  font-size: var(--t-xs);
+  font-weight: 500;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1px 8px;
   margin-left: 8px;
-  vertical-align: 5px;
+  vertical-align: 1px;
 }
 
 .linkish {
@@ -21,7 +21,7 @@
 }
 
 code {
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 0.85em;
   border: 1px solid var(--line);
   padding: 1px 5px;
@@ -38,41 +38,72 @@ code {
 .dash-head h1 {
   margin-top: 12px;
   font-family: var(--display);
-  font-weight: 400;
-  font-size: clamp(48px, 7vw, 84px);
-  line-height: 0.95;
-  letter-spacing: -0.03em;
+  font-weight: 800;
+  font-size: var(--t-xl);
+  line-height: 1.2;
+  letter-spacing: -.01em;
 }
 
 .gate h1 span,
 .dash-head h1 span {
-  font-style: italic;
+  color: var(--red);
 }
 
 .prose-sm {
-  margin-top: 22px;
+  margin-top: 14px;
   color: var(--ink-2);
 }
 
 .gate-form {
-  margin-top: 26px;
+  margin-top: 30px;
   display: flex;
-  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: 440px;
 }
 
-.gate-form input {
-  flex: 1;
-  min-width: 0;
+.gate-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.gate-field span {
+  font-family: var(--display);
+  font-size: 12px;
+}
+
+.gate-field i {
+  font-style: normal;
+  font-family: var(--font);
+  font-size: 11px;
+  text-transform: none;
+  color: var(--muted);
+  margin-left: 6px;
+}
+
+.gate-field input {
+  width: 100%;
   padding: 12px 14px;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 6px;
   background: var(--card);
-  font-family: var(--mono);
-  font-size: 14px;
+  font-family: var(--body);
+  font-size: 16px;
   outline: 0;
+  transition: box-shadow 0.15s;
 }
 
-.gate-form input:focus {
-  box-shadow: 3px 3px 0 var(--ink);
+.gate-field input:focus {
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px rgba(216, 52, 74, 0.12);
+}
+
+.gate-forget {
+  font-size: 13px;
+  color: var(--ink-2);
 }
 
 .gate-error {
@@ -92,8 +123,8 @@ code {
 
 .gate-help summary {
   cursor: pointer;
-  font-family: var(--hand);
-  font-size: 22px;
+  font-family: var(--font);
+  font-size: 13px;
   color: var(--ink);
 }
 
@@ -118,7 +149,7 @@ code {
 
 .dash-head .hand {
   margin-top: 8px;
-  font-size: 24px;
+  font-size: 14px;
   color: var(--muted);
 }
 
@@ -142,10 +173,8 @@ code {
 
 .tabs button {
   padding: 12px 18px;
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 12px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--muted);
   border-bottom: 2px solid transparent;
   margin-bottom: -1px;
@@ -220,8 +249,8 @@ code {
 
 .row-main strong {
   font-family: var(--display);
-  font-size: 25px;
-  font-weight: 500;
+  font-size: 19px;
+  font-weight: 600;
   line-height: 1.1;
 }
 
@@ -240,9 +269,8 @@ code {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 16px;
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 11px;
-  letter-spacing: 0.06em;
   color: var(--muted);
 }
 
@@ -262,7 +290,7 @@ code {
 
 .muted-note {
   padding: 48px 0;
-  font-size: 26px;
+  font-size: 15px;
   color: var(--muted);
 }
 
@@ -294,7 +322,7 @@ code {
   display: flex;
   gap: 12px;
   align-items: baseline;
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 12px;
 }
 
@@ -335,17 +363,15 @@ code {
 }
 
 .field > span {
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--muted);
 }
 
 .field > span em {
-  font-family: var(--hand);
+  font-family: var(--body);
   font-style: normal;
-  font-size: 17px;
+  font-size: 13px;
   letter-spacing: 0;
   text-transform: none;
   margin-left: 6px;
@@ -374,8 +400,8 @@ code {
 .field select:focus,
 .field textarea:focus,
 .tokens:focus-within {
-  border-color: var(--ink);
-  box-shadow: 3px 3px 0 var(--ink);
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px rgba(216, 52, 74, 0.12);
 }
 
 .field.big input {
@@ -414,10 +440,8 @@ code {
 }
 
 .field.check span {
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 12px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .tokens {
@@ -486,7 +510,7 @@ code {
 
 .cover-preview .hand {
   color: var(--muted);
-  font-size: 20px;
+  font-size: 14px;
 }
 
 .cover-inputs {
@@ -545,6 +569,77 @@ code {
   opacity: 1;
 }
 
+.gallery-row {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.suggest-status {
+  font-family: var(--font);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.suggest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.suggest-grid:empty {
+  display: none;
+}
+
+.suggest {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--card);
+  overflow: hidden;
+}
+
+.suggest img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  background: var(--paper-2);
+}
+
+.suggest figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 7px 8px;
+  font-family: var(--font);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.suggest figcaption div {
+  display: flex;
+  gap: 4px;
+}
+
+.suggest button {
+  white-space: nowrap;
+  font-family: var(--font);
+  font-size: 11px;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink);
+}
+
+.suggest button:hover {
+  border-color: var(--ink);
+}
+
+.suggest.used {
+  opacity: 0.45;
+}
+
 .editor-side {
   position: sticky;
   top: 90px;
@@ -557,15 +652,12 @@ code {
   border: 1px solid var(--line-strong);
   background: var(--card);
   padding: 18px;
-  box-shadow: 4px 4px 0 var(--ink);
 }
 
-.side-card h3 {
-  font-family: var(--mono);
+.side-card > h3 {
+  font-family: var(--font);
   font-weight: 400;
   font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--muted);
   margin-bottom: 8px;
 }
@@ -629,7 +721,7 @@ code {
 }
 
 .hack-time {
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 11.5px;
   color: var(--muted);
 }
@@ -663,7 +755,7 @@ code {
 }
 
 .card-preview .card h3 {
-  font-size: 26px;
+  font-size: 22px;
 }
 
 @media (max-width: 1000px) {
@@ -679,10 +771,6 @@ code {
 @media (max-width: 760px) {
   .admin .topbar nav {
     gap: 14px;
-  }
-
-  .gate-form {
-    flex-direction: column;
   }
 
   .row {
@@ -716,5 +804,22 @@ code {
 
   .field.big input {
     font-size: 30px;
+  }
+}
+
+.admin .topbar nav a {
+  color: var(--muted);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.admin .topbar nav a:hover {
+  color: var(--heading);
+}
+
+@media (max-width: 640px) {
+  .admin-badge {
+    display: none;
   }
 }

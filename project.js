@@ -26,12 +26,12 @@ function related(p, all) {
     .map((x) => x.o);
 }
 
-function miniCard(p) {
+function rowCard(p) {
   return `
-    <a class="mini" href="project.html?slug=${encodeURIComponent(p.slug)}">
-      <img src="${S.esc(S.url(p.coverImage))}" alt="" loading="lazy">
-      <span class="type">${S.esc(S.typeLabel(p.type))}</span>
-      <strong>${S.esc(p.title)}</strong>
+    <a class="card row-card" href="project.html?slug=${encodeURIComponent(p.slug)}">
+      <h3>${S.esc(p.title)}</h3>
+      <p>${S.esc(S.typeLabel(p.type))} · ${S.date(p.date)}</p>
+      <span class="go">→</span>
     </a>`;
 }
 
@@ -47,70 +47,56 @@ function render(p, all) {
   const md = document.querySelector('meta[name="description"]');
   if (md) md.content = S.plain(p.description).slice(0, 160);
 
-  const buttons = [
-    S.url(p.live) && `<a class="btn btn-ink" href="${S.esc(S.url(p.live))}" target="_blank" rel="noopener">Visit ↗</a>`,
-    S.url(p.github) && `<a class="btn" href="${S.esc(S.url(p.github))}" target="_blank" rel="noopener">Code on GitHub ↗</a>`,
-    S.url(p.playable) && `<a class="btn" href="${S.esc(S.url(p.playable))}" target="_blank" rel="noopener">Project file ↗</a>`,
-    `<button class="btn btn-ghost" type="button" id="copyLink">Copy link</button>`,
+  const links = [
+    S.url(p.live) && `<a href="${S.esc(S.url(p.live))}" target="_blank" rel="noopener">Visit →</a>`,
+    S.url(p.github) && `<a href="${S.esc(S.url(p.github))}" target="_blank" rel="noopener">Code on GitHub →</a>`,
+    S.url(p.playable) && `<a href="${S.esc(S.url(p.playable))}" target="_blank" rel="noopener">Project file →</a>`,
+    `<button class="text-btn" type="button" id="copyLink">Copy link</button>`,
   ]
     .filter(Boolean)
     .join("");
 
-  const tagLinks = (list, key) =>
-    list.map((t) => `<a class="chip" href="index.html?${key}=${encodeURIComponent(t)}">${S.esc(t)}</a>`).join("");
+  const hack = p.hackatime && p.hackatime.length;
+  const meta = [
+    `<span>${S.esc(S.typeLabel(p.type))}</span>`,
+    `<span class="dot">${S.date(p.date)}</span>`,
+    `<span class="badge s-${S.esc(p.status)}">${S.esc(S.statusLabel(p.status))}</span>`,
+    hack && `<span class="dot"><span id="hackTime">${p.hackatimeSeconds ? S.duration(p.hackatimeSeconds) : "—"}</span> on Hackatime</span>`,
+  ]
+    .filter(Boolean)
+    .join("");
 
   page.innerHTML = `
-    <a class="back-link" href="index.html">← back to the index</a>
+    <a class="back-link" href="index.html">← Back to the scrapbook</a>
 
-    <header class="entry-head">
-      <div class="entry-meta">
-        <span class="type">${S.esc(S.typeLabel(p.type))}</span>
-        <span class="status s-${S.esc(p.status)}">${S.esc(S.statusLabel(p.status))}</span>
-        <time datetime="${S.esc(p.date)}">${S.date(p.date, true)}</time>
-      </div>
+    <section class="intro">
+      <p class="entry-meta">${meta}</p>
       <h1>${S.esc(p.title)}</h1>
       <div class="entry-lede">${S.paragraphs(p.description)}</div>
-      <div class="entry-actions">${buttons}</div>
-    </header>
+      <p class="entry-links">${links}</p>
+    </section>
 
-    <figure class="entry-cover" style="--tilt:${S.tilt(p.slug) / 2}deg">
-      <span class="tape"></span>
-      <img src="${S.esc(S.url(p.coverImage))}" alt="${S.esc(p.title)} screenshot">
-    </figure>
+    ${S.url(p.coverImage) ? `<figure class="entry-cover"><img src="${S.esc(S.url(p.coverImage))}" alt="${S.esc(p.title)} screenshot"></figure>` : ""}
 
-    <div class="entry-grid">
-      <article class="entry-body">
-        ${p.story ? `<h2>The story</h2><div class="prose">${S.paragraphs(p.story)}</div>` : ""}
-        ${p.impact && p.impact.length ? `<h2>What came out of it</h2><ul class="impact">${p.impact.map((i) => `<li>${S.esc(i)}</li>`).join("")}</ul>` : ""}
-        ${!p.story && !(p.impact && p.impact.length) ? `<p class="hand note">the full story for this one is still being written.</p>` : ""}
-      </article>
+    ${p.story ? `<section class="block"><h2>The story</h2><div class="prose">${S.paragraphs(p.story)}</div></section>` : ""}
+    ${p.impact && p.impact.length ? `<section class="block"><h2>What came out of it</h2><ul class="points">${p.impact.map((i) => `<li>${S.esc(i)}</li>`).join("")}</ul></section>` : ""}
+    ${!p.story && !(p.impact && p.impact.length) ? `<section class="block"><p class="sub">The full story for this one is still being written.</p></section>` : ""}
 
-      <aside class="entry-side">
-        ${p.hackatime && p.hackatime.length ? `<div class="side-block hack-block"><h3>Time on Hackatime</h3><p class="hack-big" id="hackTime">${p.hackatimeSeconds ? S.duration(p.hackatimeSeconds) : "—"}</p><p class="side-text">tracked while building${p.hackatime.length > 1 ? ` across ${p.hackatime.length} Hackatime projects` : ""}</p></div>` : ""}
-        ${p.technologies.length ? `<div class="side-block"><h3>Built with</h3><div class="chips">${tagLinks(p.technologies, "stack")}</div></div>` : ""}
-        ${p.skills && p.skills.length ? `<div class="side-block"><h3>Also involved</h3><p class="side-text">${p.skills.map(S.esc).join(", ")}</p></div>` : ""}
-        ${p.tags.length ? `<div class="side-block"><h3>Tags</h3><div class="chips">${p.tags.map((t) => `<a class="chip chip-tag" href="index.html?q=${encodeURIComponent(t)}">#${S.esc(t)}</a>`).join("")}</div></div>` : ""}
-      </aside>
-    </div>
+    ${p.technologies.length ? `<section class="block"><h2>Built with</h2><p class="tags">${p.technologies.map((t) => `<a href="index.html?stack=${encodeURIComponent(t)}#archive">${S.esc(t)}</a>`).join("")}</p>${p.skills && p.skills.length ? `<p class="sub skills">Also involved: ${p.skills.map(S.esc).join(", ")}</p>` : ""}</section>` : ""}
 
     ${
       gallery.length
-        ? `<section class="entry-gallery">
-        <h2>Gallery <i>${gallery.length}</i></h2>
-        <div class="gallery">
-          ${gallery
-            .map((src, i) => `<button type="button" class="shot" data-i="${i}" style="--tilt:${((i % 3) - 1) * 0.8}deg"><img src="${S.esc(src)}" alt="${S.esc(p.title)}, image ${i + 1}" loading="lazy"></button>`)
-            .join("")}
-        </div>
+        ? `<section class="block"><div class="block-head"><h2>Gallery</h2><span class="view-all">${gallery.length} ${gallery.length === 1 ? "image" : "images"}</span></div>
+        <div class="gallery">${gallery.map((src, i) => `<button type="button" class="shot" data-i="${i}"><img src="${S.esc(src)}" alt="${S.esc(p.title)}, image ${i + 1}" loading="lazy"></button>`).join("")}</div>
       </section>`
         : ""
     }
 
-    ${rel.length ? `<section class="entry-related"><h2>If you liked this</h2><div class="mini-row">${rel.map(miniCard).join("")}</div></section>` : ""}
+    ${rel.length ? `<section class="block"><h2>Related</h2>${rel.map(rowCard).join("")}</section>` : ""}
 
-    <nav class="entry-pager" aria-label="More projects">
-      ${newer ? `<a href="project.html?slug=${encodeURIComponent(newer.slug)}" class="pager-prev"><span>← newer</span><strong>${S.esc(newer.title)}</strong></a>` : "<span></span>"}
-      ${older ? `<a href="project.html?slug=${encodeURIComponent(older.slug)}" class="pager-next"><span>older →</span><strong>${S.esc(older.title)}</strong></a>` : "<span></span>"}
+    <nav class="pager" aria-label="More projects">
+      ${newer ? `<a class="card" href="project.html?slug=${encodeURIComponent(newer.slug)}"><span>← Newer</span><strong>${S.esc(newer.title)}</strong></a>` : "<span></span>"}
+      ${older ? `<a class="card next" href="project.html?slug=${encodeURIComponent(older.slug)}"><span>Older →</span><strong>${S.esc(older.title)}</strong></a>` : "<span></span>"}
     </nav>
   `;
 
@@ -159,13 +145,11 @@ function setupLightbox(images, title) {
     show(n);
     lb.hidden = false;
     document.body.classList.add("no-scroll");
-    window.__lenis && window.__lenis.stop();
     lb.querySelector(".lb-close").focus();
   };
   const close = () => {
     lb.hidden = true;
     document.body.classList.remove("no-scroll");
-    window.__lenis && window.__lenis.start();
     lastFocus && lastFocus.focus();
   };
 
@@ -190,11 +174,11 @@ S.load()
   .then((all) => {
     const p = all.find((x) => x.slug === slug);
     if (!p) {
-      page.innerHTML = `<div class="empty"><p class="hand">this page fell out of the scrapbook.</p><a class="btn" href="index.html">Back to the index</a></div>`;
+      page.innerHTML = `<div class="empty"><p>This page fell out of the scrapbook.</p><p><a href="index.html">← Back to the scrapbook</a></p></div>`;
       return;
     }
     render(p, all);
   })
   .catch(() => {
-    page.innerHTML = `<div class="empty"><p class="hand">couldn't load this one. try refreshing?</p></div>`;
+    page.innerHTML = `<div class="empty"><p>Couldn't load this one. Try refreshing?</p></div>`;
   });

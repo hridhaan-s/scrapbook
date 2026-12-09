@@ -2,14 +2,16 @@
   const root = document.documentElement;
   let saved = null;
   try { saved = localStorage.getItem("theme"); } catch (e) {}
-  if (saved === "dark" || saved === "light") root.dataset.theme = saved;
+  if (saved !== "dark" && saved !== "light") {
+    saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  }
+  root.dataset.theme = saved;
 
-  const moon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>';
-  const sun = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>';
+  const moon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/></svg>';
+  const sun = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg>';
 
   function isDark() {
-    if (root.dataset.theme) return root.dataset.theme === "dark";
-    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+    return root.dataset.theme !== "light";
   }
 
   function paintToggle(btn) {
@@ -26,15 +28,6 @@
         try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
         paintToggle(btn);
       });
-    }
-
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const coarse = window.matchMedia("(pointer: coarse)").matches;
-    if (window.Lenis && !reduce && !coarse) {
-      const lenis = new Lenis({ duration: 1.1, smoothWheel: true });
-      window.__lenis = lenis;
-      const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
-      requestAnimationFrame(raf);
     }
   });
 
@@ -84,11 +77,6 @@
     },
     statusLabel(s) {
       return { active: "active", completed: "shipped", archived: "archived" }[s] || s || "";
-    },
-    tilt(slug) {
-      let h = 0;
-      for (const c of slug) h = (h * 31 + c.charCodeAt(0)) | 0;
-      return ((Math.abs(h) % 9) - 4) * 0.25;
     },
     load() {
       if (!Scrapbook._data) {
