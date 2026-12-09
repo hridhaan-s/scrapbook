@@ -1112,11 +1112,15 @@
       "JavaScript",
       "Wikipedia API"
     ],
+    "skills": [],
     "tags": [],
     "gallery": [
       "https://cdn.hackclub.com/019e8f28-3392-790b-a0da-6625283e267f/535336092-94e4710e-0dd0-48db-b508-6f3c04b662b1.png"
     ],
-    "skills": []
+    "hackatime": [
+      "Woof-Submission"
+    ],
+    "hackatimeSeconds": 18331
   },
   {
     "id": "bitbuzz-store",
