@@ -1,5 +1,38 @@
 [
   {
+    "id": "mach",
+    "title": "Mach",
+    "slug": "mach",
+    "description": "Flight HUD app for the Lifelong LLCDRR01 Wi-Fi drone",
+    "story": "",
+    "impact": [],
+    "date": "2026-12-02",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/mach",
+    "live": "",
+    "featured": false,
+    "coverImage": "uploads/mach/mxfsu3ds-readme-1.webp",
+    "technologies": [
+      "Kotlin"
+    ],
+    "skills": [
+      "WireShark",
+      "Nmap",
+      "kotlin"
+    ],
+    "tags": [
+      "android",
+      "drone",
+      "jetpack-compose",
+      "kotlin"
+    ],
+    "gallery": [
+      "uploads/mach/mxfstzd9-readme-3.webp",
+      "uploads/mach/mxfsu528-readme-2.webp"
+    ]
+  },
+  {
     "id": "ai-usage",
     "title": "AI Usage Tracker",
     "slug": "ai-usage",
