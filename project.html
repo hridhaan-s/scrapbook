@@ -1,113 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
-<link rel="shortcut icon" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
-<link rel="apple-touch-icon" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
-<title>Project</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap"
-rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project — The Scrapbook</title>
+  <meta name="description" content="A project from Hridhaan Sahay's scrapbook.">
+  <meta name="theme-color" content="#f3efe6">
+  <link rel="icon" type="image/png" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
+  <link rel="apple-touch-icon" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="shared.js"></script>
 </head>
-
 <body>
-    
+  <div class="page">
+    <header class="topbar">
+      <a class="logo" href="index.html">Hridhaan's Project Scrapbook</a>
+      <nav>
+        <a href="index.html">Index</a>
+        <a href="colophon.html">Colophon</a>
+        <a href="https://github.com/hridhaan-s/" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/hridhaan-sahay/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <button class="theme-toggle" id="themeToggle" type="button"></button>
+      </nav>
+    </header>
 
-<div class="page">
+    <main id="projectPage" class="entry">
+      <div class="entry-loading"><div class="skeleton line"></div><div class="skeleton line short"></div><div class="skeleton block"></div></div>
+    </main>
+  </div>
 
-<header class="topbar">
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lb-close" aria-label="Close">×</button>
+    <button type="button" class="lb-prev" aria-label="Previous image">←</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button type="button" class="lb-next" aria-label="Next image">→</button>
+  </div>
 
-<div class="logo">
-Hridhaan's Project Scrapbook
-</div>
+  <div class="toast" id="toast" role="status"></div>
 
-<nav>
-<a href="index.html">Index</a>
-<a href="colophon.html">Colophon</a>
-</nav>
-
-</header>
-
-<main id="project-page">
-
-</main>
-
-</div>
-
-<script src="project.js"></script>
-
-<footer class="site-footer">
-
+  <footer class="site-footer">
     <div class="footer-top">
-
-        <div class="footer-brand">
-            THE SCRAPBOOK
-        </div>
-
-        <div class="footer-links">
-
-            <a href="https://hridhaan.me">
-                Main Site
-            </a>
-
-            <a href="https://github.com/hridhaan-s">
-                GitHub
-            </a>
-
-            <a href="https://scrapbook.hridhaan.me">
-                Scrapbook
-            </a>
-
-            <a href="https://astro.hridhaan.me">
-                Astrophotography
-            </a>
-
-            <a href="https://www.linkedin.com/in/hridhaan-sahay">
-                LinkedIn
-            </a>
-
-        </div>
-
+      <div class="footer-brand">THE SCRAPBOOK</div>
+      <div class="footer-links">
+        <a href="https://hridhaan.me">Main Site</a>
+        <a href="https://github.com/hridhaan-s">GitHub</a>
+        <a href="https://astro.hridhaan.me">Astrophotography</a>
+        <a href="https://www.linkedin.com/in/hridhaan-sahay">LinkedIn</a>
+      </div>
     </div>
-
     <div class="footer-bottom">
-
-        <span>
-            © 2026 Hridhaan Sahay. All rights reserved.
-            (Made during my Summer Vacation of 2026)
-        </span>
-
-        <span>
-            ALL ENTRIES ARE HANDMADE BTW :D
-        </span>
-
+      <span>© 2026 Hridhaan Sahay. Made during my summer vacation of 2026.</span>
+      <span>ALL ENTRIES ARE HANDMADE BY ME :D</span>
     </div>
+  </footer>
 
-</footer>
-
-<script src="https://unpkg.com/lenis@1.1.16/dist/lenis.min.js"></script>
-
-<script>
-const lenis = new Lenis({
-    duration: 1.2,
-    smoothWheel: true
-});
-
-function raf(time){
-    lenis.raf(time);
-    requestAnimationFrame(raf);
-}
-
-requestAnimationFrame(raf);
-</script>
+  <script src="https://unpkg.com/lenis@1.1.16/dist/lenis.min.js" integrity="sha384-R/FyDBkOZ8bscdrJbVc2Mr4DELnBqEbcn/QB/u4HXLH8vOL0UV6Yv6PcIdTdLZlp" crossorigin="anonymous"></script>
+  <script src="project.js"></script>
 </body>
 </html>

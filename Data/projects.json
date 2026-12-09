@@ -1,256 +1,211 @@
 [
-    {
-"id": "bitbuzz",
-"title": "BitBuzz",
-"slug": "bitbuzz",
-
-"description": "A global technology and innovation platform serving 50,500+ visitors across 50+ countries with coverage of technology, innovation, science, and space—without politics, sensationalism, or bias.",
-
-"story": "BitBuzz began as a simple idea when I was in Grade 9: create a place where people could discover technology, innovation, startups, science, and space without being overwhelmed by politics, negativity, or clickbait. What started as a small passion project gradually evolved into a global platform reaching more than 23,500 users across 50+ countries. Over the years, BitBuzz expanded far beyond a website. It became an ecosystem of tools, experiments, community initiatives, newsletters, events, and student-led projects. As the platform grew, I assembled and led an international team of student contributors who helped operate, improve, and expand BitBuzz. More than any single project I've built, BitBuzz taught me long-term execution, leadership, product development, community building, and the reality of growing something over multiple years. It remains the project I have worked on for the longest and continues to evolve today.",
-
-"impact": [
-"Reached 23,500+ users worldwide",
-"Audience spanning 50+ countries",
-"Built and maintained over 4+ years",
-"Started in Grade 9 and continues today",
-"Established and led a global team of student contributors",
-"Created an ecosystem of products, tools, newsletters, and community initiatives",
-"Focused on unbiased coverage of technology, innovation, science, and space"
-],
-
-"date": "2026-06-04",
-
-"status": "active",
-
-"type": "flagship",
-
-"github": "",
-"live": "https://www.bitbuzz.app",
-
-"featured": true,
-
-"coverImage": "https://cdn.hackclub.com/01a0a171-61d3-7f7c-afce-766e8639f291/image.png",
-
-"technologies": [
-"HTML",
-"CSS",
-"JavaScript",
-"Firebase",
-"APIs",
-"Community Building",
-"Content Systems"
-],
-
-"tags": [
-"flagship",
-"startup",
-"community",
-"media",
-"technology",
-"leadership",
-"bitbuzz"
-],
-
- "gallery": [
-    "https://cdn.hackclub.com/01a0a171-5c5e-726a-911e-50925c691519/image.png",
-    "https://cdn.hackclub.com/01a0a171-61d3-7f7c-afce-766e8639f291/image.png",
-    "https://cdn.hackclub.com/01a0a171-65ce-7c24-9972-4e95250f6005/image.png",
-    "https://cdn.hackclub.com/01a0a171-6a37-7a12-b644-de8dd93db7b1/image.png",
-    "https://cdn.hackclub.com/01a0a171-6dca-7d35-9ea2-535539e1ffe0/image.png",
-    "https://cdn.hackclub.com/01a0a171-7164-7158-8149-d0e578adf8df/image.png",
-    "https://cdn.hackclub.com/01a0a171-7587-72b2-9efa-f5a0d05187fa/image.png",
-    "https://cdn.hackclub.com/01a0a171-7909-70e4-9761-91a6478c8397/image.png",
-    "https://cdn.hackclub.com/01a0a171-7cd7-7995-a5d0-4c47e23715dd/image.png",
-    "https://cdn.hackclub.com/01a0a171-8047-7b9a-9e1f-4370ef8b7488/image.png"
-  ]
-}
-,
   {
-  "id": "the-hridhaan-site",
-  "title": "The Hridhaan Site",
-  "slug": "the-hridhaan-site",
-
-  "description": "A Page to display my projects and my Astrophotgraphs I used css, html and java to make my personal site\n\nVisit it here: www.Hridhaan.me\n\n*Fun Fact i got this domain with Github Pro (Student dev Pack)\n\nLast Updated: 25 May 2026",
-
-  "story": "",
-
-  "impact": [],
-
-  "date": "2026-01-02",
-
-  "status": "completed",
-
-  "type": "web-app",
-
-  "github": "https://github.com/hridhaan-s/personal-sitee",
-
-  "live": "https://hridhaan.me/",
-
-  "featured": true,
-
-  "coverImage": "https://cdn.hackclub.com/019e8eb8-dd2f-7961-b815-f66d094e79ec/image.png",
-
-  "technologies": [
-    "html",
-    "css",
-    "js"
-  ],
-
-  "tags": [
-    "social",
-    "open source",
-    "personal",
-    "tool",
-    "school project",
-    "hackathon",
-    "client work",
-    "learning"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8ce2-d907-7ee0-8508-eabb7caa894e/screenshot_2026-06-03_151709.png",
-    "https://cdn.hackclub.com/019e8ce2-db64-723d-a71d-d84536436d38/screenshot_2026-06-03_151718.png",
-    "https://cdn.hackclub.com/019e8ce2-dd5e-7718-8588-1ad437b83aa6/screenshot_2026-06-03_151728.png",
-    "https://cdn.hackclub.com/019e8ce2-df31-7cd2-a6f2-0aacc51ef826/screenshot_2026-06-03_151736.png",
-    "https://cdn.hackclub.com/019e8ce2-e0f4-776f-aeb8-23bc372cb367/screenshot_2026-06-03_151745.png"
-  ]
-}
-,
-    {
-  "id": "hack-yap",
-  "title": "Hack Yap",
-  "slug": "hack-yap",
-
-  "description": "A free, self-hosted team chat app for hackers: channels, threads, calls, screen share, listen-together music, live canvases and no-login huddle rooms in one tab. Built with my friend Aditya and hosted on our own Raspberry Pi server in India.",
-
-  "story": "Hack Yap started because my friends and I were juggling a group chat, a call app and a shared playlist just to build things together at 3am. So Aditya and I built one place for all of it. It has workspaces with channels, private channels, threads and DMs; one-click voice and video calls with screen share, picture-in-picture, reactions and raise hand; and Frequency, a listen-together music player that streams from YouTube, YouTube Music and SoundCloud with synced lyrics. On top of that we added live collaborative canvases, custom badges and channel managers, illustrated character avatars I designed as SVGs, and Huddles: temporary rooms anyone can start from the homepage without an account, which delete themselves 3 hours after everyone leaves. Instead of renting cloud servers, we self-host the whole thing on a Raspberry Pi in India running Docker behind a Cloudflare Tunnel, so every conversation is stored on hardware we own, every connection is encrypted, and calls are never recorded. Every push to GitHub auto-deploys to the Pi. Building it taught me real-time systems with WebSockets and WebRTC, access control, database migrations, self-hosting, privacy-first design, and how to ship fast with a teammate without breaking production.",
-
-  "impact": [
-    "Self-hosted on our own Raspberry Pi server in India, with no third-party cloud storing chats",
-    "All connections encrypted (HTTPS, plus WebRTC DTLS-SRTP for calls); calls are never recorded",
-    "Huddle rooms and everything in them auto-delete 3 hours after everyone leaves",
-    "Users can delete messages, conversations, workspaces or their whole account themselves",
-    "No ads, no tracking, no selling data, with a plain-English privacy policy",
-    "Huddles: anyone can start a call room with chat and music, no login needed",
-    "Listen-together music synced for everyone in a channel, with lyrics",
-    "Multiple people can share screens at once, all shown big side by side",
-    "Live collaborative canvases, threads, private channels, badges and channel managers",
-    "Original SVG character avatars and workspace emblems, with no emoji in the UI",
-    "250 automated tests (180 end-to-end + 70 canvas)",
-    "Auto-deploys from GitHub to the Pi on every push",
-    "Built together with Aditya Singh"
-  ],
-
-  "date": "2026-12-03",
-
-  "status": "active",
-
-  "type": "flagship",
-
-  "github": "https://github.com/hridhaan-s/frequency",
-
-  "live": "",
-
-  "featured": true,
-
-  "coverImage": "https://cdn.hackclub.com/01a23c51-f2b7-7da2-9b03-68f2af7f38bd/00-cover.png",
-
-  "technologies": [
-    "Node.js",
-    "JavaScript",
-    "HTML",
-    "CSS",
-    "WebSockets",
-    "WebRTC",
-    "SQLite",
-    "yt-dlp",
-    "Web Push",
-    "Service Workers",
-    "Docker",
-    "Cloudflare Tunnel",
-    "Raspberry Pi",
-    "Self-Hosting"
-  ],
-
-  "tags": [
-    "flagship",
-    "chat",
-    "real-time",
-    "webrtc",
-    "music",
-    "self-hosted",
-    "raspberry-pi",
-    "privacy",
-    "open-source",
-    "hack-club",
-    "collab"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/01a23c51-f68d-7eb9-b73b-d5b5c0dbc157/01-home.png",
-    "https://cdn.hackclub.com/01a23c51-f8a1-73cb-be67-7abf3e646c7d/02-huddle-join.png",
-    "https://cdn.hackclub.com/01a23c51-fab9-7e93-a96e-1b2c9a80142f/03-chat.png",
-    "https://cdn.hackclub.com/01a23c51-fd02-7bc4-9e8e-46ee84ccf514/04-huddle-room.png",
-    "https://cdn.hackclub.com/01a23c51-ff63-789b-9475-a1bf4ac79052/05-call.png",
-    "https://cdn.hackclub.com/01a23c52-01f9-7a85-b960-12545895f17d/06-canvas.png",
-    "https://cdn.hackclub.com/01a23c52-03dd-74ad-a5b1-1f6dd39171f9/07-privacy.png"
-  ]
-},
-{
-"id": "flag-it",
-"title": "Flag It",
-"slug": "flag-it",
-
-"description": "A community-driven cyber safety platform designed to help people report scams, fraud, and suspicious activity while raising awareness about cybercrime.",
-
-"story": "Flag It started from frustration. I kept seeing people lose money, accounts, and trust to online scams that could have been avoided with better awareness. Rather than just talking about the problem, I decided to build something around it. The platform allows people to anonymously report scams and suspicious activity while helping spread cyber safety awareness. This became one of my favorite projects because it wasn't just another website—it was built around protecting people. The response was far stronger than expected and helped drive significant attention to BitBuzz.",
-
-"impact": [
-"Built to increase cybercrime awareness",
-"Anonymous and free reporting system",
-"Focused on scam and fraud prevention",
-"Generated significant community engagement",
-"Contributed to 10,000+ additional site visits",
-"One of my favorite projects to build"
-],
-
-"date": "2026-06-04",
-
-"status": "active",
-
-"type": "social-impact",
-
-"github": "",
-"live": "https://www.bitbuzz.app/flag-it",
-
-"featured": true,
-
-"coverImage": "https://cdn.hackclub.com/019e8f5f-664f-736e-a37a-9abb4321a2cc/screenshot_2026-06-04_024700.png",
-
-"technologies": [
-"HTML",
-"CSS",
-"JavaScript",
-"Community Reporting"
-],
-
-"tags": [
-"cybersecurity",
-"social-impact",
-"community",
-"awareness",
-"bitbuzz"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8f5f-5fa7-7d74-bd47-c1de992fad5c/screenshot_2026-06-04_024634.png",
-"https://cdn.hackclub.com/019e8f5f-61ef-7464-b05d-a6e26fc3e071/screenshot_2026-06-04_024639.png",
-"https://cdn.hackclub.com/019e8f5f-63e8-7009-9f05-e62cf8e41cc6/screenshot_2026-06-04_024649.png",
-"https://cdn.hackclub.com/019e8f5f-664f-736e-a37a-9abb4321a2cc/screenshot_2026-06-04_024700.png",
-"https://cdn.hackclub.com/019e8f5f-684d-7ecd-b915-c20fe383dd17/screenshot_2026-06-04_024621.png"
-]
-}
-,{
+    "id": "bitbuzz",
+    "title": "BitBuzz",
+    "slug": "bitbuzz",
+    "description": "A global technology and innovation platform serving 50,500+ visitors across 50+ countries with coverage of technology, innovation, science, and space—without politics, sensationalism, or bias.",
+    "story": "BitBuzz began as a simple idea when I was in Grade 9: create a place where people could discover technology, innovation, startups, science, and space without being overwhelmed by politics, negativity, or clickbait. What started as a small passion project gradually evolved into a global platform reaching more than 23,500 users across 50+ countries. Over the years, BitBuzz expanded far beyond a website. It became an ecosystem of tools, experiments, community initiatives, newsletters, events, and student-led projects. As the platform grew, I assembled and led an international team of student contributors who helped operate, improve, and expand BitBuzz. More than any single project I've built, BitBuzz taught me long-term execution, leadership, product development, community building, and the reality of growing something over multiple years. It remains the project I have worked on for the longest and continues to evolve today.",
+    "impact": [
+      "Reached 23,500+ users worldwide",
+      "Audience spanning 50+ countries",
+      "Built and maintained over 4+ years",
+      "Started in Grade 9 and continues today",
+      "Established and led a global team of student contributors",
+      "Created an ecosystem of products, tools, newsletters, and community initiatives",
+      "Focused on unbiased coverage of technology, innovation, science, and space"
+    ],
+    "date": "2026-06-04",
+    "status": "active",
+    "type": "flagship",
+    "github": "",
+    "live": "https://www.bitbuzz.app",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/01a0a171-61d3-7f7c-afce-766e8639f291/image.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Firebase",
+      "APIs"
+    ],
+    "tags": [
+      "flagship",
+      "startup",
+      "community",
+      "media",
+      "technology",
+      "leadership",
+      "bitbuzz"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/01a0a171-5c5e-726a-911e-50925c691519/image.png",
+      "https://cdn.hackclub.com/01a0a171-61d3-7f7c-afce-766e8639f291/image.png",
+      "https://cdn.hackclub.com/01a0a171-65ce-7c24-9972-4e95250f6005/image.png",
+      "https://cdn.hackclub.com/01a0a171-6a37-7a12-b644-de8dd93db7b1/image.png",
+      "https://cdn.hackclub.com/01a0a171-6dca-7d35-9ea2-535539e1ffe0/image.png",
+      "https://cdn.hackclub.com/01a0a171-7164-7158-8149-d0e578adf8df/image.png",
+      "https://cdn.hackclub.com/01a0a171-7587-72b2-9efa-f5a0d05187fa/image.png",
+      "https://cdn.hackclub.com/01a0a171-7909-70e4-9761-91a6478c8397/image.png",
+      "https://cdn.hackclub.com/01a0a171-7cd7-7995-a5d0-4c47e23715dd/image.png",
+      "https://cdn.hackclub.com/01a0a171-8047-7b9a-9e1f-4370ef8b7488/image.png"
+    ],
+    "skills": [
+      "Community Building",
+      "Content Systems"
+    ]
+  },
+  {
+    "id": "the-hridhaan-site",
+    "title": "The Hridhaan Site",
+    "slug": "the-hridhaan-site",
+    "description": "A page to display my projects and my astrophotographs I used HTML, CSS and JavaScript to make my personal site\n\nVisit it here: www.Hridhaan.me\n\n*Fun Fact I got this domain with GitHub Pro (Student Developer Pack)\n\nLast Updated: 25 May 2026",
+    "story": "",
+    "impact": [],
+    "date": "2026-01-02",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/personal-sitee",
+    "live": "https://hridhaan.me/",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8eb8-dd2f-7961-b815-f66d094e79ec/image.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "social",
+      "open-source",
+      "personal",
+      "tool",
+      "school-project",
+      "hackathon",
+      "client-work",
+      "learning"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8ce2-d907-7ee0-8508-eabb7caa894e/screenshot_2026-06-03_151709.png",
+      "https://cdn.hackclub.com/019e8ce2-db64-723d-a71d-d84536436d38/screenshot_2026-06-03_151718.png",
+      "https://cdn.hackclub.com/019e8ce2-dd5e-7718-8588-1ad437b83aa6/screenshot_2026-06-03_151728.png",
+      "https://cdn.hackclub.com/019e8ce2-df31-7cd2-a6f2-0aacc51ef826/screenshot_2026-06-03_151736.png",
+      "https://cdn.hackclub.com/019e8ce2-e0f4-776f-aeb8-23bc372cb367/screenshot_2026-06-03_151745.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "hack-yap",
+    "title": "Hack Yap",
+    "slug": "hack-yap",
+    "description": "A free, self-hosted team chat app for hackers: channels, threads, calls, screen share, listen-together music, live canvases and no-login huddle rooms in one tab. Built with my friend Aditya and hosted on our own Raspberry Pi server in India.",
+    "story": "Hack Yap started because my friends and I were juggling a group chat, a call app and a shared playlist just to build things together at 3am. So Aditya and I built one place for all of it. It has workspaces with channels, private channels, threads and DMs; one-click voice and video calls with screen share, picture-in-picture, reactions and raise hand; and Frequency, a listen-together music player that streams from YouTube, YouTube Music and SoundCloud with synced lyrics. On top of that we added live collaborative canvases, custom badges and channel managers, illustrated character avatars I designed as SVGs, and Huddles: temporary rooms anyone can start from the homepage without an account, which delete themselves 3 hours after everyone leaves. Instead of renting cloud servers, we self-host the whole thing on a Raspberry Pi in India running Docker behind a Cloudflare Tunnel, so every conversation is stored on hardware we own, every connection is encrypted, and calls are never recorded. Every push to GitHub auto-deploys to the Pi. Building it taught me real-time systems with WebSockets and WebRTC, access control, database migrations, self-hosting, privacy-first design, and how to ship fast with a teammate without breaking production.",
+    "impact": [
+      "Self-hosted on our own Raspberry Pi server in India, with no third-party cloud storing chats",
+      "All connections encrypted (HTTPS, plus WebRTC DTLS-SRTP for calls); calls are never recorded",
+      "Huddle rooms and everything in them auto-delete 3 hours after everyone leaves",
+      "Users can delete messages, conversations, workspaces or their whole account themselves",
+      "No ads, no tracking, no selling data, with a plain-English privacy policy",
+      "Huddles: anyone can start a call room with chat and music, no login needed",
+      "Listen-together music synced for everyone in a channel, with lyrics",
+      "Multiple people can share screens at once, all shown big side by side",
+      "Live collaborative canvases, threads, private channels, badges and channel managers",
+      "Original SVG character avatars and workspace emblems, with no emoji in the UI",
+      "250 automated tests (180 end-to-end + 70 canvas)",
+      "Auto-deploys from GitHub to the Pi on every push",
+      "Built together with Aditya Singh"
+    ],
+    "date": "2026-12-03",
+    "status": "active",
+    "type": "flagship",
+    "github": "https://github.com/hridhaan-s/frequency",
+    "live": "",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/01a23c51-f2b7-7da2-9b03-68f2af7f38bd/00-cover.png",
+    "technologies": [
+      "Node.js",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "WebSockets",
+      "WebRTC",
+      "SQLite",
+      "yt-dlp",
+      "Web Push",
+      "Service Workers",
+      "Docker",
+      "Cloudflare Tunnel",
+      "Raspberry Pi"
+    ],
+    "tags": [
+      "flagship",
+      "chat",
+      "real-time",
+      "webrtc",
+      "music",
+      "self-hosted",
+      "raspberry-pi",
+      "privacy",
+      "open-source",
+      "hack-club",
+      "collab"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/01a23c51-f68d-7eb9-b73b-d5b5c0dbc157/01-home.png",
+      "https://cdn.hackclub.com/01a23c51-f8a1-73cb-be67-7abf3e646c7d/02-huddle-join.png",
+      "https://cdn.hackclub.com/01a23c51-fab9-7e93-a96e-1b2c9a80142f/03-chat.png",
+      "https://cdn.hackclub.com/01a23c51-fd02-7bc4-9e8e-46ee84ccf514/04-huddle-room.png",
+      "https://cdn.hackclub.com/01a23c51-ff63-789b-9475-a1bf4ac79052/05-call.png",
+      "https://cdn.hackclub.com/01a23c52-01f9-7a85-b960-12545895f17d/06-canvas.png",
+      "https://cdn.hackclub.com/01a23c52-03dd-74ad-a5b1-1f6dd39171f9/07-privacy.png"
+    ],
+    "skills": [
+      "Self-Hosting"
+    ]
+  },
+  {
+    "id": "flag-it",
+    "title": "Flag It",
+    "slug": "flag-it",
+    "description": "A community-driven cyber safety platform designed to help people report scams, fraud, and suspicious activity while raising awareness about cybercrime.",
+    "story": "Flag It started from frustration. I kept seeing people lose money, accounts, and trust to online scams that could have been avoided with better awareness. Rather than just talking about the problem, I decided to build something around it. The platform allows people to anonymously report scams and suspicious activity while helping spread cyber safety awareness. This became one of my favorite projects because it wasn't just another website—it was built around protecting people. The response was far stronger than expected and helped drive significant attention to BitBuzz.",
+    "impact": [
+      "Built to increase cybercrime awareness",
+      "Anonymous and free reporting system",
+      "Focused on scam and fraud prevention",
+      "Generated significant community engagement",
+      "Contributed to 10,000+ additional site visits",
+      "One of my favorite projects to build"
+    ],
+    "date": "2026-06-04",
+    "status": "active",
+    "type": "social-impact",
+    "github": "",
+    "live": "https://www.bitbuzz.app/flag-it",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8f5f-664f-736e-a37a-9abb4321a2cc/screenshot_2026-06-04_024700.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "cybersecurity",
+      "social-impact",
+      "community",
+      "awareness",
+      "bitbuzz"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f5f-5fa7-7d74-bd47-c1de992fad5c/screenshot_2026-06-04_024634.png",
+      "https://cdn.hackclub.com/019e8f5f-61ef-7464-b05d-a6e26fc3e071/screenshot_2026-06-04_024639.png",
+      "https://cdn.hackclub.com/019e8f5f-63e8-7009-9f05-e62cf8e41cc6/screenshot_2026-06-04_024649.png",
+      "https://cdn.hackclub.com/019e8f5f-664f-736e-a37a-9abb4321a2cc/screenshot_2026-06-04_024700.png",
+      "https://cdn.hackclub.com/019e8f5f-684d-7ecd-b915-c20fe383dd17/screenshot_2026-06-04_024621.png"
+    ],
+    "skills": [
+      "Community Reporting"
+    ]
+  },
+  {
     "id": "xerxes",
     "title": "Xerxes",
     "slug": "xerxes",
@@ -275,7 +230,6 @@
       "CSS",
       "JavaScript",
       "MediaPipe",
-      "Computer Vision",
       "Chrome Extensions API"
     ],
     "tags": [
@@ -290,6 +244,9 @@
       "https://cdn.hackclub.com/019f3e2d-f663-7070-be3e-7d6fa69045de/screenshot_2026-07-08_013257.png",
       "https://cdn.hackclub.com/019f3e2c-6a3c-7ced-8f2a-f5e6d2a6c022/screenshot_2026-07-08_011844.png",
       "https://cdn.hackclub.com/019f3e2c-6d56-7d20-b116-d5fbedd01f2b/screenshot_2026-07-08_012033.png"
+    ],
+    "skills": [
+      "Computer Vision"
     ]
   },
   {
@@ -297,1569 +254,1189 @@
     "title": "Flag It Guardian for Hack Club",
     "slug": "flagit-guardian",
     "description": "A Slack bot deployed on Hack Club Nest that detects fraud-related discussions and guides users to report scams through Flag It.",
-
-"story": "Flag It Guardian was built as an extension of Flag It, a cyber safety initiative by BitBuzz focused on helping people report scams, fraud, phishing, and online threats. While building Flag It, I realized that many victims never actively search for reporting resources, even after discussing scams publicly. To solve this, I built Flag It Guardian for the Hack Club Slack workspace. The bot automatically detects fraud-related discussions and provides users with a direct path to report incidents through Flag It. The project was deployed on Hack Club Nest and configured to run 24/7 using PM2, making it one of my first fully deployed cloud-hosted automation projects. Beyond cybersecurity awareness, the project taught me how to work with Slack APIs, cloud infrastructure, deployment pipelines, environment management, and production services.",
-
-"impact": [
-"Deployed to Hack Club Nest",
-"Integrated into Hack Club Slack",
-"Provides 24/7 scam awareness messaging",
-"Automatically detects fraud-related discussions",
-"Directs users to Flag It reporting platform",
-"Built as an extension of the Flag It cyber safety initiative"
-],
-
-"date": "2026-06-14",
-
-"status": "active",
-
-"type": "cybersecurity",
-
-"github": "https://github.com/hridhaan-s/flagit-guardian",
-
-"live": "https://www.bitbuzz.app/flag-it",
-
-"featured": true,
-
-"coverImage": "https://cdn.hackclub.com/019ec2d3-5846-7467-bcea-b40e69efced8/screenshot_2026-06-14_015453.png",
-
-"technologies": [
-"Node.js",
-"JavaScript",
-"Slack Bolt",
-"Slack API",
-"PM2",
-"Hack Club Nest",
-"GitHub"
-],
-
-"tags": [
-"cybersecurity",
-"social-impact",
-"hack-club",
-"slack-bot",
-"community",
-"bitbuzz"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019ec2d3-5846-7467-bcea-b40e69efced8/screenshot_2026-06-14_015453.png",
-"https://cdn.hackclub.com/019ec2d3-5a3f-70c1-a5ef-36d3df494075/screenshot_2026-06-14_021105.png",
-"https://cdn.hackclub.com/019ec2d3-5bbd-75f9-814e-1749599b2c5d/screenshot_2026-06-14_022923.png"
-]
-}
-,
-{
-"id": "opportunity-feed",
-"title": "Opportunity Feed",
-"slug": "opportunity-feed",
-
-"description": "A curated feed of hackathons, fellowships, competitions, bounties, internships, and student opportunities from around the world.",
-
-"story": "Opportunity Feed was built around a simple idea: students miss great opportunities because they never hear about them. The platform aggregates hackathons, fests, fellowships, competitions, bounties, and other opportunities into a single feed. Beyond helping students discover opportunities, it also became a useful tool for growing the BitBuzz community and building what eventually became the BitBuzz Squad—a global team of student builders, contributors, and volunteers.",
-
-"impact": [
-"Aggregated opportunities from multiple sources",
-"Helped students discover hackathons and fellowships",
-"Used to recruit members for the BitBuzz Squad",
-"Supported community growth and engagement",
-"Created a central hub for student opportunities"
-],
-
-"date": "2026-06-04",
-
-"status": "active",
-
-"type": "community",
-
-"github": "",
-"live": "https://www.bitbuzz.app/opportunity",
-
-"featured": true,
-
-"coverImage": "https://cdn.hackclub.com/019e8f63-28d7-7ca8-b49e-75790c81479d/screenshot_2026-06-04_025644.png",
-
-"technologies": [
-"HTML",
-"CSS",
-"JavaScript",
-"Community Building"
-],
-
-"tags": [
-"community",
-"students",
-"opportunities",
-"hackathons",
-"bitbuzz"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8f63-28d7-7ca8-b49e-75790c81479d/screenshot_2026-06-04_025644.png",
-"https://cdn.hackclub.com/019e8f63-2b1b-71d9-83af-fb913c75bc5d/screenshot_2026-06-04_025719.png",
-"https://cdn.hackclub.com/019e8f63-2d26-7de3-987b-ce4262b25465/screenshot_2026-06-04_025725.png",
-"https://cdn.hackclub.com/019e8f63-2f52-78b5-8ff0-90ae0278d812/screenshot_2026-06-04_025734.png",
-"https://cdn.hackclub.com/019e8f63-31b8-7bc2-b8d9-7923697f6ba8/screenshot_2026-06-04_025742.png"
-]
-}
-,
-    {
-  "id": "sketchyy",
-  "title": "Sketchyy",
-  "slug": "sketchyy",
-  "description": "A dynamic scam shield and utility platform for travelers, enabling users to track live local crime/scam data, view real-time weather maps, and navigate safely with an interactive scroll-reactive compass.",
-  "story": "Sketchyy was built to solve a real-world problem for travelers: walking into unfamiliar places completely blind to local scams and high-crime areas. Acting as a digital 'scam shield,' it aggregates safety alerts, local weather data, and live map views into one sober, highly accessible dashboard. To make the interface feel alive and premium, I engineered a minimalist, custom CSS compass widget that spins dynamically as the user scrolls down the page, acting as an anchor for fellow travelers.",
-  "impact": [
-    "Approved for the Hack Club Off-Track Program",
-    "Secured a $60 travel grant from Hack Club for a real-world trip to Mussoorie",
-    "Tracked 5.15 hours of highly focused development time through Hackatime",
-    "Integrated live weather, map systems, and local scam prevention databases",
-    "Designed a custom, hardware-independent scroll-responsive UI compass widget"
-  ],
-  "date": "2026-06-17",
-  "status": "completed",
-  "type": "software",
-  "github": "https://github.com/hridhaan-s/scam-shield-Sketchyy-",
-  "live": "https://sketchyy-app.vercel.app/",
-  "featured": true,
-  "coverImage": "https://cdn.hackclub.com/019ed1b3-426f-730f-aa91-d07d2948877e/screenshot_2026-06-17_000000.png",
-  "technologies": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "APIs",
-    "Cyber Security",
-    "Geolocation Mapping"
-  ],
-  "tags": [
-    "cybersecurity",
-    "travel",
-    "open-source",
-    "hack-club",
-    "social-impact",
-    "tool"
-  ],
-  "gallery": [
-    "https://cdn.hackclub.com/019ed1b3-426f-730f-aa91-d07d2948877e/screenshot_2026-06-17_000000.png"
-  ]
-}
-    ,
-    {
-"id": "3am-ysws",
-"title": "3AM YSWS",
-"slug": "3am-ysws",
-
-"description": "An official Hack Club You Ship We Ship program and event site built around a dark-themed challenge where teens submitted projects at 3AM and earned rewards for shipping creative work late into the night.",
-
-"story": "3AM YSWS was an official Hack Club program I organized around a simple but powerful idea: give teens a dark-themed build challenge that felt exciting, unusual, and rewarding. The site and program encouraged participants to create and submit projects during the 3AM theme, turning the experience into something more playful and motivating than a normal submission page. Beyond just building the website, I helped shape the event itself so it felt like a real program with a clear identity, a strong theme, and a proper reward-driven structure. It was one of those projects where the website and the event were tightly connected, and that made the whole thing feel much more alive.",
-
-"impact": [
-"Official Hack Club YSWS program with more than $13,000 of funding from HQ and event site",
-"Organized a themed build challenge for getting 1000 teens to ship 1000 hours",
-"Centered around dark-theme project submissions",
-"Helped motivate participants through rewards",
-"Combined program design with site execution"
-],
-
-"date": "2026-08-31",
-
-"status": "completed",
-
-"type": "ysws",
-
-"github": "https://github.com/hackclub/3am-ysws",
-
-"live": "https://3am.hackclub.com",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019fbc21-d1b1-7a17-b333-b8a0a17e9e50/screenshot_2026-08-01_123025.png",
-
-"technologies": [
-"HTML",
-"CSS",
-"JavaScript",
-"Program Design",
-"Community Building"
-],
-
-"tags": [
-"ysws",
-"hack-club",
-"community",
-"event",
-"dark-theme"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019fbc21-d436-7447-8125-bc78be9b3d2d/screenshot_2026-08-01_123042.png",
-"https://cdn.hackclub.com/019fbc21-d691-7431-8797-509089d2da21/screenshot_2026-08-01_123053.png",
-"https://cdn.hackclub.com/019fbc21-d909-74f5-a808-9b3d105bb96d/screenshot_2026-08-01_123100.png",
-"https://cdn.hackclub.com/019fbc21-db9e-73ab-87d2-6871d9adf635/screenshot_2026-08-01_123120.png",
-"https://cdn.hackclub.com/019fbc21-de70-7a72-9cca-70ff4f658592/screenshot_2026-08-01_123138.png",
-"https://cdn.hackclub.com/019fbc21-e0ad-7384-9f82-ee171dc4beb8/screenshot_2026-08-01_123152.png",
-"https://cdn.hackclub.com/019fbc21-e355-7029-a12d-91abefc3e7be/screenshot_2026-08-01_123113.png"
-]
-}
-    ,
-    {
-"id": "ciphercat",
-"title": "CipherCat",
-"slug": "ciphercat",
-
-"description": "A Slack bot built for Hack Club that transforms messages into Morse code, decodes hidden transmissions, and delivers secret messages through CipherMail. Designed as a fun community utility with a cat-themed personality and thread-based interactions.",
-
-"story": "CipherCat started as a small experiment to learn how Slack bots actually work. Rather than building another generic utility bot, I wanted to create something playful that people would genuinely use. Built using Slack Bolt and Socket Mode, CipherCat responds to mentions, translates messages to and from Morse code, and can even deliver custom messages directly to another user's DMs through CipherMail. The project was designed, developed, and deployed in a single afternoon, making it one of my fastest shipped products. Beyond the bot itself, CipherCat taught me Slack APIs, event-driven systems, OAuth scopes, Socket Mode, bot permissions, and production debugging.",
-
-"impact": [
-"Built and deployed my first Slack bot",
-"Integrated with the Hack Club Slack workspace",
-"Supports Morse code encoding and decoding",
-"Features CipherMail for user-to-user message delivery",
-"Uses Slack Bolt and Socket Mode for real-time communication",
-"Introduced a custom mascot-driven user experience",
-"Shipped from idea to production in a single day"
-],
-
-"date": "2026-06-25",
-
-"status": "active",
-
-"type": "bot",
-
-"github": "",
-"live": "",
-
-"featured": true,
-
-"coverImage": "https://cdn.hackclub.com/019efe71-6eee-7123-a523-a4468c9441b4/screenshot_2026-06-25_162538.png",
-
-"technologies": [
-"JavaScript",
-"Node.js",
-"Slack Bolt",
-"Slack API",
-"Socket Mode",
-"OAuth",
-"Event Driven Architecture"
-],
-
-"tags": [
-"bot",
-"slack",
-"hack-club",
-"javascript",
-"nodejs",
-"automation",
-"community",
-"tooling",
-"ciphercat"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019efe71-7124-7c8b-9411-5aaccec4b3b5/screenshot_2026-06-25_162819.png",
-"https://cdn.hackclub.com/019efe71-7356-7192-b083-53af31bbf6bd/screenshot_2026-06-25_162919.png",
-"https://cdn.hackclub.com/019efe71-756b-7caf-8b03-3e7492f9cc50/screenshot_2026-06-25_162959.png",
-"https://cdn.hackclub.com/019efe71-77c0-7ee1-a300-aa053440d918/screenshot_2026-06-25_163008.png",
-"https://cdn.hackclub.com/019efe71-7a1d-72db-8f8f-15a6910afe24/screenshot_2026-06-25_163059.png",
-"https://cdn.hackclub.com/019efe71-7c32-7ab2-850e-6050a8f416ba/screenshot_2026-06-25_163049.png"
-]
-}
-
-    ,
+    "story": "Flag It Guardian was built as an extension of Flag It, a cyber safety initiative by BitBuzz focused on helping people report scams, fraud, phishing, and online threats. While building Flag It, I realized that many victims never actively search for reporting resources, even after discussing scams publicly. To solve this, I built Flag It Guardian for the Hack Club Slack workspace. The bot automatically detects fraud-related discussions and provides users with a direct path to report incidents through Flag It. The project was deployed on Hack Club Nest and configured to run 24/7 using PM2, making it one of my first fully deployed cloud-hosted automation projects. Beyond cybersecurity awareness, the project taught me how to work with Slack APIs, cloud infrastructure, deployment pipelines, environment management, and production services.",
+    "impact": [
+      "Deployed to Hack Club Nest",
+      "Integrated into Hack Club Slack",
+      "Provides 24/7 scam awareness messaging",
+      "Automatically detects fraud-related discussions",
+      "Directs users to Flag It reporting platform",
+      "Built as an extension of the Flag It cyber safety initiative"
+    ],
+    "date": "2026-06-14",
+    "status": "active",
+    "type": "cybersecurity",
+    "github": "https://github.com/hridhaan-s/flagit-guardian",
+    "live": "https://www.bitbuzz.app/flag-it",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019ec2d3-5846-7467-bcea-b40e69efced8/screenshot_2026-06-14_015453.png",
+    "technologies": [
+      "Node.js",
+      "JavaScript",
+      "Slack Bolt",
+      "Slack API",
+      "PM2",
+      "Hack Club Nest",
+      "GitHub"
+    ],
+    "tags": [
+      "cybersecurity",
+      "social-impact",
+      "hack-club",
+      "slack-bot",
+      "community",
+      "bitbuzz"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019ec2d3-5846-7467-bcea-b40e69efced8/screenshot_2026-06-14_015453.png",
+      "https://cdn.hackclub.com/019ec2d3-5a3f-70c1-a5ef-36d3df494075/screenshot_2026-06-14_021105.png",
+      "https://cdn.hackclub.com/019ec2d3-5bbd-75f9-814e-1749599b2c5d/screenshot_2026-06-14_022923.png"
+    ],
+    "skills": []
+  },
   {
-  "id": "mac-book-style-virtual-pc",
-  "title": "Mac-Book Style Virtual PC",
-  "slug": "mac-book-style-virtual-pc",
-
-  "description": "A Mac-OS style virtual PC i made to store files and open them anywhere from the world made it because it looked super cool to have something like that and had a lot applications for instance i used it to do my IT work on school pc and continue in my home and all files were saved",
-
-  "story": "A Mac-OS style virtual PC i made to store files and open them anywhere from the world made it because it looked super cool to have something like that and had a lot applications for instance i used it to do my IT work on school pc and continue in my home and all files were saved",
-
-  "impact": [
-    "Just a cool thing I made on a weekend :D",
-    "Live at Mac.hridhaan.me",
-    "Took around 7 hours to build"
-  ],
-
-  "date": "2026-06-03",
-
-  "status": "active",
-
-  "type": "web-app",
-
-  "github": "https://github.com/hridhaan-s/MAC",
-
-  "live": "https://mac.hridhaan.me",
-
-  "featured": true,
-
-  "coverImage": "https://cdn.hackclub.com/019e8cf5-4d4a-79ac-b4f8-0ede7973eaaf/screenshot_2026-06-03_153653.png",
-
-  "technologies": [
-    "HTML",
-    "JavaScript",
-    "CSS"
-  ],
-
-  "tags": [
-    "tool",
-    "social",
-    "school-project",
-    "hackathon",
-    "client-work",
-    "learning",
-    "personal",
-    "open-source"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8cf5-46f3-76b7-88ab-04bb3589f196/screenshot_2026-06-03_153702.png",
-    "https://cdn.hackclub.com/019e8cf5-492d-7f72-b4d3-f50a69abdb13/screenshot_2026-06-03_153715.png",
-    "https://cdn.hackclub.com/019e8cf5-4b89-7f04-8e7f-17dc20848705/screenshot_2026-06-03_153804.png",
-    "https://cdn.hackclub.com/019e8cf5-4d4a-79ac-b4f8-0ede7973eaaf/screenshot_2026-06-03_153653.png",
-    "https://cdn.hackclub.com/019e8cf7-7612-74ac-a94b-7fada8d72f99/screenshot_2026-06-03_154012.png",
-    "https://cdn.hackclub.com/019e8cf7-7836-7ff7-9c90-51bb7a00aafb/screenshot_2026-06-03_154105.png"
-  ]
-},
-{
-"id": "buzz-letter",
-"title": "Buzz Letter",
-"slug": "buzz-letter",
-
-"description": "The official digital newsletter platform of my school, serving over 4,000 active readers and showcasing student stories, achievements, and events.",
-
-"story": "Built during the Summer Vacation of 2026, Buzz Letter became the official digital newsletter platform for my school, serving a community of over 4,000 active readers. As the School Captain (ICT) for the 2025–26 session, I led the initiative from concept to launch, designing both the platform and its public-facing website. The project was one of the major objectives of my term and extended far beyond coding. I coordinated with student council members, collaborated closely with the Literature Team, and helped establish a workflow for creating, reviewing, and publishing content. Through this experience, I learned valuable lessons in leadership, project management, delegation, and working with teams toward a shared goal. What began as a technical project evolved into a school-wide publishing platform that gave students a voice, improved communication, and created a lasting digital record of school events and achievements.",
-
-"impact": [
-"Official school newsletter platform",
-"Served 4,000+ active readers",
-"Led as School Captain (ICT) 2025–26",
-"Managed collaboration between Council and Literature teams",
-"Created a sustainable publishing workflow",
-"One of the major objectives completed during my term"
-],
-
-"date": "2026-06-04",
-
-"status": "active",
-
-"type": "leadership",
-
-"github": "",
-"live": "https://www.bitbuzz.app/Ambassadors",
-
-"featured": true,
-
-"coverImage": "https://cdn.hackclub.com/019e8f65-5379-7c36-9661-662529f7ae66/screenshot_2026-06-04_025908.png",
-
-"technologies": [
-"HTML",
-"CSS",
-"JavaScript",
-"Content Management"
-],
-
-"tags": [
-"leadership",
-"school",
-"newsletter",
-"community",
-"publishing"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8f65-4c2d-78ba-9656-fdfd212127d9/screenshot_2026-06-04_025844.png",
-"https://cdn.hackclub.com/019e8f65-4e8e-7a69-bc29-c58f2e006583/screenshot_2026-06-04_025851.png",
-"https://cdn.hackclub.com/019e8f65-5163-7bf3-a3a2-62cac449819f/screenshot_2026-06-04_025857.png",
-"https://cdn.hackclub.com/019e8f65-5379-7c36-9661-662529f7ae66/screenshot_2026-06-04_025908.png",
-"https://cdn.hackclub.com/019e8f65-5592-796f-895b-17cf154507ca/screenshot_2026-06-04_025915.png"
-]
-}
-,
+    "id": "opportunity-feed",
+    "title": "Opportunity Feed",
+    "slug": "opportunity-feed",
+    "description": "A curated feed of hackathons, fellowships, competitions, bounties, internships, and student opportunities from around the world.",
+    "story": "Opportunity Feed was built around a simple idea: students miss great opportunities because they never hear about them. The platform aggregates hackathons, fests, fellowships, competitions, bounties, and other opportunities into a single feed. Beyond helping students discover opportunities, it also became a useful tool for growing the BitBuzz community and building what eventually became the BitBuzz Squad—a global team of student builders, contributors, and volunteers.",
+    "impact": [
+      "Aggregated opportunities from multiple sources",
+      "Helped students discover hackathons and fellowships",
+      "Used to recruit members for the BitBuzz Squad",
+      "Supported community growth and engagement",
+      "Created a central hub for student opportunities"
+    ],
+    "date": "2026-06-04",
+    "status": "active",
+    "type": "community",
+    "github": "",
+    "live": "https://www.bitbuzz.app/opportunity",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8f63-28d7-7ca8-b49e-75790c81479d/screenshot_2026-06-04_025644.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "community",
+      "students",
+      "opportunities",
+      "hackathon",
+      "bitbuzz"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f63-28d7-7ca8-b49e-75790c81479d/screenshot_2026-06-04_025644.png",
+      "https://cdn.hackclub.com/019e8f63-2b1b-71d9-83af-fb913c75bc5d/screenshot_2026-06-04_025719.png",
+      "https://cdn.hackclub.com/019e8f63-2d26-7de3-987b-ce4262b25465/screenshot_2026-06-04_025725.png",
+      "https://cdn.hackclub.com/019e8f63-2f52-78b5-8ff0-90ae0278d812/screenshot_2026-06-04_025734.png",
+      "https://cdn.hackclub.com/019e8f63-31b8-7bc2-b8d9-7923697f6ba8/screenshot_2026-06-04_025742.png"
+    ],
+    "skills": [
+      "Community Building"
+    ]
+  },
   {
-  "id": "404-error-page",
-  "title": "404-error-page",
-  "slug": "404-error-page",
-
-  "description": "Heyy!! I made this 404 error page for my sites made it look hacky and space themed. This was an submission for YSWS Boba drops in Hack Club for a 5$ boba tea grant took around 1.5hrs to build. Thanks for your time!!",
-
-  "story": "Heyy!! I made this 404 error page for my sites made it look hacky and space themed. This was an submission for YSWS Boba drops in Hack Club for a 5$ boba tea grant took around 1.5hrs to build. Thanks for your time!!",
-
-  "impact": [
-    "Used in some of my projects, got a grant of 5$"
-  ],
-
-  "date": "2026-06-03",
-
-  "status": "completed",
-
-  "type": "web-app",
-
-  "github": "https://github.com/hridhaan-s/404-error-page",
-
-  "live": "https://404-error-page-seven.vercel.app/",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019e8ed3-a560-7527-97bf-9b4bb5603d7d/image.png",
-
-  "technologies": [
-    "HTML",
-    "CSS"
-  ],
-
-  "tags": [
-    "hackathon",
-    "open-source",
-    "social",
-    "school-project",
-    "client-work",
-    "tool",
-    "learning",
-    "personal"
-  ],
-
-  "gallery": [
-    "https://cdn.example.com/img1.jpg",
-    "https://cdn.example.com/img2.png"
-  ]
-}
-,
-{
-"id": "the-big-bang",
-"title": "The Big Bang",
-"slug": "the-big-bang",
-
-"description": "So.. I like space a lot and it all began with The Big Bang hence, I made a story board like site where anyone can know about how it was all formed and this was accomplished with 3hrs tracked with proper Hackatime and timelapse and in HTML, CSS and JS and the main thing which makes this crazy good is the Interstellar theme music in back ground this one of the peak projects which i liked to make and seeing it again and again is fun ",
-
-"story": "",
-
-"impact": [
-"Got a grant of 20$ from Hack Club YSWS Trailit"
-],
-
-"date": "2026-05-25",
-
-"status": "completed",
-
-"type": "web-app",
-
-"github": "https://github.com/hridhaan-s/The-Big-Bang",
-
-"live": "https://the-big-bang-project.netlify.app",
-
-"featured": true,
-
-"coverImage": "https://cdn.hackclub.com/019e8edc-d690-7ca1-a4ab-4504f0a60a8d/screenshot_2026-06-04_002934.png",
-
-"technologies": [
-"HTML",
-"CSS",
-"JavaScript"
-],
-
-"tags": [
-"personal",
-"learning",
-"open-source"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8edc-d9a7-73a6-9a0f-493d1ceec541/screenshot_2026-06-04_002945.png",
-"https://cdn.hackclub.com/019e8edc-dbb1-766e-9976-443be09cb765/screenshot_2026-06-04_002957.png"
-]
-}
-,
-    {
-  "id": "keeb-rewards-store",
-  "title": "KEEB Rewards Store",
-  "slug": "keeb-rewards-store",
-
-  "description": "The frontend shop interface for Hack Club's KEEB hardware-keyboard YSWS program, built to showcase and distribute custom keyboard rewards.",
-
-  "story": "I contributed to Hack Club's ecosystem by building the frontend for the KEEB Rewards Store, a dedicated shop for the custom hardware-keyboard YSWS (You Ship We Ship) program. My work focused on creating an intuitive, clean interface for participants to browse and claim their keyboard gear. This project was built as an open-source contribution under the Fix Hack Club initiative, which allowed me to dive deeper into component-driven development and fine-tune the user experience for the community.",
-
-  "impact": [
-    "Built the frontend interface for a major Hack Club hardware program",
-    "Received a $40 grant as part of the Fix Hack Club initiative",
-    "Contributed directly to the open-source Hack Club ecosystem"
-  ],
-
-  "date": "2026-06-17",
-
-  "status": "completed",
-
-  "type": "open-source",
-
-  "github": "https://github.com/hridhaan-s",
-  "live": "",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019ed2f2-3c19-7a7b-9e30-202c6cdc1d39/_r6igml0.png",
-
-  "technologies": [
-    "Astro",
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "Git",
-    "VS Code"
-  ],
-
-  "tags": [
-    "open-source",
-    "frontend",
-    "hack-club",
-    "hardware",
-    "ysws-program"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019ed2f2-3c19-7a7b-9e30-202c6cdc1d39/_r6igml0.png",
-    "https://cdn.hackclub.com/019ed2f2-3e93-70f2-894f-351bd22f97e4/_rcs7906.png",
-    "https://cdn.hackclub.com/019ed2f2-40e5-7eab-86f5-9e37a122d446/_r22udwl.png",
-    "https://cdn.hackclub.com/019ed2f2-434b-7b4e-8a1a-4a57b4a86c0c/_rk9mhzb.png",
-    "https://cdn.hackclub.com/019ed2f2-45d7-714c-a2ac-dee49118e3c8/_rergy82.png"
-  ]
-}
-    ,
-{
-"id": "decision",
-"title": "Decision",
-"slug": "decision",
-
-"description": "Heyy! So i was thinking to make a good project then i thought of 3 ideas but i was confused how to decide so i apparently dropped those 3 ideas for now and made a project that helps you decide !!! Black and white theme as required!!\n\nthank you for your time!!",
-
-"story": "",
-
-"impact": [
-"Made for YSWS Boba Drops in Hack Club"
-],
-
-"date": "2026-01-04",
-
-"status": "completed",
-
-"type": "web-app",
-
-"github": "https://github.com/hridhaan-s/Decision",
-
-"live": "https://decision-tan.vercel.app",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019e8ee3-4b82-7c02-b31d-ad7741f64eb0/screenshot_2026-06-04_003745.png",
-
-"technologies": [],
-
-"tags": [],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8ee3-4d2c-7d16-8ee2-628da5305e0c/screenshot_2026-06-04_003756.png",
-"https://cdn.hackclub.com/019e8ee3-4eb2-7976-9027-e1ef0f7b16c0/screenshot_2026-06-04_003804.png"
-]
-}
-,
-{
-"id": "typer-robot",
-"title": "Typer Robot",
-"slug": "typer-robot",
-
-"description": "Currently WIP since last year dec\nA robo with a hardware similar to 3d printer except that has pen and not filament and same plotter mechanism to help me write low-value tasks like onpaper applications and other documents and save my precious time\n\n(P.s I am using arduino as i have that aldready)",
-
-"story": "",
-
-"impact": [
-"might make it someday ig :D"
-],
-
-"date": "2025-12-01",
-
-"status": "active",
-
-"type": "hardware",
-
-"github": "https://github.com/hridhaan-s/typer-robot",
-
-"live": "",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019e8eea-8731-7ca2-8462-05b2bce3fdda/image.png",
-
-"technologies": [
-"Arduino"
-],
-
-"tags": [],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8eea-4c32-71a0-902b-f878ce7a8cb5/image.png"
-]
-}
-,
-{
-"id": "luminous-space-theme-keychain",
-"title": "Luminous Space Theme Keychain",
-"slug": "luminous-space-theme-keychain",
-
-"description": "A PCB keychain that when plugged to a USB port will light up a LED. I Built with simple resistor-LED circuit and a custom USB edge connector, I wanted to make this to add this to my bag and keys that will look cool to flex and this will also teach and be my first PCB - Designing Project\n\nTools Used\n\nEasyEDA (online PCB design)",
-
-"story": "",
-
-"impact": [
-"Made for Blueprint in Hack Club",
-"Made just for fun :D"
-],
-
-"date": "2026-02-01",
-
-"status": "completed",
-
-"type": "hardware",
-
-"github": "https://github.com/hridhaan-s/Luminous-Space-theme-Keychain/tree/main",
-
-"live": "",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019e8eef-1d9b-78fc-92a9-50f5369b294f/image.png",
-
-"technologies": [
-"EasyEDA"
-],
-
-"tags": [],
-
-"gallery": ["https://cdn.hackclub.com/019e8eec-cbbf-7616-a8a6-ae34254f8c99/image.png"]
-}
-,
-{
-"id": "hack-club-help-contribution",
-"title": "Help! | Hack Club",
-"slug": "hack-club-help-contribution",
-
-"description": "This is Open contribution i did for this page of https://help.hackclub.com/\nHelp! | Hack Club\nThe official Hack Club help website. Swing by #help on Slack if you have any questions!",
-
-"story": "",
-
-"impact": [
-"Huge Impact reaches 12k+ Monthly Views atleast",
-"Subdomain of a site with 19 Million+ Visits"
-],
-
-"date": "2026-06-02",
-
-"status": "completed",
-
-"type": "open-source",
-
-"github": "https://github.com/hridhaan-s/help",
-
-"live": "https://help.hackclub.com/",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019e8ef6-b84d-7ecf-96f7-0667ef5c2197/screenshot_2026-06-04_005604.png",
-
-"technologies": [],
-
-"tags": [
-"open-source"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8ef6-b641-7dbf-a170-65abd62aaf2c/screenshot_2026-06-04_005552.png",
-"https://cdn.hackclub.com/019e8ef6-ba48-7a8d-ab5b-e5f52efd2672/screenshot_2026-06-04_005613.png",
-"https://cdn.hackclub.com/019e8ef6-bc05-7c68-84b7-37cee43a0ac7/screenshot_2026-06-04_005625.png",
-"https://cdn.hackclub.com/019e8f0a-84c7-7f7b-b5ff-a337d20e680e/image.png",
-"https://cdn.hackclub.com/019e8ef6-be1b-7bd0-abeb-f3955afb6670/screenshot_2026-06-04_005632.png"
-]
-}
-,
-{
-  "id": "arcade",
-  "title": "Arcade",
-  "slug": "arcade",
-
-  "description": "A Site I made for an YSWS(You Ship We Ship) Program at Hack Club where teens submit there projects related to theme of Arcade and get rewarded for there projects, I am also the organizer of this event",
-
-  "story": "",
-
-  "impact": [
-    "Made a guide as well",
-    "To be sponsored by hack club maybe to run"
-  ],
-
-  "date": "2026-06-04",
-
-  "status": "completed",
-
-  "type": "web-app",
-
-  "github": "https://github.com/hridhaan-s/Arcade",
-
-  "live": "https://arcade-ysws.vercel.app/",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019e7c6e-c5b8-7c74-9591-1b11693e32d1/image.png",
-
-  "technologies": [],
-
-  "tags": [
-    "web",
-    "ysws-program"
-  ],
-
-  "gallery": []
-}
-,
-{
-  "id": "ysws-catalog",
-  "title": "YSWS Catalog",
-  "slug": "ysws-catalog",
-
-  "description": "This is the Official Hack Club YSWS page where all the programs get listed and Massively Visited by the users there this is a sub domain to the domain with more than 19 Million+ Visits. I did Ui changes made the Nav Bar better added new features and revamped it like the Hack Club Main site. Around 3 PRs Done in total for this page which were merged.",
-
-  "story": "",
-
-  "impact": [
-    "200k+ Monthly Users Reached",
-    "A grant of ~100$ was received as a rewards from Hack Club"
-  ],
-
-  "date": "2026-05-28",
-
-  "status": "completed",
-
-  "type": "open-source",
-
-  "github": "https://github.com/hridhaan-s/YSWS-Catalog",
-
-  "live": "",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019e8f07-75a7-7d1b-8e7d-1e44318fefec/screenshot_2026-06-04_011610.png",
-
-  "technologies": [],
-
-  "tags": [
-    "open-source"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8f07-77d3-76dd-8958-5b91f936bc9c/screenshot_2026-06-04_011620.png",
-    "https://cdn.hackclub.com/019e8f07-7a1a-7cac-87cc-eaf228d0c50d/screenshot_2026-06-04_011535.png",
-    "https://cdn.hackclub.com/019e8f07-7c03-7151-8db2-48fb1fb75886/screenshot_2026-06-04_011543.png",
-    "https://cdn.hackclub.com/019e8f07-7e42-788d-9362-1545893c34da/screenshot_2026-06-04_011553.png",
-    "https://cdn.hackclub.com/019e8f07-804d-77f3-ba73-fe69aa7ea20c/screenshot_2026-06-04_011558.png",
-    "https://cdn.hackclub.com/019e8f0a-84c7-7f7b-b5ff-a337d20e680e/image.png",
-    "https://cdn.hackclub.com/019e8f10-fa0a-7895-8a8b-bf9e80ae2417/screenshot_2026-06-04_012624.png",
-    "https://cdn.hackclub.com/019e8f10-fbcb-764e-9b7f-c4775aad40c6/screenshot_2026-06-04_012639.png"
-  ]
-}
-,
-{
-  "id": "crchem",
-  "title": "CRCHEM",
-  "slug": "crchem",
-
-  "description": "I helped my chemistry teacher by making a site for her this was vibecoded tho as this was a submission for a program at Hack Club which needed websites that were vibecoded this website was approved by both and i got a grant of 5$ as well for this project took around an hour to make",
-
-  "story": "",
-
-  "impact": [
-    "Received a 5$ grant from Hack Club"
-  ],
-
-  "date": "2026-04-30",
-
-  "status": "completed",
-
-  "type": "web-app",
-
-  "github": "https://github.com/hridhaan-s/CRCHEM",
-
-  "live": "https://crchemistry.web.app/",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019e8f1a-c83a-7fc2-b175-29da96ccaa44/screenshot_2026-06-04_013630.png",
-
-  "technologies": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "AI"
-  ],
-
-  "tags": [],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8f1a-c443-7bfc-948d-34ef589794b2/screenshot_2026-06-04_013650.png",
-    "https://cdn.hackclub.com/019e8f1a-c68f-715c-87c6-ddee55b798aa/screenshot_2026-06-04_013659.png"
-  ]
-}
-,
-{
-"id": "fund-manager",
-"title": "Fund Manager",
-"slug": "fund-manager",
-
-"description": "I made a platform that is only for me and my lil brother Ritvik where we manage and keep track of our funds it has everything i need and tbh this is not open sourced lol because this was a custom and special thing i wanted for me and ritvik :D",
-
-"story": "",
-
-"impact": [
-"Private project built specifically for me and Ritvik"
-],
-
-"date": "2025-12-01",
-
-"status": "completed",
-
-"type": "web-app",
-
-"github": "",
-
-"live": "",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019e8f22-a746-79e7-8a66-008b61d3f64a/screenshot_2026-06-04_014719.png",
-
-"technologies": [],
-
-"tags": [
-"personal"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8f22-a91d-7004-b688-0a4a8b5b219f/screenshot_2026-06-04_014540.png",
-"https://cdn.hackclub.com/019e8f22-ab25-75ab-9878-720d988e43fb/screenshot_2026-06-04_014600.png",
-"https://cdn.hackclub.com/019e8f22-ad08-7cd7-a900-e8dfecfe1b8b/screenshot_2026-06-04_014626.png",
-"https://cdn.hackclub.com/019e8f22-ae98-72c2-9134-55d3cd249ed2/screenshot_2026-06-04_014712.png"
-]
-}
-,
-  
-{
-  "id": "invoice-generator",
-  "title": "Invoice Generator",
-  "slug": "invoice-generator",
-
-  "description": "A streamlined invoice generation tool built to create professional invoices for contractual work with HQ staff, combining a clean workflow with polished output that makes billing faster, more reliable, and presentation-ready in seconds.",
-
-  "story": "Invoice Generator was built to solve a problem I kept running into during my contractual work. I needed a quick and professional way to generate invoices for HQ staff without repeatedly editing templates or using bulky accounting software. Instead of relying on third-party tools, I built a lightweight web application tailored exactly to my workflow. The result is a simple, fast, and reliable invoice generator that produces clean, professional invoices whenever I need them. More than just another utility project, it became a tool I actively use, reinforcing one of my favorite ideas: the best software is often the software you build to solve your own problems.",
-
-  "impact": [
-    "Generated approximately $1200 worth of professional invoices",
-    "Built to streamline a real contractual invoicing workflow",
-    "Reduced repetitive manual invoice creation",
-    "Produces consistent, professional invoices within seconds"
-  ],
-
-  "date": "2026-08-01",
-
-  "status": "active",
-
-  "type": "web-app",
-
-  "github": "https://github.com/hridhaan-s/Invoice-generator-",
-
-  "live": "https://invoice.hridhaan.me",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019fbc1d-752b-770d-a190-6fa13e05a1be/screenshot_2026-08-01_122500.png",
-
-  "technologies": [
-    "HTML",
-    "CSS",
-    "JavaScript"
-  ],
-
-  "tags": [
-    "tool",
-    "productivity",
-    "finance",
-    "invoice",
-    "personal"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019fbc1d-77a7-797f-8954-b09fff7f6366/screenshot_2026-08-01_122505.png",
-    "https://cdn.hackclub.com/019fbc1d-7a43-792e-8776-6a21326b7254/screenshot_2026-08-01_122545.png"
-  ]
-}
-,
-
-{
-  "id": "pet-care-guide",
-  "title": "Pet Care Guide",
-  "slug": "pet-care-guide",
-
-  "description": "Submission for Woof YSWS for Hack Club project\n\nNot a pet fan tbh but still made it as it was a program\n\nThis is a Submission for Woof YSWS for Hack Club project. It also has an interactive chat-bot like thing called WoofGPT which fetches dog-related information from Wikipedia using JavaScript.\n\nI used the following:\n\nHTML\nCSS\nJavaScript\nWikipedia API *special thanks to my IT textbook ;)\n\nThank you for your time,\n\nHere is the total Hack Time{Build time} ~5hr 29 mins",
-
-  "story": "",
-
-  "impact": [
-    "Submission for Woof YSWS at Hack Club",
-    "Built in approximately 5 hours 29 minutes"
-  ],
-
-  "date": "2026-01-01",
-
-  "status": "completed",
-
-  "type": "web-app",
-
-  "github": "https://github.com/hridhaan-s/dog-care-guide",
-
-  "live": "https://dog-care-guide.vercel.app",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019e8f28-313d-762e-a6b0-bd3a0046535c/535484085-a26e56e0-0027-4ae4-ab0a-fb9415b1be1a.png",
-
-  "technologies": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "Wikipedia API"
-  ],
-
-  "tags": [],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8f28-3392-790b-a0da-6625283e267f/535336092-94e4710e-0dd0-48db-b508-6f3c04b662b1.png"
-  ]
-}
-,
-{
-"id": "bitbuzz-store",
-"title": "Bitbuzz Store",
-"slug": "bitbuzz-store",
-
-"description": "Made a site for to display stuff to display my brother's books he likes to write some books in his free time hence i made one place for all his books he has written, Although i m thinking of making a new version soon ig :D",
-
-"story": "",
-
-"impact": [
-"Created a dedicated platform for my brother's books"
-],
-
-"date": "2026-02-01",
-
-"status": "completed",
-
-"type": "web-app",
-
-"github": "https://github.com/hridhaan-s/Bitbuzz-Store",
-
-"live": "https://bitbuzz-store.vercel.app/",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019e8f32-032d-731b-b97e-18dcc9448eff/screenshot_2026-06-04_020327.png",
-
-"technologies": [],
-
-"tags": [
-"personal"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8f32-0552-788b-a739-54c238045837/screenshot_2026-06-04_020337.png",
-"https://cdn.hackclub.com/019e8f32-082e-7f3c-8fbe-96869b43ab6c/screenshot_2026-06-04_020352.png",
-"https://cdn.hackclub.com/019e8f32-0a5a-7ad5-889d-7345ba28d1ba/screenshot_2026-06-04_020402.png"
-]
-}
-,
-{
-  "id": "my-github-profile",
-  "title": "My GitHub Profile",
-  "slug": "my-github-profile",
-
-  "description": "The workshop behind the scrapbook. Open-source contributions, experiments, projects, and everything currently in progress.",
-
-  "story": "I spent a significant amount of time crafting my GitHub profile because it's where most of the actual building happens. Every repository, contribution, experiment, and project starts here before making its way into the scrapbook.",
-
-  "impact": [
-    "Primary hub for my code and open-source work",
-    "Home to personal projects and experiments",
-    "Tracks my development journey through repositories and contributions",
-    "Acts as the foundation behind most scrapbook entries"
-  ],
-
-  "date": "2026-06-04",
-
-  "status": "active",
-
-  "type": "git",
-
-  "github": "https://github.com/hridhaan-s",
-  "live": "https://github.com/hridhaan-s",
-
-  "featured": true,
-
-  "coverImage": "https://cdn.hackclub.com/019e8f35-7359-7928-b1fd-82805c45f4cc/screenshot_2026-06-04_020703.png",
-
-  "technologies": [
-    "Git",
-    "GitHub",
-    "Open Source"
-  ],
-
-  "tags": [
-    "git",
-    "open-source",
-    "portfolio",
-    "personal"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8f35-7359-7928-b1fd-82805c45f4cc/screenshot_2026-06-04_020703.png",
-    "https://cdn.hackclub.com/019e8f35-7542-779e-8e50-5e057ed9290d/screenshot_2026-06-04_020714.png",
-    "https://cdn.hackclub.com/019e8f35-771a-725c-bf15-d8079cd510aa/screenshot_2026-06-04_020727.png",
-    "https://cdn.hackclub.com/019e8f35-78e5-739b-999d-b1d16371473f/screenshot_2026-06-04_020736.png"
-  ]
-}
-,
-{
-  "id": "chanakya-ai",
-  "title": "Chanakya AI",
-  "slug": "chanakya-ai",
-
-  "description": "An AI Research & Fact-Checking Assistant built for BitBuzz, inspired by Chanakya's principles of strategy and wisdom. Designed to provide reliable answers while remaining highly efficient through multiple AI fallback systems.",
-
-  "story": "Built for BitBuzz as a practical AI assistant focused on reliability and accessibility. The biggest challenge wasn't creating another chatbot—it was making sure it remained available even when individual AI providers failed or ran out of credits. To solve this, I implemented multiple AI API fallbacks, allowing the system to switch providers seamlessly. The result is a fact-checking and research assistant that stays online, serves users for free, and remains surprisingly resilient.",
-
-  "impact": [
-    "Built for BitBuzz",
-    "Multiple AI provider fallback system",
-    "Designed to remain available even during API failures",
-    "Free for users through efficient resource management",
-    "Web search support integrated",
-    "Future plans include image generation and image search"
-  ],
-
-  "date": "2026-06-04",
-
-  "status": "active",
-
-  "type": "ai",
-
-  "github": "",
-  "live": "https://www.bitbuzz.app",
-
-  "featured": true,
-
-  "coverImage": "https://www.hridhaan.me/Screenshot%202026-05-09%20172557.png",
-
-  "technologies": [
-    "AI",
-    "JavaScript",
-    "APIs",
-    "Web Search"
-  ],
-
-  "tags": [
-    "ai",
-    "chatbot",
-    "fact-checking",
-    "web-search",
-    "bitbuzz",
-    "personal"
-  ],
-
-  "gallery": [
-    "https://www.hridhaan.me/Screenshot%202026-05-09%20172557.png"
-  ]
-}
-,
-{
-  "id": "delta-chatbot",
-  "title": "Delta",
-  "slug": "delta-chatbot",
-
-  "description": "A kid-friendly chatbot built using Code.org App Lab to make learning interactive and engaging.",
-
-  "story": "Built in Grade 8 for a school exhibition, Delta was one of my earliest AI-related projects. The goal was to create a simple and engaging chatbot that could interact with users and make learning more fun. Looking back, what makes this project special is that it was created before ChatGPT and modern AI assistants became widely known, making it one of my first experiments with conversational technology.",
-
-  "impact": [
-    "Built for a school exhibition",
-    "Created in Grade 8",
-    "One of my earliest AI-related projects",
-    "Built before ChatGPT became mainstream",
-    "Introduced students to conversational technology"
-  ],
-
-  "date": "2022-01-01",
-
-  "status": "archived",
-
-  "type": "ai",
-
-  "github": "",
-  "live": "https://studio.code.org/projects/applab/eFJQDYa32_soCLlC_LDQqevz9NOZDTksknNr-SSigYs",
-
-  "featured": false,
-
-  "coverImage": "https://www.hridhaan.me/assets/images/delta-chatbot.png",
-
-  "technologies": [
-    "Code.org App Lab",
-    "JavaScript",
-    "UI Design"
-  ],
-
-  "tags": [
-    "ai",
-    "education",
-    "school-project",
-    "archived",
-    "grade-8"
-  ],
-
-  "gallery": [
-    "https://www.hridhaan.me/assets/images/delta-chatbot.png",
-    "https://cdn.hackclub.com/019e8f40-ef00-764f-b158-323b802affac/screenshot_2026-06-04_022032.png",
-    "https://cdn.hackclub.com/019e8f40-f0ee-7a98-b69b-977791d866fa/screenshot_2026-06-04_022015.png",
-    "https://cdn.hackclub.com/019e8f40-f309-7abc-beea-612e3bba95d8/screenshot_2026-06-04_021953.png",
-    "https://cdn.hackclub.com/019e8f40-f4de-7e4b-8638-be08651a7137/screenshot_2026-06-04_021957.png",
-    "https://cdn.hackclub.com/019e8f40-f6ee-7095-8b4d-9abcfeced683/screenshot_2026-06-04_022008.png"
-  ]
-}
-,
-{
-  "id": "space-flappy-bird",
-  "title": "Space Flappy Bird",
-  "slug": "space-flappy-bird",
-
-  "description": "A space-themed version of the classic Flappy Bird built for fun using Code.org.",
-
-  "story": "One of my early game development experiments. I wanted to recreate the addictive gameplay of Flappy Bird while giving it a space-themed twist. The project was built primarily for fun and as an opportunity to learn more about game mechanics, collision systems, and player interaction.",
-
-  "impact": [
-    "Game development experiment",
-    "Built using Code.org",
-    "Learned game logic and collision detection",
-    "One of my earliest programming projects"
-  ],
-
-  "date": "2022-01-01",
-
-  "status": "archived",
-
-  "type": "game",
-
-  "github": "",
-  "live": "",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019e8f4a-2eae-7e5e-a58d-dfcbf5434198/image.png",
-
-  "technologies": [
-    "Code.org",
-    "JavaScript",
-    "Game Development"
-  ],
-
-  "tags": [
-    "game",
-    "experiment",
-    "space",
-    "archived"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8f4a-2eae-7e5e-a58d-dfcbf5434198/image.png"
-  ]
-}
-,
-{
-  "id": "the-vote-master",
-  "title": "The Vote Master",
-  "slug": "the-vote-master",
-
-  "description": "A live voting platform where anyone can launch a poll in seconds. Votes remain open for one hour before results are permanently archived in the Hall of Fame.",
-
-  "story": "Built for a BitBuzz event, The Vote Master was designed to make live community voting simple, fast, and engaging. Users could create polls instantly, collect votes in real time, and automatically archive the final results. The project was deployed for a real event and successfully handled more than 200 votes, making it one of my first projects used by a larger audience.",
-
-  "impact": [
-    "Used during a live event",
-    "Collected over 200 votes",
-    "Real-world deployment",
-    "Automated Hall of Fame system",
-    "Designed for fast community engagement"
-  ],
-
-  "date": "2026-06-04",
-
-  "status": "active",
-
-  "type": "web-app",
-
-  "github": "",
-  "live": "https://www.bitbuzz.app/toolbox",
-
-  "featured": true,
-
-  "coverImage": "https://cdn.hackclub.com/019e8f4f-ab93-75ca-b767-4c8875a6894d/screenshot_2026-06-04_023344.png",
-
-  "technologies": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "Firebase"
-  ],
-
-  "tags": [
-    "web-app",
-    "community",
-    "event",
-    "voting",
-    "bitbuzz"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8f4f-ab93-75ca-b767-4c8875a6894d/screenshot_2026-06-04_023344.png",
-    "https://cdn.hackclub.com/019e8f4f-ae35-76af-b1ce-950f60bb5093/screenshot_2026-06-04_023358.png",
-    "https://cdn.hackclub.com/019e8f4f-b051-7b60-b0e9-ef34284c12f6/screenshot_2026-06-04_023414.png"
-  ]
-}
-,
-    {
-  "id": "bookbridge-class-12-it-project",
-  "title": "BookBridge",
-  "slug": "bookbridge-class-12-it-project",
-
-  "description": "A Java Swing and MySQL powered desktop application developed as my CBSE Class 12 Information Technology final project. BookBridge modernizes library management by providing an intuitive interface for managing books, users, and database operations while showcasing software engineering principles through a professionally documented project.",
-
-  "story": "BookBridge was built as my Class 12 Information Technology final project, but I wanted it to go beyond the typical CRUD application. Instead of simply meeting the syllabus requirements, I treated it like a miniature software engineering project. I designed a clean Java Swing interface, integrated a MySQL database through JDBC, documented the complete development lifecycle, and even published the project as open source on GitHub. Along the way I learned about desktop application architecture, relational databases, object-oriented programming, Git, version control, software documentation, and writing professional technical reports. By the end, the project became much more than a school submission—it became one of my first fully documented software engineering projects.",
-
-  "impact": [
-    "Developed a complete Java Swing desktop application",
-    "Integrated MySQL with JDBC for persistent storage",
-    "Designed and documented a complete software engineering workflow",
-    "Published the project as open source on GitHub",
-    "Submitted as my CBSE Class XII Information Technology Final Project"
-  ],
-
-  "date": "2026-06-29",
-
-  "status": "completed",
-
-  "type": "school-project",
-
-  "github": "https://github.com/hridhaan-s/BookBridge",
-
-  "live": "https://user-cdn.hackclub-assets.com/019f0fe4-eb67-7b17-8c3c-e7756f2c3d11/Project%20File%20Class%2012%20IT%20Final%20.pdf",
-
-  "playable": "https://user-cdn.hackclub-assets.com/019f0fe4-eb67-7b17-8c3c-e7756f2c3d11/Project%20File%20Class%2012%20IT%20Final%20.pdf",
-
-  "featured": false,
-
-  "coverImage": "https://cdn.hackclub.com/019f0feb-342d-7bfe-acbb-e3208cb6b61c/screenshot_2026-06-26_164649.png",
-
-  "technologies": [
-    "Java",
-    "Swing",
-    "JDBC",
-    "MySQL",
-    "Apache NetBeans",
-    "Git",
-    "GitHub"
-  ],
-
-  "tags": [
-    "java",
-    "desktop",
-    "mysql",
-    "jdbc",
-    "cbse",
-    "school-project",
-    "open-source",
-    "library-management",
-    "bookbridge"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019f0feb-342d-7bfe-acbb-e3208cb6b61c/screenshot_2026-06-26_164649.png",
-    "https://cdn.hackclub.com/019f0feb-3793-7db4-a06d-e6ea3b270c49/screenshot_2026-06-26_164551.png",
-    "https://cdn.hackclub.com/019f0feb-3a8a-78be-8c1c-9f49e3ab31f6/screenshot_2026-06-26_160610.png",
-    "https://cdn.hackclub.com/019f0feb-3dbb-77da-8e20-02682168a66b/screenshot_2026-06-26_155133.png"
-  ]
-}
-    ,
-{
-  "id": "weather-intel",
-  "title": "Weather Intel",
-  "slug": "weather-intel",
-
-  "description": "A weather intelligence dashboard providing live weather conditions, AQI data, radar visualization, and safety analysis through multiple connected APIs.",
-
-  "story": "Weather Intel was one of my first projects built around external APIs. Originally developed as a feature for BitBuzz, it combined multiple weather and environmental data sources into a single dashboard. The project introduced me to working with real-time data, API integration, error handling, and building useful tools powered by live information rather than static content.",
-
-  "impact": [
-    "My first major API-powered project",
-    "Integrated multiple external APIs",
-    "Added as a feature to BitBuzz",
-    "Provides live weather and AQI data",
-    "Includes radar visualization and safety analysis"
-  ],
-
-  "date": "2026-06-04",
-
-  "status": "active",
-
-  "type": "web-app",
-
-  "github": "",
-  "live": "https://www.bitbuzz.app/",
-
-  "featured": true,
-
-  "coverImage": "https://cdn.hackclub.com/019e8f55-91a7-79ee-9650-356b55fcf3be/screenshot_2026-06-04_024050.png",
-
-  "technologies": [
-    "JavaScript",
-    "APIs",
-    "Weather APIs",
-    "AQI Data",
-    "Maps"
-  ],
-
-  "tags": [
-    "weather",
-    "api",
-    "dashboard",
-    "bitbuzz",
-    "real-time-data"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019e8f55-91a7-79ee-9650-356b55fcf3be/screenshot_2026-06-04_024050.png",
-    "https://cdn.hackclub.com/019e8f55-94b8-7b4d-b3bb-21cab4810e8d/screenshot_2026-06-04_024101.png",
-    "https://cdn.hackclub.com/019e8f55-96b0-7f6e-abad-34ce785001d5/screenshot_2026-06-04_024110.png",
-    "https://cdn.hackclub.com/019e8f55-991b-7781-a0ad-e160834daf9c/screenshot_2026-06-04_024128.png",
-    "https://cdn.hackclub.com/019e8f55-9b38-7f0a-afff-6c844c5d0373/screenshot_2026-06-04_024140.png"
-  ]
-}
-,
-{
-"id": "the-schoolwire-2026",
-"title": "The Summer SchoolWire 2026",
-"slug": "the-schoolwire-2026",
-
-"description": "A public summer challenge where students shared what they were building, reading, learning, and creating during their vacation.",
-
-"story": "The Summer SchoolWire 2026 was a community experiment built around a simple idea: make learning and building visible. Students could post what they were creating during their summer break, represent their school, and compete for prizes funded from grants I had previously earned. While the platform worked as intended, participation was lower than expected. Looking back, the biggest lesson wasn't technical—it was marketing. Building something people can use is only half the challenge; getting it in front of the right audience is equally important.",
-
-"impact": [
-"Community-building experiment",
-"Sponsored using my own grant money",
-"Supported student creators and builders",
-"Learned valuable lessons about distribution and marketing",
-"Successfully launched and operated as a public event"
-],
-
-"date": "2026-06-04",
-
-"status": "archived",
-
-"type": "community",
-
-"github": "",
-"live": "https://www.bitbuzz.app/the-school-wire-2026",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019e8f58-0fa8-72a3-8721-e5561df3d1f5/screenshot_2026-06-04_024418.png",
-
-"technologies": [
-"HTML",
-"CSS",
-"JavaScript",
-"Community Platform"
-],
-
-"tags": [
-"community",
-"event",
-"students",
-"bitbuzz",
-"experiment"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8f58-0fa8-72a3-8721-e5561df3d1f5/screenshot_2026-06-04_024418.png",
-"https://cdn.hackclub.com/019e8f58-0420-7147-86e9-6699da180607/screenshot_2026-06-04_024430.png",
-"https://cdn.hackclub.com/019e8f58-068c-7b00-a36f-8602f54cb0c9/screenshot_2026-06-04_024439.png",
-"https://cdn.hackclub.com/019e8f58-089f-7f5b-837d-b99a4e38e162/screenshot_2026-06-04_024454.png",
-"https://cdn.hackclub.com/019e8f58-0ac8-7dfd-abe9-d1a668fc1629/screenshot_2026-06-04_024508.png",
-"https://cdn.hackclub.com/019e8f58-0d2b-7672-b380-0fe3a269d8db/screenshot_2026-06-04_024513.png"
-]
-}
-,
-     {
-  "id": "twilara-mail",
-  "title": "Twilara Mail",
-  "slug": "twilara-mail",
-
-  "description": "A lightweight temporary mailbox system built for a school AI workshop that enables hundreds of students to receive GitHub verification emails without needing access to their personal inboxes or phones. Built using Cloudflare Email Routing, Google Apps Script, HTML, CSS and JavaScript.",
-
-  "story": "While preparing a school AI workshop, I ran into a practical problem: students were not allowed to bring phones into school, making GitHub's email verification process nearly impossible because many accounts use two-factor authentication. Instead of asking everyone to disable security features or create temporary accounts, I designed Twilara Mail. Using Cloudflare's catch-all email routing, every @twilara.lol email address forwards into a single mailbox. I then built a custom web interface that lets students search only for their own temporary email address and instantly view the complete verification email—including formatted HTML, links and verification codes—without ever opening Gmail. The project was designed, built and deployed in a single day and allowed the workshop to scale without requiring students to use their personal devices.",
-
-  "impact": [
-    "Solved a real operational problem for a live school workshop",
-    "Supports virtually unlimited temporary email aliases using Cloudflare Email Routing",
-    "Allows students without phones to complete GitHub verification",
-    "Built a custom searchable mailbox interface from scratch",
-    "Displays complete HTML emails including links, formatting and verification codes",
-    "Designed for temporary deployment with simple cleanup after the event"
-  ],
-
-  "date": "2026-07-08",
-
-  "status": "active",
-
-  "type": "developer-tool",
-
-  "github": "https://github.com/hridhaan-s/twilara-mail",
-
-  "live": "https://mail.twilara.lol",
-
-  "featured": true,
-
-  "coverImage": "https://cdn.hackclub.com/019f42d5-c749-762d-8f2f-585c0573f385/screenshot_2026-07-08_222701.png",
-
-  "technologies": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "Google Apps Script",
-    "Cloudflare Email Routing",
-    "Vercel",
-    "Gmail API"
-  ],
-
-  "tags": [
-    "tool",
-    "email",
-    "automation",
-    "cloudflare",
-    "google-apps-script",
-    "developer-tools",
-    "hack-club",
-    "workshop",
-    "productivity"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019f42d5-c95f-777d-a171-3ac5f0d7d72e/screenshot_2026-07-08_222751.png",
-    "https://cdn.hackclub.com/019f42d5-cb4e-75d6-9980-85d090371309/screenshot_2026-07-08_222801.png",
-    "https://cdn.hackclub.com/019f42d5-cd24-75bb-bdc4-4e1d75a86d65/screenshot_2026-07-08_222747.png"
-  ]
-},
-    {
-"id": "bitbuzz-store-v2",
-"title": "The BitBuzz Store V2",
-"slug": "bitbuzz-store-v2",
-
-"description": "A Site Made to Display my brother's books that he authored :D this is the latest version",
-
-"story": "",
-
-"impact": [
-"Built a dedicated platform for showcasing my brother's books"
-],
-
-"date": "2026-06-04",
-
-"status": "completed",
-
-"type": "web-app",
-
-"github": "https://github.com/hridhaan-s/Bitbuzz-Store",
-
-"live": "https://store.bitbuzz.app/",
-
-"featured": false,
-
-"coverImage": "https://cdn.hackclub.com/019e8fe9-0792-7af4-af6b-c9fb9f504534/screenshot_2026-06-04_052141.png",
-
-"technologies": [],
-
-"tags": [
-"personal"
-],
-
-"gallery": [
-"https://cdn.hackclub.com/019e8fe9-09af-7a62-87eb-c1a984e29a84/screenshot_2026-06-04_052157.png",
-"https://cdn.hackclub.com/019e8fe9-0bf1-7987-8d6d-311102fa6d87/screenshot_2026-06-04_052208.png",
-"https://cdn.hackclub.com/019e8fe9-0e5f-7df4-ba5e-91a474f4719f/screenshot_2026-06-04_052241.png"
-]
-}
-,
-
-
-{
-  "id": "hackatyper",
-  "title": "HackaTyper",
-  "slug": "hackatyper",
-
-  "description": "An interactive typing speed tester built custom for the global Hack Club community to test and improve their typing metrics.",
-
-  "story": "Built for the global Hack Club community, HackaTyper is an interactive typing speed tester designed to give builders a fun, engaging way to track and test their typing metrics. It brings a clean, developer-focused aesthetic to the classic typing test, making it a perfect fit for the Hack Club ecosystem.",
-
-  "impact": [
-    "Built natively for the global Hack Club community",
-    "Provides real-time interactive typing metrics and analytics",
-    "Designed with a sleek, hacker-friendly user interface"
-  ],
-
-  "date": "2026-06-11",
-
-  "status": "active",
-
-  "type": "web-app",
-
-  "github": "",
-  "live": "https://hackatyper.vercel.app/",
-
-  "featured": true,
-
-  "coverImage": "https://cdn.hackclub.com/019eb68d-8dbc-724e-b23e-45b453bc53f3/screenshot_2026-06-11_170746.png",
-
-  "technologies": [
-    "HTML",
-    "CSS",
-    "JavaScript"
-  ],
-
-  "tags": [
-    "web-app",
-    "tool",
-    "community",
-    "learning",
-    "personal"
-  ],
-
-  "gallery": [
-    "https://cdn.hackclub.com/019eb68d-8dbc-724e-b23e-45b453bc53f3/screenshot_2026-06-11_170746.png",
-    "https://cdn.hackclub.com/019eb68d-8f53-7b15-8b31-5247b395136e/screenshot_2026-06-11_172810.png",
-    "https://cdn.hackclub.com/019eb68d-90d7-7613-a63e-9cd20cdbc505/screenshot_2026-06-11_172858.png",
-    "https://cdn.hackclub.com/019eb68d-923e-7a2f-a26d-cfe1c3cabbed/screenshot_2026-06-11_172905.png",
-    "https://cdn.hackclub.com/019eb68d-943a-7991-9fe0-c5eda35dbdca/screenshot_2026-06-11_172914.png"
-  ]
-}
-
+    "id": "sketchyy",
+    "title": "Sketchyy",
+    "slug": "sketchyy",
+    "description": "A dynamic scam shield and utility platform for travelers, enabling users to track live local crime/scam data, view real-time weather maps, and navigate safely with an interactive scroll-reactive compass.",
+    "story": "Sketchyy was built to solve a real-world problem for travelers: walking into unfamiliar places completely blind to local scams and high-crime areas. Acting as a digital 'scam shield,' it aggregates safety alerts, local weather data, and live map views into one sober, highly accessible dashboard. To make the interface feel alive and premium, I engineered a minimalist, custom CSS compass widget that spins dynamically as the user scrolls down the page, acting as an anchor for fellow travelers.",
+    "impact": [
+      "Approved for the Hack Club Off-Track Program",
+      "Secured a $60 travel grant from Hack Club for a real-world trip to Mussoorie",
+      "Tracked 5.15 hours of highly focused development time through Hackatime",
+      "Integrated live weather, map systems, and local scam prevention databases",
+      "Designed a custom, hardware-independent scroll-responsive UI compass widget"
+    ],
+    "date": "2026-06-17",
+    "status": "completed",
+    "type": "software",
+    "github": "https://github.com/hridhaan-s/scam-shield-Sketchyy-",
+    "live": "https://sketchyy-app.vercel.app/",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019ed1b3-426f-730f-aa91-d07d2948877e/screenshot_2026-06-17_000000.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "APIs"
+    ],
+    "tags": [
+      "cybersecurity",
+      "travel",
+      "open-source",
+      "hack-club",
+      "social-impact",
+      "tool"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019ed1b3-426f-730f-aa91-d07d2948877e/screenshot_2026-06-17_000000.png"
+    ],
+    "skills": [
+      "Cyber Security",
+      "Geolocation Mapping"
+    ]
+  },
+  {
+    "id": "3am-ysws",
+    "title": "3AM YSWS",
+    "slug": "3am-ysws",
+    "description": "An official Hack Club You Ship We Ship program and event site built around a dark-themed challenge where teens submitted projects at 3AM and earned rewards for shipping creative work late into the night.",
+    "story": "3AM YSWS was an official Hack Club program I organized around a simple but powerful idea: give teens a dark-themed build challenge that felt exciting, unusual, and rewarding. The site and program encouraged participants to create and submit projects during the 3AM theme, turning the experience into something more playful and motivating than a normal submission page. Beyond just building the website, I helped shape the event itself so it felt like a real program with a clear identity, a strong theme, and a proper reward-driven structure. It was one of those projects where the website and the event were tightly connected, and that made the whole thing feel much more alive.",
+    "impact": [
+      "Official Hack Club YSWS program with more than $13,000 of funding from HQ and event site",
+      "Organized a themed build challenge for getting 1000 teens to ship 1000 hours",
+      "Centered around dark-theme project submissions",
+      "Helped motivate participants through rewards",
+      "Combined program design with site execution"
+    ],
+    "date": "2026-08-31",
+    "status": "completed",
+    "type": "ysws",
+    "github": "https://github.com/hackclub/3am-ysws",
+    "live": "https://3am.hackclub.com",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019fbc21-d1b1-7a17-b333-b8a0a17e9e50/screenshot_2026-08-01_123025.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "ysws",
+      "hack-club",
+      "community",
+      "event",
+      "dark-theme"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019fbc21-d436-7447-8125-bc78be9b3d2d/screenshot_2026-08-01_123042.png",
+      "https://cdn.hackclub.com/019fbc21-d691-7431-8797-509089d2da21/screenshot_2026-08-01_123053.png",
+      "https://cdn.hackclub.com/019fbc21-d909-74f5-a808-9b3d105bb96d/screenshot_2026-08-01_123100.png",
+      "https://cdn.hackclub.com/019fbc21-db9e-73ab-87d2-6871d9adf635/screenshot_2026-08-01_123120.png",
+      "https://cdn.hackclub.com/019fbc21-de70-7a72-9cca-70ff4f658592/screenshot_2026-08-01_123138.png",
+      "https://cdn.hackclub.com/019fbc21-e0ad-7384-9f82-ee171dc4beb8/screenshot_2026-08-01_123152.png",
+      "https://cdn.hackclub.com/019fbc21-e355-7029-a12d-91abefc3e7be/screenshot_2026-08-01_123113.png"
+    ],
+    "skills": [
+      "Program Design",
+      "Community Building"
+    ]
+  },
+  {
+    "id": "ciphercat",
+    "title": "CipherCat",
+    "slug": "ciphercat",
+    "description": "A Slack bot built for Hack Club that transforms messages into Morse code, decodes hidden transmissions, and delivers secret messages through CipherMail. Designed as a fun community utility with a cat-themed personality and thread-based interactions.",
+    "story": "CipherCat started as a small experiment to learn how Slack bots actually work. Rather than building another generic utility bot, I wanted to create something playful that people would genuinely use. Built using Slack Bolt and Socket Mode, CipherCat responds to mentions, translates messages to and from Morse code, and can even deliver custom messages directly to another user's DMs through CipherMail. The project was designed, developed, and deployed in a single afternoon, making it one of my fastest shipped products. Beyond the bot itself, CipherCat taught me Slack APIs, event-driven systems, OAuth scopes, Socket Mode, bot permissions, and production debugging.",
+    "impact": [
+      "Built and deployed my first Slack bot",
+      "Integrated with the Hack Club Slack workspace",
+      "Supports Morse code encoding and decoding",
+      "Features CipherMail for user-to-user message delivery",
+      "Uses Slack Bolt and Socket Mode for real-time communication",
+      "Introduced a custom mascot-driven user experience",
+      "Shipped from idea to production in a single day"
+    ],
+    "date": "2026-06-25",
+    "status": "active",
+    "type": "bot",
+    "github": "",
+    "live": "",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019efe71-6eee-7123-a523-a4468c9441b4/screenshot_2026-06-25_162538.png",
+    "technologies": [
+      "JavaScript",
+      "Node.js",
+      "Slack Bolt",
+      "Slack API",
+      "Socket Mode",
+      "OAuth"
+    ],
+    "tags": [
+      "bot",
+      "slack",
+      "hack-club",
+      "javascript",
+      "nodejs",
+      "automation",
+      "community",
+      "tooling",
+      "ciphercat"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019efe71-7124-7c8b-9411-5aaccec4b3b5/screenshot_2026-06-25_162819.png",
+      "https://cdn.hackclub.com/019efe71-7356-7192-b083-53af31bbf6bd/screenshot_2026-06-25_162919.png",
+      "https://cdn.hackclub.com/019efe71-756b-7caf-8b03-3e7492f9cc50/screenshot_2026-06-25_162959.png",
+      "https://cdn.hackclub.com/019efe71-77c0-7ee1-a300-aa053440d918/screenshot_2026-06-25_163008.png",
+      "https://cdn.hackclub.com/019efe71-7a1d-72db-8f8f-15a6910afe24/screenshot_2026-06-25_163059.png",
+      "https://cdn.hackclub.com/019efe71-7c32-7ab2-850e-6050a8f416ba/screenshot_2026-06-25_163049.png"
+    ],
+    "skills": [
+      "Event Driven Architecture"
+    ]
+  },
+  {
+    "id": "mac-book-style-virtual-pc",
+    "title": "Mac-Book Style Virtual PC",
+    "slug": "mac-book-style-virtual-pc",
+    "description": "A Mac-OS style virtual PC I made to store files and open them anywhere from the world made it because it looked super cool to have something like that and had a lot applications for instance I used it to do my IT work on school pc and continue in my home and all files were saved",
+    "story": "A Mac-OS style virtual PC I made to store files and open them anywhere from the world made it because it looked super cool to have something like that and had a lot applications for instance I used it to do my IT work on school pc and continue in my home and all files were saved",
+    "impact": [
+      "Just a cool thing I made on a weekend :D",
+      "Live at Mac.hridhaan.me",
+      "Took around 7 hours to build"
+    ],
+    "date": "2026-06-03",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/MAC",
+    "live": "https://mac.hridhaan.me",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8cf5-4d4a-79ac-b4f8-0ede7973eaaf/screenshot_2026-06-03_153653.png",
+    "technologies": [
+      "HTML",
+      "JavaScript",
+      "CSS"
+    ],
+    "tags": [
+      "tool",
+      "social",
+      "school-project",
+      "hackathon",
+      "client-work",
+      "learning",
+      "personal",
+      "open-source"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8cf5-46f3-76b7-88ab-04bb3589f196/screenshot_2026-06-03_153702.png",
+      "https://cdn.hackclub.com/019e8cf5-492d-7f72-b4d3-f50a69abdb13/screenshot_2026-06-03_153715.png",
+      "https://cdn.hackclub.com/019e8cf5-4b89-7f04-8e7f-17dc20848705/screenshot_2026-06-03_153804.png",
+      "https://cdn.hackclub.com/019e8cf5-4d4a-79ac-b4f8-0ede7973eaaf/screenshot_2026-06-03_153653.png",
+      "https://cdn.hackclub.com/019e8cf7-7612-74ac-a94b-7fada8d72f99/screenshot_2026-06-03_154012.png",
+      "https://cdn.hackclub.com/019e8cf7-7836-7ff7-9c90-51bb7a00aafb/screenshot_2026-06-03_154105.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "buzz-letter",
+    "title": "Buzz Letter",
+    "slug": "buzz-letter",
+    "description": "The official digital newsletter platform of my school, serving over 4,000 active readers and showcasing student stories, achievements, and events.",
+    "story": "Built during the Summer Vacation of 2026, Buzz Letter became the official digital newsletter platform for my school, serving a community of over 4,000 active readers. As the School Captain (ICT) for the 2025–26 session, I led the initiative from concept to launch, designing both the platform and its public-facing website. The project was one of the major objectives of my term and extended far beyond coding. I coordinated with student council members, collaborated closely with the Literature Team, and helped establish a workflow for creating, reviewing, and publishing content. Through this experience, I learned valuable lessons in leadership, project management, delegation, and working with teams toward a shared goal. What began as a technical project evolved into a school-wide publishing platform that gave students a voice, improved communication, and created a lasting digital record of school events and achievements.",
+    "impact": [
+      "Official school newsletter platform",
+      "Served 4,000+ active readers",
+      "Led as School Captain (ICT) 2025–26",
+      "Managed collaboration between Council and Literature teams",
+      "Created a sustainable publishing workflow",
+      "One of the major objectives completed during my term"
+    ],
+    "date": "2026-06-04",
+    "status": "active",
+    "type": "leadership",
+    "github": "",
+    "live": "https://www.bitbuzz.app/Ambassadors",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8f65-5379-7c36-9661-662529f7ae66/screenshot_2026-06-04_025908.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "leadership",
+      "school",
+      "newsletter",
+      "community",
+      "publishing"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f65-4c2d-78ba-9656-fdfd212127d9/screenshot_2026-06-04_025844.png",
+      "https://cdn.hackclub.com/019e8f65-4e8e-7a69-bc29-c58f2e006583/screenshot_2026-06-04_025851.png",
+      "https://cdn.hackclub.com/019e8f65-5163-7bf3-a3a2-62cac449819f/screenshot_2026-06-04_025857.png",
+      "https://cdn.hackclub.com/019e8f65-5379-7c36-9661-662529f7ae66/screenshot_2026-06-04_025908.png",
+      "https://cdn.hackclub.com/019e8f65-5592-796f-895b-17cf154507ca/screenshot_2026-06-04_025915.png"
+    ],
+    "skills": [
+      "Content Management"
+    ]
+  },
+  {
+    "id": "404-error-page",
+    "title": "404-error-page",
+    "slug": "404-error-page",
+    "description": "Heyy!! I made this 404 error page for my sites made it look hacky and space themed. This was a submission for YSWS Boba drops in Hack Club for a $5 boba tea grant took around 1.5hrs to build.",
+    "story": "Heyy!! I made this 404 error page for my sites made it look hacky and space themed. This was a submission for YSWS Boba drops in Hack Club for a $5 boba tea grant took around 1.5hrs to build.",
+    "impact": [
+      "Used in some of my projects, got a grant of 5$"
+    ],
+    "date": "2026-06-03",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/404-error-page",
+    "live": "https://404-error-page-seven.vercel.app/",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8ed3-a560-7527-97bf-9b4bb5603d7d/image.png",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "tags": [
+      "hackathon",
+      "open-source",
+      "social",
+      "school-project",
+      "client-work",
+      "tool",
+      "learning",
+      "personal"
+    ],
+    "gallery": [
+      "https://cdn.example.com/img1.jpg",
+      "https://cdn.example.com/img2.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "the-big-bang",
+    "title": "The Big Bang",
+    "slug": "the-big-bang",
+    "description": "So.. I like space a lot and it all began with The Big Bang hence, I made a story board like site where anyone can know about how it was all formed and this was accomplished with 3hrs tracked with proper Hackatime and timelapse and in HTML, CSS and JS and the main thing which makes this crazy good is the Interstellar theme music in the background this one of the peak projects which I liked to make and seeing it again and again is fun",
+    "story": "",
+    "impact": [
+      "Got a grant of 20$ from Hack Club YSWS Trailit"
+    ],
+    "date": "2026-05-25",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/The-Big-Bang",
+    "live": "https://the-big-bang-project.netlify.app",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8edc-d690-7ca1-a4ab-4504f0a60a8d/screenshot_2026-06-04_002934.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "personal",
+      "learning",
+      "open-source"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8edc-d9a7-73a6-9a0f-493d1ceec541/screenshot_2026-06-04_002945.png",
+      "https://cdn.hackclub.com/019e8edc-dbb1-766e-9976-443be09cb765/screenshot_2026-06-04_002957.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "keeb-rewards-store",
+    "title": "KEEB Rewards Store",
+    "slug": "keeb-rewards-store",
+    "description": "The frontend shop interface for Hack Club's KEEB hardware-keyboard YSWS program, built to showcase and distribute custom keyboard rewards.",
+    "story": "I contributed to Hack Club's ecosystem by building the frontend for the KEEB Rewards Store, a dedicated shop for the custom hardware-keyboard YSWS (You Ship We Ship) program. My work focused on creating an intuitive, clean interface for participants to browse and claim their keyboard gear. This project was built as an open-source contribution under the Fix Hack Club initiative, which allowed me to dive deeper into component-driven development and fine-tune the user experience for the community.",
+    "impact": [
+      "Built the frontend interface for a major Hack Club hardware program",
+      "Received a $40 grant as part of the Fix Hack Club initiative",
+      "Contributed directly to the open-source Hack Club ecosystem"
+    ],
+    "date": "2026-06-17",
+    "status": "completed",
+    "type": "open-source",
+    "github": "https://github.com/hridhaan-s",
+    "live": "",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019ed2f2-3c19-7a7b-9e30-202c6cdc1d39/_r6igml0.png",
+    "technologies": [
+      "Astro",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Git",
+      "VS Code"
+    ],
+    "tags": [
+      "open-source",
+      "frontend",
+      "hack-club",
+      "hardware",
+      "ysws"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019ed2f2-3c19-7a7b-9e30-202c6cdc1d39/_r6igml0.png",
+      "https://cdn.hackclub.com/019ed2f2-3e93-70f2-894f-351bd22f97e4/_rcs7906.png",
+      "https://cdn.hackclub.com/019ed2f2-40e5-7eab-86f5-9e37a122d446/_r22udwl.png",
+      "https://cdn.hackclub.com/019ed2f2-434b-7b4e-8a1a-4a57b4a86c0c/_rk9mhzb.png",
+      "https://cdn.hackclub.com/019ed2f2-45d7-714c-a2ac-dee49118e3c8/_rergy82.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "decision",
+    "title": "Decision",
+    "slug": "decision",
+    "description": "Heyy! So I was thinking to make a good project then I thought of 3 ideas but I was confused how to decide so I apparently dropped those 3 ideas for now and made a project that helps you decide !!! Black and white theme as required!!",
+    "story": "",
+    "impact": [
+      "Made for YSWS Boba Drops in Hack Club"
+    ],
+    "date": "2026-01-04",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/Decision",
+    "live": "https://decision-tan.vercel.app",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8ee3-4b82-7c02-b31d-ad7741f64eb0/screenshot_2026-06-04_003745.png",
+    "technologies": [],
+    "tags": [],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8ee3-4d2c-7d16-8ee2-628da5305e0c/screenshot_2026-06-04_003756.png",
+      "https://cdn.hackclub.com/019e8ee3-4eb2-7976-9027-e1ef0f7b16c0/screenshot_2026-06-04_003804.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "typer-robot",
+    "title": "Typer Robot",
+    "slug": "typer-robot",
+    "description": "Currently WIP since last year dec\nA robo with a hardware similar to 3d printer except that has pen and not filament and same plotter mechanism to help me write low-value tasks like onpaper applications and other documents and save my precious time\n\n(P.s I am using arduino as I have that already)",
+    "story": "",
+    "impact": [
+      "might make it someday ig :D"
+    ],
+    "date": "2025-12-01",
+    "status": "active",
+    "type": "hardware",
+    "github": "https://github.com/hridhaan-s/typer-robot",
+    "live": "",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8eea-8731-7ca2-8462-05b2bce3fdda/image.png",
+    "technologies": [
+      "Arduino"
+    ],
+    "tags": [],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8eea-4c32-71a0-902b-f878ce7a8cb5/image.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "luminous-space-theme-keychain",
+    "title": "Luminous Space Theme Keychain",
+    "slug": "luminous-space-theme-keychain",
+    "description": "A PCB keychain that when plugged to a USB port will light up a LED. I Built with simple resistor-LED circuit and a custom USB edge connector, I wanted to make this to add this to my bag and keys that will look cool to flex and this will also teach and be my first PCB - Designing Project\n\nTools Used\n\nEasyEDA (online PCB design)",
+    "story": "",
+    "impact": [
+      "Made for Blueprint in Hack Club",
+      "Made just for fun :D"
+    ],
+    "date": "2026-02-01",
+    "status": "completed",
+    "type": "hardware",
+    "github": "https://github.com/hridhaan-s/Luminous-Space-theme-Keychain/tree/main",
+    "live": "",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8eef-1d9b-78fc-92a9-50f5369b294f/image.png",
+    "technologies": [
+      "EasyEDA"
+    ],
+    "tags": [],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8eec-cbbf-7616-a8a6-ae34254f8c99/image.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "hack-club-help-contribution",
+    "title": "Help! | Hack Club",
+    "slug": "hack-club-help-contribution",
+    "description": "This is Open contribution I did for this page of https://help.hackclub.com/\nHelp! | Hack Club\nThe official Hack Club help website. Swing by #help on Slack if you have any questions!",
+    "story": "",
+    "impact": [
+      "Huge Impact reaches 12k+ Monthly Views atleast",
+      "Subdomain of a site with 19 Million+ Visits"
+    ],
+    "date": "2026-06-02",
+    "status": "completed",
+    "type": "open-source",
+    "github": "https://github.com/hridhaan-s/help",
+    "live": "https://help.hackclub.com/",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8ef6-b84d-7ecf-96f7-0667ef5c2197/screenshot_2026-06-04_005604.png",
+    "technologies": [],
+    "tags": [
+      "open-source"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8ef6-b641-7dbf-a170-65abd62aaf2c/screenshot_2026-06-04_005552.png",
+      "https://cdn.hackclub.com/019e8ef6-ba48-7a8d-ab5b-e5f52efd2672/screenshot_2026-06-04_005613.png",
+      "https://cdn.hackclub.com/019e8ef6-bc05-7c68-84b7-37cee43a0ac7/screenshot_2026-06-04_005625.png",
+      "https://cdn.hackclub.com/019e8f0a-84c7-7f7b-b5ff-a337d20e680e/image.png",
+      "https://cdn.hackclub.com/019e8ef6-be1b-7bd0-abeb-f3955afb6670/screenshot_2026-06-04_005632.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "arcade",
+    "title": "Arcade",
+    "slug": "arcade",
+    "description": "A Site I made for an YSWS(You Ship We Ship) Program at Hack Club where teens submit their projects related to theme of Arcade and get rewarded for their projects, I am also the organizer of this event",
+    "story": "",
+    "impact": [
+      "Made a guide as well",
+      "To be sponsored by hack club maybe to run"
+    ],
+    "date": "2026-06-04",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/Arcade",
+    "live": "https://arcade-ysws.vercel.app/",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e7c6e-c5b8-7c74-9591-1b11693e32d1/image.png",
+    "technologies": [],
+    "tags": [
+      "web",
+      "ysws"
+    ],
+    "gallery": [],
+    "skills": []
+  },
+  {
+    "id": "ysws-catalog",
+    "title": "YSWS Catalog",
+    "slug": "ysws-catalog",
+    "description": "This is the Official Hack Club YSWS page where all the programs get listed and Massively Visited by the users there this is a sub domain to the domain with more than 19 Million+ Visits. I did UI changes made the Nav Bar better added new features and revamped it like the Hack Club Main site. Around 3 PRs Done in total for this page which were merged.",
+    "story": "",
+    "impact": [
+      "200k+ Monthly Users Reached",
+      "A grant of ~100$ was received as a rewards from Hack Club"
+    ],
+    "date": "2026-05-28",
+    "status": "completed",
+    "type": "open-source",
+    "github": "https://github.com/hridhaan-s/YSWS-Catalog",
+    "live": "",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8f07-75a7-7d1b-8e7d-1e44318fefec/screenshot_2026-06-04_011610.png",
+    "technologies": [],
+    "tags": [
+      "open-source"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f07-77d3-76dd-8958-5b91f936bc9c/screenshot_2026-06-04_011620.png",
+      "https://cdn.hackclub.com/019e8f07-7a1a-7cac-87cc-eaf228d0c50d/screenshot_2026-06-04_011535.png",
+      "https://cdn.hackclub.com/019e8f07-7c03-7151-8db2-48fb1fb75886/screenshot_2026-06-04_011543.png",
+      "https://cdn.hackclub.com/019e8f07-7e42-788d-9362-1545893c34da/screenshot_2026-06-04_011553.png",
+      "https://cdn.hackclub.com/019e8f07-804d-77f3-ba73-fe69aa7ea20c/screenshot_2026-06-04_011558.png",
+      "https://cdn.hackclub.com/019e8f0a-84c7-7f7b-b5ff-a337d20e680e/image.png",
+      "https://cdn.hackclub.com/019e8f10-fa0a-7895-8a8b-bf9e80ae2417/screenshot_2026-06-04_012624.png",
+      "https://cdn.hackclub.com/019e8f10-fbcb-764e-9b7f-c4775aad40c6/screenshot_2026-06-04_012639.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "crchem",
+    "title": "CRCHEM",
+    "slug": "crchem",
+    "description": "I helped my chemistry teacher by making a site for her this was vibecoded tho as this was a submission for a program at Hack Club which needed websites that were vibecoded this website was approved by both and I got a grant of $5 as well for this project took around an hour to make",
+    "story": "",
+    "impact": [
+      "Received a 5$ grant from Hack Club"
+    ],
+    "date": "2026-04-30",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/CRCHEM",
+    "live": "https://crchemistry.web.app/",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8f1a-c83a-7fc2-b175-29da96ccaa44/screenshot_2026-06-04_013630.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f1a-c443-7bfc-948d-34ef589794b2/screenshot_2026-06-04_013650.png",
+      "https://cdn.hackclub.com/019e8f1a-c68f-715c-87c6-ddee55b798aa/screenshot_2026-06-04_013659.png"
+    ],
+    "skills": [
+      "AI"
+    ]
+  },
+  {
+    "id": "fund-manager",
+    "title": "Fund Manager",
+    "slug": "fund-manager",
+    "description": "I made a platform that is only for me and my lil brother Ritvik where we manage and keep track of our funds it has everything I need and tbh this is not open sourced lol because this was a custom and special thing I wanted for me and ritvik :D",
+    "story": "",
+    "impact": [
+      "Private project built specifically for me and Ritvik"
+    ],
+    "date": "2025-12-01",
+    "status": "completed",
+    "type": "web-app",
+    "github": "",
+    "live": "",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8f22-a746-79e7-8a66-008b61d3f64a/screenshot_2026-06-04_014719.png",
+    "technologies": [],
+    "tags": [
+      "personal"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f22-a91d-7004-b688-0a4a8b5b219f/screenshot_2026-06-04_014540.png",
+      "https://cdn.hackclub.com/019e8f22-ab25-75ab-9878-720d988e43fb/screenshot_2026-06-04_014600.png",
+      "https://cdn.hackclub.com/019e8f22-ad08-7cd7-a900-e8dfecfe1b8b/screenshot_2026-06-04_014626.png",
+      "https://cdn.hackclub.com/019e8f22-ae98-72c2-9134-55d3cd249ed2/screenshot_2026-06-04_014712.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "invoice-generator",
+    "title": "Invoice Generator",
+    "slug": "invoice-generator",
+    "description": "A streamlined invoice generation tool built to create professional invoices for contractual work with HQ staff, combining a clean workflow with polished output that makes billing faster, more reliable, and presentation-ready in seconds.",
+    "story": "Invoice Generator was built to solve a problem I kept running into during my contractual work. I needed a quick and professional way to generate invoices for HQ staff without repeatedly editing templates or using bulky accounting software. Instead of relying on third-party tools, I built a lightweight web application tailored exactly to my workflow. The result is a simple, fast, and reliable invoice generator that produces clean, professional invoices whenever I need them. More than just another utility project, it became a tool I actively use, reinforcing one of my favorite ideas: the best software is often the software you build to solve your own problems.",
+    "impact": [
+      "Generated approximately $1200 worth of professional invoices",
+      "Built to streamline a real contractual invoicing workflow",
+      "Reduced repetitive manual invoice creation",
+      "Produces consistent, professional invoices within seconds"
+    ],
+    "date": "2026-08-01",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/Invoice-generator-",
+    "live": "https://invoice.hridhaan.me",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019fbc1d-752b-770d-a190-6fa13e05a1be/screenshot_2026-08-01_122500.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "tool",
+      "productivity",
+      "finance",
+      "invoice",
+      "personal"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019fbc1d-77a7-797f-8954-b09fff7f6366/screenshot_2026-08-01_122505.png",
+      "https://cdn.hackclub.com/019fbc1d-7a43-792e-8776-6a21326b7254/screenshot_2026-08-01_122545.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "pet-care-guide",
+    "title": "Pet Care Guide",
+    "slug": "pet-care-guide",
+    "description": "Submission for Woof YSWS for Hack Club project\n\nNot a pet fan tbh but still made it as it was a program\n\nThis is a Submission for Woof YSWS for Hack Club project. It also has an interactive chat-bot like thing called WoofGPT which fetches dog-related information from Wikipedia using JavaScript.\n\nI used the following:\n\nHTML\nCSS\nJavaScript\nWikipedia API *special thanks to my IT textbook ;)\nHere is the total Hack Time{Build time} ~5hr 29 mins",
+    "story": "",
+    "impact": [
+      "Submission for Woof YSWS at Hack Club",
+      "Built in approximately 5 hours 29 minutes"
+    ],
+    "date": "2026-01-01",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/dog-care-guide",
+    "live": "https://dog-care-guide.vercel.app",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8f28-313d-762e-a6b0-bd3a0046535c/535484085-a26e56e0-0027-4ae4-ab0a-fb9415b1be1a.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Wikipedia API"
+    ],
+    "tags": [],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f28-3392-790b-a0da-6625283e267f/535336092-94e4710e-0dd0-48db-b508-6f3c04b662b1.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "bitbuzz-store",
+    "title": "Bitbuzz Store",
+    "slug": "bitbuzz-store",
+    "description": "Made a site to display my brother's books. He likes to write some books in his free time hence I made one place for all his books he has written, Although I'm thinking of making a new version soon ig :D",
+    "story": "",
+    "impact": [
+      "Created a dedicated platform for my brother's books"
+    ],
+    "date": "2026-02-01",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/Bitbuzz-Store",
+    "live": "https://bitbuzz-store.vercel.app/",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8f32-032d-731b-b97e-18dcc9448eff/screenshot_2026-06-04_020327.png",
+    "technologies": [],
+    "tags": [
+      "personal"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f32-0552-788b-a739-54c238045837/screenshot_2026-06-04_020337.png",
+      "https://cdn.hackclub.com/019e8f32-082e-7f3c-8fbe-96869b43ab6c/screenshot_2026-06-04_020352.png",
+      "https://cdn.hackclub.com/019e8f32-0a5a-7ad5-889d-7345ba28d1ba/screenshot_2026-06-04_020402.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "my-github-profile",
+    "title": "My GitHub Profile",
+    "slug": "my-github-profile",
+    "description": "The workshop behind the scrapbook. Open-source contributions, experiments, projects, and everything currently in progress.",
+    "story": "I spent a significant amount of time crafting my GitHub profile because it's where most of the actual building happens. Every repository, contribution, experiment, and project starts here before making its way into the scrapbook.",
+    "impact": [
+      "Primary hub for my code and open-source work",
+      "Home to personal projects and experiments",
+      "Tracks my development journey through repositories and contributions",
+      "Acts as the foundation behind most scrapbook entries"
+    ],
+    "date": "2026-06-04",
+    "status": "active",
+    "type": "git",
+    "github": "https://github.com/hridhaan-s",
+    "live": "https://github.com/hridhaan-s",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8f35-7359-7928-b1fd-82805c45f4cc/screenshot_2026-06-04_020703.png",
+    "technologies": [
+      "Git",
+      "GitHub"
+    ],
+    "tags": [
+      "git",
+      "open-source",
+      "portfolio",
+      "personal"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f35-7359-7928-b1fd-82805c45f4cc/screenshot_2026-06-04_020703.png",
+      "https://cdn.hackclub.com/019e8f35-7542-779e-8e50-5e057ed9290d/screenshot_2026-06-04_020714.png",
+      "https://cdn.hackclub.com/019e8f35-771a-725c-bf15-d8079cd510aa/screenshot_2026-06-04_020727.png",
+      "https://cdn.hackclub.com/019e8f35-78e5-739b-999d-b1d16371473f/screenshot_2026-06-04_020736.png"
+    ],
+    "skills": [
+      "Open Source"
+    ]
+  },
+  {
+    "id": "chanakya-ai",
+    "title": "Chanakya AI",
+    "slug": "chanakya-ai",
+    "description": "An AI Research & Fact-Checking Assistant built for BitBuzz, inspired by Chanakya's principles of strategy and wisdom. Designed to provide reliable answers while remaining highly efficient through multiple AI fallback systems.",
+    "story": "Built for BitBuzz as a practical AI assistant focused on reliability and accessibility. The biggest challenge wasn't creating another chatbot—it was making sure it remained available even when individual AI providers failed or ran out of credits. To solve this, I implemented multiple AI API fallbacks, allowing the system to switch providers seamlessly. The result is a fact-checking and research assistant that stays online, serves users for free, and remains surprisingly resilient.",
+    "impact": [
+      "Built for BitBuzz",
+      "Multiple AI provider fallback system",
+      "Designed to remain available even during API failures",
+      "Free for users through efficient resource management",
+      "Web search support integrated",
+      "Future plans include image generation and image search"
+    ],
+    "date": "2026-06-04",
+    "status": "active",
+    "type": "ai",
+    "github": "",
+    "live": "https://www.bitbuzz.app",
+    "featured": true,
+    "coverImage": "https://www.hridhaan.me/Screenshot%202026-05-09%20172557.png",
+    "technologies": [
+      "JavaScript",
+      "APIs"
+    ],
+    "tags": [
+      "ai",
+      "chatbot",
+      "fact-checking",
+      "web-search",
+      "bitbuzz",
+      "personal"
+    ],
+    "gallery": [
+      "https://www.hridhaan.me/Screenshot%202026-05-09%20172557.png"
+    ],
+    "skills": [
+      "AI",
+      "Web Search"
+    ]
+  },
+  {
+    "id": "delta-chatbot",
+    "title": "Delta",
+    "slug": "delta-chatbot",
+    "description": "A kid-friendly chatbot built using Code.org App Lab to make learning interactive and engaging.",
+    "story": "Built in Grade 8 for a school exhibition, Delta was one of my earliest AI-related projects. The goal was to create a simple and engaging chatbot that could interact with users and make learning more fun. Looking back, what makes this project special is that it was created before ChatGPT and modern AI assistants became widely known, making it one of my first experiments with conversational technology.",
+    "impact": [
+      "Built for a school exhibition",
+      "Created in Grade 8",
+      "One of my earliest AI-related projects",
+      "Built before ChatGPT became mainstream",
+      "Introduced students to conversational technology"
+    ],
+    "date": "2022-01-01",
+    "status": "archived",
+    "type": "ai",
+    "github": "",
+    "live": "https://studio.code.org/projects/applab/eFJQDYa32_soCLlC_LDQqevz9NOZDTksknNr-SSigYs",
+    "featured": false,
+    "coverImage": "https://www.hridhaan.me/assets/images/delta-chatbot.png",
+    "technologies": [
+      "Code.org App Lab",
+      "JavaScript"
+    ],
+    "tags": [
+      "ai",
+      "education",
+      "school-project",
+      "archived",
+      "grade-8"
+    ],
+    "gallery": [
+      "https://www.hridhaan.me/assets/images/delta-chatbot.png",
+      "https://cdn.hackclub.com/019e8f40-ef00-764f-b158-323b802affac/screenshot_2026-06-04_022032.png",
+      "https://cdn.hackclub.com/019e8f40-f0ee-7a98-b69b-977791d866fa/screenshot_2026-06-04_022015.png",
+      "https://cdn.hackclub.com/019e8f40-f309-7abc-beea-612e3bba95d8/screenshot_2026-06-04_021953.png",
+      "https://cdn.hackclub.com/019e8f40-f4de-7e4b-8638-be08651a7137/screenshot_2026-06-04_021957.png",
+      "https://cdn.hackclub.com/019e8f40-f6ee-7095-8b4d-9abcfeced683/screenshot_2026-06-04_022008.png"
+    ],
+    "skills": [
+      "UI Design"
+    ]
+  },
+  {
+    "id": "space-flappy-bird",
+    "title": "Space Flappy Bird",
+    "slug": "space-flappy-bird",
+    "description": "A space-themed version of the classic Flappy Bird built for fun using Code.org.",
+    "story": "One of my early game development experiments. I wanted to recreate the addictive gameplay of Flappy Bird while giving it a space-themed twist. The project was built primarily for fun and as an opportunity to learn more about game mechanics, collision systems, and player interaction.",
+    "impact": [
+      "Game development experiment",
+      "Built using Code.org",
+      "Learned game logic and collision detection",
+      "One of my earliest programming projects"
+    ],
+    "date": "2022-01-01",
+    "status": "archived",
+    "type": "game",
+    "github": "",
+    "live": "",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8f4a-2eae-7e5e-a58d-dfcbf5434198/image.png",
+    "technologies": [
+      "Code.org",
+      "JavaScript"
+    ],
+    "tags": [
+      "game",
+      "experiment",
+      "space",
+      "archived"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f4a-2eae-7e5e-a58d-dfcbf5434198/image.png"
+    ],
+    "skills": [
+      "Game Development"
+    ]
+  },
+  {
+    "id": "the-vote-master",
+    "title": "The Vote Master",
+    "slug": "the-vote-master",
+    "description": "A live voting platform where anyone can launch a poll in seconds. Votes remain open for one hour before results are permanently archived in the Hall of Fame.",
+    "story": "Built for a BitBuzz event, The Vote Master was designed to make live community voting simple, fast, and engaging. Users could create polls instantly, collect votes in real time, and automatically archive the final results. The project was deployed for a real event and successfully handled more than 200 votes, making it one of my first projects used by a larger audience.",
+    "impact": [
+      "Used during a live event",
+      "Collected over 200 votes",
+      "Real-world deployment",
+      "Automated Hall of Fame system",
+      "Designed for fast community engagement"
+    ],
+    "date": "2026-06-04",
+    "status": "active",
+    "type": "web-app",
+    "github": "",
+    "live": "https://www.bitbuzz.app/toolbox",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8f4f-ab93-75ca-b767-4c8875a6894d/screenshot_2026-06-04_023344.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Firebase"
+    ],
+    "tags": [
+      "web-app",
+      "community",
+      "event",
+      "voting",
+      "bitbuzz"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f4f-ab93-75ca-b767-4c8875a6894d/screenshot_2026-06-04_023344.png",
+      "https://cdn.hackclub.com/019e8f4f-ae35-76af-b1ce-950f60bb5093/screenshot_2026-06-04_023358.png",
+      "https://cdn.hackclub.com/019e8f4f-b051-7b60-b0e9-ef34284c12f6/screenshot_2026-06-04_023414.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "bookbridge-class-12-it-project",
+    "title": "BookBridge",
+    "slug": "bookbridge-class-12-it-project",
+    "description": "A Java Swing and MySQL powered desktop application developed as my CBSE Class 12 Information Technology final project. BookBridge modernizes library management by providing an intuitive interface for managing books, users, and database operations while showcasing software engineering principles through a professionally documented project.",
+    "story": "BookBridge was built as my Class 12 Information Technology final project, but I wanted it to go beyond the typical CRUD application. Instead of simply meeting the syllabus requirements, I treated it like a miniature software engineering project. I designed a clean Java Swing interface, integrated a MySQL database through JDBC, documented the complete development lifecycle, and even published the project as open source on GitHub. Along the way I learned about desktop application architecture, relational databases, object-oriented programming, Git, version control, software documentation, and writing professional technical reports. By the end, the project became much more than a school submission—it became one of my first fully documented software engineering projects.",
+    "impact": [
+      "Developed a complete Java Swing desktop application",
+      "Integrated MySQL with JDBC for persistent storage",
+      "Designed and documented a complete software engineering workflow",
+      "Published the project as open source on GitHub",
+      "Submitted as my CBSE Class XII Information Technology Final Project"
+    ],
+    "date": "2026-06-29",
+    "status": "completed",
+    "type": "school-project",
+    "github": "https://github.com/hridhaan-s/BookBridge",
+    "live": "https://user-cdn.hackclub-assets.com/019f0fe4-eb67-7b17-8c3c-e7756f2c3d11/Project%20File%20Class%2012%20IT%20Final%20.pdf",
+    "playable": "https://user-cdn.hackclub-assets.com/019f0fe4-eb67-7b17-8c3c-e7756f2c3d11/Project%20File%20Class%2012%20IT%20Final%20.pdf",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019f0feb-342d-7bfe-acbb-e3208cb6b61c/screenshot_2026-06-26_164649.png",
+    "technologies": [
+      "Java",
+      "Swing",
+      "JDBC",
+      "MySQL",
+      "Apache NetBeans",
+      "Git",
+      "GitHub"
+    ],
+    "tags": [
+      "java",
+      "desktop",
+      "mysql",
+      "jdbc",
+      "cbse",
+      "school-project",
+      "open-source",
+      "library-management",
+      "bookbridge"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019f0feb-342d-7bfe-acbb-e3208cb6b61c/screenshot_2026-06-26_164649.png",
+      "https://cdn.hackclub.com/019f0feb-3793-7db4-a06d-e6ea3b270c49/screenshot_2026-06-26_164551.png",
+      "https://cdn.hackclub.com/019f0feb-3a8a-78be-8c1c-9f49e3ab31f6/screenshot_2026-06-26_160610.png",
+      "https://cdn.hackclub.com/019f0feb-3dbb-77da-8e20-02682168a66b/screenshot_2026-06-26_155133.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "weather-intel",
+    "title": "Weather Intel",
+    "slug": "weather-intel",
+    "description": "A weather intelligence dashboard providing live weather conditions, AQI data, radar visualization, and safety analysis through multiple connected APIs.",
+    "story": "Weather Intel was one of my first projects built around external APIs. Originally developed as a feature for BitBuzz, it combined multiple weather and environmental data sources into a single dashboard. The project introduced me to working with real-time data, API integration, error handling, and building useful tools powered by live information rather than static content.",
+    "impact": [
+      "My first major API-powered project",
+      "Integrated multiple external APIs",
+      "Added as a feature to BitBuzz",
+      "Provides live weather and AQI data",
+      "Includes radar visualization and safety analysis"
+    ],
+    "date": "2026-06-04",
+    "status": "active",
+    "type": "web-app",
+    "github": "",
+    "live": "https://www.bitbuzz.app/",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019e8f55-91a7-79ee-9650-356b55fcf3be/screenshot_2026-06-04_024050.png",
+    "technologies": [
+      "JavaScript",
+      "APIs",
+      "Weather APIs"
+    ],
+    "tags": [
+      "weather",
+      "api",
+      "dashboard",
+      "bitbuzz",
+      "real-time-data"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f55-91a7-79ee-9650-356b55fcf3be/screenshot_2026-06-04_024050.png",
+      "https://cdn.hackclub.com/019e8f55-94b8-7b4d-b3bb-21cab4810e8d/screenshot_2026-06-04_024101.png",
+      "https://cdn.hackclub.com/019e8f55-96b0-7f6e-abad-34ce785001d5/screenshot_2026-06-04_024110.png",
+      "https://cdn.hackclub.com/019e8f55-991b-7781-a0ad-e160834daf9c/screenshot_2026-06-04_024128.png",
+      "https://cdn.hackclub.com/019e8f55-9b38-7f0a-afff-6c844c5d0373/screenshot_2026-06-04_024140.png"
+    ],
+    "skills": [
+      "AQI Data",
+      "Maps"
+    ]
+  },
+  {
+    "id": "the-schoolwire-2026",
+    "title": "The Summer SchoolWire 2026",
+    "slug": "the-schoolwire-2026",
+    "description": "A public summer challenge where students shared what they were building, reading, learning, and creating during their vacation.",
+    "story": "The Summer SchoolWire 2026 was a community experiment built around a simple idea: make learning and building visible. Students could post what they were creating during their summer break, represent their school, and compete for prizes funded from grants I had previously earned. While the platform worked as intended, participation was lower than expected. Looking back, the biggest lesson wasn't technical—it was marketing. Building something people can use is only half the challenge; getting it in front of the right audience is equally important.",
+    "impact": [
+      "Community-building experiment",
+      "Sponsored using my own grant money",
+      "Supported student creators and builders",
+      "Learned valuable lessons about distribution and marketing",
+      "Successfully launched and operated as a public event"
+    ],
+    "date": "2026-06-04",
+    "status": "archived",
+    "type": "community",
+    "github": "",
+    "live": "https://www.bitbuzz.app/the-school-wire-2026",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8f58-0fa8-72a3-8721-e5561df3d1f5/screenshot_2026-06-04_024418.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "community",
+      "event",
+      "students",
+      "bitbuzz",
+      "experiment"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8f58-0fa8-72a3-8721-e5561df3d1f5/screenshot_2026-06-04_024418.png",
+      "https://cdn.hackclub.com/019e8f58-0420-7147-86e9-6699da180607/screenshot_2026-06-04_024430.png",
+      "https://cdn.hackclub.com/019e8f58-068c-7b00-a36f-8602f54cb0c9/screenshot_2026-06-04_024439.png",
+      "https://cdn.hackclub.com/019e8f58-089f-7f5b-837d-b99a4e38e162/screenshot_2026-06-04_024454.png",
+      "https://cdn.hackclub.com/019e8f58-0ac8-7dfd-abe9-d1a668fc1629/screenshot_2026-06-04_024508.png",
+      "https://cdn.hackclub.com/019e8f58-0d2b-7672-b380-0fe3a269d8db/screenshot_2026-06-04_024513.png"
+    ],
+    "skills": [
+      "Community Platform"
+    ]
+  },
+  {
+    "id": "twilara-mail",
+    "title": "Twilara Mail",
+    "slug": "twilara-mail",
+    "description": "A lightweight temporary mailbox system built for a school AI workshop that enables hundreds of students to receive GitHub verification emails without needing access to their personal inboxes or phones. Built using Cloudflare Email Routing, Google Apps Script, HTML, CSS and JavaScript.",
+    "story": "While preparing a school AI workshop, I ran into a practical problem: students were not allowed to bring phones into school, making GitHub's email verification process nearly impossible because many accounts use two-factor authentication. Instead of asking everyone to disable security features or create temporary accounts, I designed Twilara Mail. Using Cloudflare's catch-all email routing, every @twilara.lol email address forwards into a single mailbox. I then built a custom web interface that lets students search only for their own temporary email address and instantly view the complete verification email—including formatted HTML, links and verification codes—without ever opening Gmail. The project was designed, built and deployed in a single day and allowed the workshop to scale without requiring students to use their personal devices.",
+    "impact": [
+      "Solved a real operational problem for a live school workshop",
+      "Supports virtually unlimited temporary email aliases using Cloudflare Email Routing",
+      "Allows students without phones to complete GitHub verification",
+      "Built a custom searchable mailbox interface from scratch",
+      "Displays complete HTML emails including links, formatting and verification codes",
+      "Designed for temporary deployment with simple cleanup after the event"
+    ],
+    "date": "2026-07-08",
+    "status": "active",
+    "type": "developer-tool",
+    "github": "https://github.com/hridhaan-s/twilara-mail",
+    "live": "https://mail.twilara.lol",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019f42d5-c749-762d-8f2f-585c0573f385/screenshot_2026-07-08_222701.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Google Apps Script",
+      "Cloudflare Email Routing",
+      "Vercel",
+      "Gmail API"
+    ],
+    "tags": [
+      "tool",
+      "email",
+      "automation",
+      "cloudflare",
+      "google-apps-script",
+      "developer-tools",
+      "hack-club",
+      "workshop",
+      "productivity"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019f42d5-c95f-777d-a171-3ac5f0d7d72e/screenshot_2026-07-08_222751.png",
+      "https://cdn.hackclub.com/019f42d5-cb4e-75d6-9980-85d090371309/screenshot_2026-07-08_222801.png",
+      "https://cdn.hackclub.com/019f42d5-cd24-75bb-bdc4-4e1d75a86d65/screenshot_2026-07-08_222747.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "bitbuzz-store-v2",
+    "title": "The BitBuzz Store V2",
+    "slug": "bitbuzz-store-v2",
+    "description": "A Site Made to Display my brother's books that he authored :D this is the latest version",
+    "story": "",
+    "impact": [
+      "Built a dedicated platform for showcasing my brother's books"
+    ],
+    "date": "2026-06-04",
+    "status": "completed",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/Bitbuzz-Store",
+    "live": "https://store.bitbuzz.app/",
+    "featured": false,
+    "coverImage": "https://cdn.hackclub.com/019e8fe9-0792-7af4-af6b-c9fb9f504534/screenshot_2026-06-04_052141.png",
+    "technologies": [],
+    "tags": [
+      "personal"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019e8fe9-09af-7a62-87eb-c1a984e29a84/screenshot_2026-06-04_052157.png",
+      "https://cdn.hackclub.com/019e8fe9-0bf1-7987-8d6d-311102fa6d87/screenshot_2026-06-04_052208.png",
+      "https://cdn.hackclub.com/019e8fe9-0e5f-7df4-ba5e-91a474f4719f/screenshot_2026-06-04_052241.png"
+    ],
+    "skills": []
+  },
+  {
+    "id": "hackatyper",
+    "title": "HackaTyper",
+    "slug": "hackatyper",
+    "description": "An interactive typing speed tester built custom for the global Hack Club community to test and improve their typing metrics.",
+    "story": "Built for the global Hack Club community, HackaTyper is an interactive typing speed tester designed to give builders a fun, engaging way to track and test their typing metrics. It brings a clean, developer-focused aesthetic to the classic typing test, making it a perfect fit for the Hack Club ecosystem.",
+    "impact": [
+      "Built natively for the global Hack Club community",
+      "Provides real-time interactive typing metrics and analytics",
+      "Designed with a sleek, hacker-friendly user interface"
+    ],
+    "date": "2026-06-11",
+    "status": "active",
+    "type": "web-app",
+    "github": "",
+    "live": "https://hackatyper.vercel.app/",
+    "featured": true,
+    "coverImage": "https://cdn.hackclub.com/019eb68d-8dbc-724e-b23e-45b453bc53f3/screenshot_2026-06-11_170746.png",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "web-app",
+      "tool",
+      "community",
+      "learning",
+      "personal"
+    ],
+    "gallery": [
+      "https://cdn.hackclub.com/019eb68d-8dbc-724e-b23e-45b453bc53f3/screenshot_2026-06-11_170746.png",
+      "https://cdn.hackclub.com/019eb68d-8f53-7b15-8b31-5247b395136e/screenshot_2026-06-11_172810.png",
+      "https://cdn.hackclub.com/019eb68d-90d7-7613-a63e-9cd20cdbc505/screenshot_2026-06-11_172858.png",
+      "https://cdn.hackclub.com/019eb68d-923e-7a2f-a26d-cfe1c3cabbed/screenshot_2026-06-11_172905.png",
+      "https://cdn.hackclub.com/019eb68d-943a-7991-9fe0-c5eda35dbdca/screenshot_2026-06-11_172914.png"
+    ],
+    "skills": []
+  }
 ]

@@ -1,173 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Everything I've ever built. A black-and-white archive of projects, experiments, failures, and lessons by Hridhaan Sahay.">
-    <link rel="icon" type="image/png" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
-<link rel="shortcut icon" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
-<link rel="apple-touch-icon" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
-<title>The Scrapbook — Hridhaan Sahay</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scrapbook — Hridhaan Sahay</title>
+  <meta name="description" content="Everything I've ever built. An archive of projects, experiments, failures and lessons by Hridhaan Sahay.">
+  <meta property="og:title" content="The Scrapbook — Hridhaan Sahay">
+  <meta property="og:description" content="Everything I've ever built, in one place.">
+  <meta property="og:image" content="https://cdn.hackclub.com/01a0a171-61d3-7f7c-afce-766e8639f291/image.png">
+  <meta name="theme-color" content="#f3efe6">
+  <link rel="icon" type="image/png" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
+  <link rel="apple-touch-icon" href="https://cdn.hackclub.com/019e8ecb-5b36-7aa2-b8f2-c215ef4de2dd/image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="shared.js"></script>
 </head>
-
 <body>
+  <div class="page">
+    <header class="topbar">
+      <a class="logo" href="index.html">Hridhaan's Project Scrapbook</a>
+      <nav>
+        <a href="index.html" aria-current="page">Index</a>
+        <a href="colophon.html">Colophon</a>
+        <a href="https://github.com/hridhaan-s/" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/hridhaan-sahay/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <button class="theme-toggle" id="themeToggle" type="button"></button>
+      </nav>
+    </header>
 
-    <div id="loader">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Everything I've<br><span>ever built.</span></h1>
+        <p class="hero-sub">Finished things, half-finished things, school projects, Hack Club programs and a few experiments that went sideways. All of it, in one place.</p>
+        <p class="ledger" id="ledger" aria-label="Archive stats"></p>
+        <div class="hero-actions">
+          <a class="btn btn-ink" href="#archive">Browse the archive ↓</a>
+          <button class="btn" id="surpriseBtn" type="button">Surprise me <span aria-hidden="true">↻</span></button>
+        </div>
+      </div>
+      <div class="collage" id="collage" aria-label="Flagship projects"></div>
+    </section>
 
-    <div class="loader-inner">
+    <section class="archive" id="archive" aria-labelledby="archiveTitle">
+      <div class="section-head">
+        <h2 id="archiveTitle">The archive</h2>
+        <span class="result-count" id="resultCount" aria-live="polite"></span>
+      </div>
 
-        <div class="loader-ring"></div>
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <input type="search" id="searchInput" placeholder="Search projects, tools, tags…" autocomplete="off" aria-label="Search projects">
+          <kbd>/</kbd>
+        </label>
+        <div class="views" role="tablist" aria-label="View">
+          <button type="button" role="tab" data-view="board">Board</button>
+          <button type="button" role="tab" data-view="timeline">Timeline</button>
+          <button type="button" role="tab" data-view="list">Index</button>
+        </div>
+        <label class="sort">
+          <span>Sort</span>
+          <select id="sortSelect" aria-label="Sort projects">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="az">A → Z</option>
+          </select>
+        </label>
+      </div>
 
-        <p>
-            LOADING THE SCRAPBOOK....
-        </p>
+      <div class="filter-row">
+        <span class="filter-label">Type</span>
+        <div class="chips" id="typeChips"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">Built with</span>
+        <div class="chips" id="stackChips"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">Status</span>
+        <div class="chips" id="statusChips"></div>
+      </div>
 
-    </div>
+      <div id="results"></div>
+    </section>
+  </div>
 
-</div>
-
-    <div class="page">
-
-        <header class="topbar">
-            <div class="logo">
-                Hridhaan's Project Scrapbook
-            </div>
-            <nav>
-                <a href="index.html">Index</a>
-                <a href="colophon.html">Colophon</a>
-                <a href="https://github.com/hridhaan-s/" target="_blank">My GitHub</a>
-                <a href="https://www.linkedin.com/in/hridhaan-sahay/" target="_blank">My LinkedIn</a>
-            
-            </nav>
-        </header>
-
-        <section class="hero">
-            <div class="hero-left">
-                <h1>
-                    Everything I've<br>
-                    <span>ever built.</span>
-                </h1>
-
-                <div class="hero-stats">
-                    <div class="stat" id="projectCount">
-                        0 PROJECTS
-                    </div>
-                    <div class="stat" id="techCount">
-                        0 TECHNOLOGIES
-                    </div>
-                </div>
-            </div> 
-        </section>
-
-        <div class="hero-divider"></div>
-
-        <section class="filters">
-
-            <input 
-                type="text" 
-                id="searchInput" 
-                placeholder="Search title or description..."
-            >
-
-            <select id="sortSelect">
-                <option value="newest">Sort · Newest first</option>
-                <option value="oldest">Sort · Oldest first</option>
-            </select>
-
-            <select id="typeSelect">
-                <option value="all">Type · all</option>
-            </select>
-
-            <select id="langSelect">
-                <option value="all">Lang · all</option>
-            </select>
-
-            <select id="tagSelect">
-                <option value="all">Tag · all</option>
-            </select>
-
-        </section>
-
-        <section id="projects" class="project-grid">
-            </section>
-
-    </div>
-
-    <script src="script.js"></script>
-<footer class="site-footer">
-
+  <footer class="site-footer">
     <div class="footer-top">
-
-        <div class="footer-brand">
-            THE SCRAPBOOK
-        </div>
-
-        <div class="footer-links">
-
-            <a href="https://hridhaan.me">
-                Main Site
-            </a>
-
-            <a href="https://github.com/hridhaan-s">
-                GitHub
-            </a>
-
-            <a href="https://scrapbook.hridhaan.me">
-                Scrapbook
-            </a>
-
-            <a href="https://astro.hridhaan.me">
-                Astrophotography
-            </a>
-
-            <a href="https://www.linkedin.com/in/hridhaan-sahay">
-                LinkedIn
-            </a>
-
-        </div>
-
+      <div class="footer-brand">THE SCRAPBOOK</div>
+      <div class="footer-links">
+        <a href="https://hridhaan.me">Main Site</a>
+        <a href="https://github.com/hridhaan-s">GitHub</a>
+        <a href="https://astro.hridhaan.me">Astrophotography</a>
+        <a href="https://www.linkedin.com/in/hridhaan-sahay">LinkedIn</a>
+      </div>
     </div>
-
     <div class="footer-bottom">
-
-        <span>
-            © 2026 Hridhaan Sahay. All rights reserved.
-            (Made during my Summer Vacation of 2026)
-        </span>
-
-        <span>
-            ALL ENTRIES ARE HANDMADE BY ME :D
-        </span>
-
+      <span>© 2026 Hridhaan Sahay. Made during my summer vacation of 2026.</span>
+      <span>ALL ENTRIES ARE HANDMADE BY ME :D</span>
     </div>
+  </footer>
 
-</footer>
-
-<script src="https://unpkg.com/lenis@1.1.16/dist/lenis.min.js"></script>
-
-<script>
-const lenis = new Lenis({
-    duration: 1.2,
-    smoothWheel: true
-});
-
-function raf(time){
-    lenis.raf(time);
-    requestAnimationFrame(raf);
-}
-
-requestAnimationFrame(raf);
-</script>
-
-
-
+  <script src="https://unpkg.com/lenis@1.1.16/dist/lenis.min.js" integrity="sha384-R/FyDBkOZ8bscdrJbVc2Mr4DELnBqEbcn/QB/u4HXLH8vOL0UV6Yv6PcIdTdLZlp" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
 </body>
 </html>
