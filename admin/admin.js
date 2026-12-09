@@ -89,7 +89,11 @@ async function gh(path, opts = {}) {
   if (!res.ok) {
     let msg = `${res.status}`;
     try { msg += ` ${(await res.json()).message}`; } catch (e) {}
-    const err = new Error(`GitHub said: ${msg}`);
+    const err = new Error(
+      res.status === 403 && /not accessible by personal access token/i.test(msg)
+        ? "Your GitHub token isn't allowed to save here. On GitHub, edit the token: Repository access must include scrapbook, and Contents must be Read and write."
+        : `GitHub said: ${msg}`
+    );
     err.status = res.status;
     throw err;
   }
@@ -399,6 +403,9 @@ function openEditor(entry, source) {
   ed.entry = JSON.parse(JSON.stringify(entry));
   ed.origSlug = source === "new" || source === "repo" ? null : entry.slug;
   ed.source = source;
+  delete $("readmeBtn").dataset.replace;
+  $("readmeBtn").textContent = "Fill from README";
+  $("readmeStatus").textContent = "Pulls the description, story and highlights from the repo's README into empty fields.";
   ed.repo = entry.repo || null;
   ed.hack = new Set(entry.hackatime || []);
   ed.uploads = new Map();
@@ -788,6 +795,133 @@ async function findShots(force) {
   status(`${sugg.items.length ? `${sugg.items.length} found.` : "Nothing found."} ${notes.join(" ")}`.trim());
 }
 
+function readmeText(md) {
+  const SKIP = /^(install|installation|setup|set up|getting started|usage|how to run|running|run locally|local development|development|build|deploy|deployment|requirements|prerequisites|dependencies|environment|configuration|config|license|contributing|contributors|credits|acknowledg|support|contact|faq|table of contents|contents|roadmap|todo|changelog|screenshots?|demo|preview|links?|api)/i;
+  const KEEP_POINTS = /^(features?|highlights?|what it does|key features|achievements?|results?|impact)/i;
+  const inline = (t) =>
+    t
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+      .replace(/<[^>]+>/g, "")
+      .replace(/`([^`]*)`/g, "$1")
+      .replace(/(\*\*|__)(.*?)\1/g, "$2")
+      .replace(/(^|\W)[*_]([^*_\n]+)[*_](?=\W|$)/g, "$1$2")
+      .replace(/:[a-z0-9_+-]+:/g, "")
+      .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, "")
+      .replace(/&nbsp;/g, " ")
+      .replace(/&amp;/g, "&")
+      .replace(/\s+/g, " ")
+      .trim();
+  const text = md
+    .replace(/\r/g, "")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/```[\s\S]*?```/g, "")
+    .replace(/~~~[\s\S]*?~~~/g, "")
+    .replace(/<(details|table|picture|video)[\s\S]*?<\/\1>/gi, "");
+  const paras = [];
+  const points = [];
+  let section = "";
+  let skip = false;
+  let buf = [];
+  let titleSeen = false;
+  const flush = () => {
+    const t = inline(buf.join(" "));
+    buf = [];
+    if (!skip && t.length > 30 && /[a-z]/i.test(t)) paras.push(t);
+  };
+  for (const raw of text.split("\n")) {
+    const line = raw.trim();
+    const h = /^(#{1,6})\s+(.*)$/.exec(line) || (/^<h([1-6])[^>]*>(.*?)<\/h\1>$/i.exec(line) && [0, "#", line.replace(/<[^>]+>/g, "")]);
+    if (h) {
+      flush();
+      section = inline(h[2]);
+      if (!titleSeen && h[1].length === 1) {
+        titleSeen = true;
+        skip = false;
+        continue;
+      }
+      skip = SKIP.test(section);
+      continue;
+    }
+    if (/^(-{3,}|\*{3,}|_{3,}|={3,})$/.test(line)) { flush(); continue; }
+    const li = /^(?:[-*+]|\d+[.)])\s+(?:\[[ x]\]\s+)?(.*)$/.exec(line);
+    if (li) {
+      flush();
+      const t = inline(li[1]);
+      if (!skip && KEEP_POINTS.test(section) && t.length > 3) points.push(t.replace(/[.;]$/, ""));
+      continue;
+    }
+    if (!line || line.startsWith(">") && !inline(line.slice(1)) || line.startsWith("|")) { flush(); continue; }
+    buf.push(line.replace(/^>\s?/, ""));
+  }
+  flush();
+  const clean = paras.filter((p) => !/^(made with|built with|powered by)\b/i.test(p) || p.length > 80);
+  let desc = clean[0] || "";
+  if (desc.length > 220) {
+    const cut = desc.slice(0, 220);
+    const end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! "));
+    desc = end > 80 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, "") + "…";
+  }
+  return { desc, story: clean.slice(0, 6).join("\n\n"), points: points.slice(0, 6) };
+}
+
+const andList = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
+
+async function fillFromReadme() {
+  const f = $("entryForm").elements;
+  const btn = $("readmeBtn");
+  const status = $("readmeStatus");
+  const repo = repoFrom(f.github.value.trim());
+  if (!repo) {
+    status.textContent = "Add the GitHub link first, then try again.";
+    return;
+  }
+  const replace = btn.dataset.replace === "1";
+  btn.disabled = true;
+  status.textContent = "Reading the README…";
+  try {
+    const readme = await gh_readme(repo);
+    if (!readme) {
+      status.textContent = "That repo has no README.";
+      return;
+    }
+    const got = readmeText(decode(readme.content));
+    const fields = [
+      ["description", got.desc, "description"],
+      ["story", got.story, "story"],
+      ["impact", got.points.join("\n"), "highlights"],
+    ];
+    const filled = [];
+    const blocked = [];
+    for (const [name, value, label] of fields) {
+      if (!value) continue;
+      if (f[name].value.trim() && !replace) {
+        blocked.push(label);
+        continue;
+      }
+      f[name].value = value;
+      f[name].dispatchEvent(new Event("input", { bubbles: true }));
+      filled.push(label);
+    }
+    delete btn.dataset.replace;
+    btn.textContent = "Fill from README";
+    if (filled.length) {
+      ed.dirty = true;
+      status.textContent = `Filled the ${andList(filled)}. Give it a read and trim anything that sounds like setup notes.${blocked.length ? ` Left your ${andList(blocked)} alone.` : ""}`;
+    } else if (blocked.length) {
+      btn.dataset.replace = "1";
+      btn.textContent = "Replace with README";
+      status.textContent = `The ${andList(blocked)} already have text. Click again to replace them with the README's.`;
+    } else {
+      status.textContent = "The README didn't have any write-up to use, just setup steps or images.";
+    }
+  } catch (e) {
+    status.textContent = e.status === 404 ? "That repo has no README." : e.message;
+  } finally {
+    btn.disabled = false;
+  }
+}
+
 async function gh_readme(r) {
   return gh(`/repos/${r.owner}/${r.repo}/readme`, { allow404: true });
 }
@@ -838,6 +972,7 @@ function bind() {
       token = candidate;
       const r = await gh(`/repos/${OWNER}/${REPO}`);
       if (!r.permissions || !r.permissions.push) throw new Error("That token can't edit this scrapbook, so this desk stays shut.");
+      await gh(`/repos/${OWNER}/${REPO}/git/blobs`, { method: "POST", body: JSON.stringify({ content: "ok", encoding: "utf-8" }) });
       await sealVault(candidate, pass);
       store.del(TOKEN_KEY);
       legacyToken = "";
@@ -845,7 +980,7 @@ function bind() {
       await enter();
     } catch (x) {
       token = "";
-      err.textContent = x.status === 401 || x.status === 404 ? "That token can't edit this scrapbook, so this desk stays shut." : x.message;
+      err.textContent = x.status === 401 || x.status === 404 ? "That token can't edit this scrapbook, so this desk stays shut." : x.status === 403 ? "That token can read the scrapbook but can't save to it. Set Contents to Read and write on GitHub, then try again." : x.message;
     } finally {
       $("setupBtn").disabled = false;
     }
@@ -1029,6 +1164,7 @@ function bind() {
   });
 
   $("suggestBtn").addEventListener("click", () => findShots(true));
+  $("readmeBtn").addEventListener("click", fillFromReadme);
   form.live.addEventListener("change", () => findShots(false));
   form.github.addEventListener("change", () => findShots(false));
 
@@ -1071,7 +1207,6 @@ function gate(message) {
   $("unlockForm").hidden = !vault;
   $("setupForm").hidden = vault;
   $("tokenField").hidden = vault || !!legacyToken;
-  $("gateHelp").hidden = vault || !!legacyToken;
   $("tokenInput").required = !vault && !legacyToken;
   $("gateError").textContent = message || "";
   show("gate");

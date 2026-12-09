@@ -656,6 +656,14 @@ a.card:hover h3 { text-decoration: underline; text-decoration-thickness: 1.5px; 
   height: 100%;
   object-fit: cover;
   object-position: top;
+  filter: grayscale(1);
+  opacity: .85;
+  transition: filter .45s var(--ease), opacity .45s var(--ease);
+}
+
+.pr:hover .pr-thumb img {
+  filter: none;
+  opacity: 1;
 }
 
 .pr:hover + .pr .pr-thumb { width: 88px; }

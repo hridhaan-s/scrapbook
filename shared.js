@@ -2,9 +2,7 @@
   const root = document.documentElement;
   let saved = null;
   try { saved = localStorage.getItem("theme"); } catch (e) {}
-  if (saved !== "dark" && saved !== "light") {
-    saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-  }
+  if (saved !== "dark" && saved !== "light") saved = "dark";
   root.dataset.theme = saved;
 
   const moon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/></svg>';

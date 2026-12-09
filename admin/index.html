@@ -61,7 +61,14 @@
 
         <p class="gate-error" id="gateError" role="alert"></p>
         <details class="gate-help" id="gateHelp">
-          <summary>How do I make a token?</summary>
+          <summary>For your general knowledge: how the login here works</summary>
+          <ol>
+            <li>Saving anything here means committing to the <code>hridhaan-s/scrapbook</code> repo on GitHub. So the first key is a GitHub token. GitHub itself checks it can write to this repo, and refuses everyone else's.</li>
+            <li>The first time on a device, the token gets encrypted in this browser with a password (PBKDF2, 600,000 rounds, then AES-GCM). Only the encrypted copy is saved. The password itself is never stored or sent anywhere.</li>
+            <li>After that, opening the desk needs this device <b>and</b> the password. Too many wrong guesses lock it for a while, and it locks itself after 30 minutes of nothing.</li>
+            <li>The page can only talk to GitHub, Hackatime and the screenshot service. There's no server of mine in the middle holding anything.</li>
+          </ol>
+          <p class="gate-help-sub">Making a token</p>
           <ol>
             <li>Go to GitHub → Settings → Developer settings → <b>Fine-grained tokens</b> → Generate new token.</li>
             <li>Repository access: <b>Only select repositories</b> → <code>scrapbook</code>.</li>
@@ -142,6 +149,10 @@
               </label>
             </div>
 
+            <div class="readme-pull">
+              <button type="button" class="btn btn-ghost" id="readmeBtn">Fill from README</button>
+              <span id="readmeStatus">Pulls the description, story and highlights from the repo's README into empty fields.</span>
+            </div>
             <label class="field">
               <span>Short description <em>shows on the card</em></span>
               <textarea name="description" rows="3" required></textarea>
