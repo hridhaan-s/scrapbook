@@ -10,7 +10,7 @@
     ],
     "date": "2026-12-05",
     "status": "active",
-    "type": "web-app",
+    "type": "GNOME Extension",
     "github": "https://github.com/hridhaan-s/ai-usage",
     "live": "",
     "featured": true,
