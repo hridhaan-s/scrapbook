@@ -275,6 +275,7 @@
     "github": "https://github.com/hridhaan-s/frequency",
     "live": "",
     "featured": true,
+    "pinned": true,
     "coverImage": "https://cdn.hackclub.com/01a23c51-f2b7-7da2-9b03-68f2af7f38bd/00-cover.png",
     "technologies": [
       "Node.js",
@@ -290,6 +291,9 @@
       "Docker",
       "Cloudflare Tunnel",
       "Raspberry Pi"
+    ],
+    "skills": [
+      "Self-Hosting"
     ],
     "tags": [
       "flagship",
@@ -312,9 +316,6 @@
       "https://cdn.hackclub.com/01a23c51-ff63-789b-9475-a1bf4ac79052/05-call.png",
       "https://cdn.hackclub.com/01a23c52-01f9-7a85-b960-12545895f17d/06-canvas.png",
       "https://cdn.hackclub.com/01a23c52-03dd-74ad-a5b1-1f6dd39171f9/07-privacy.png"
-    ],
-    "skills": [
-      "Self-Hosting"
     ]
   },
   {
