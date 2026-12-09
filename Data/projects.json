@@ -215,8 +215,8 @@
     "id": "the-hridhaan-site",
     "title": "The Hridhaan Site",
     "slug": "the-hridhaan-site",
-    "description": "A page to display my projects and my astrophotographs I used HTML, CSS and JavaScript to make my personal site\n\nVisit it here: www.Hridhaan.me\n\n*Fun Fact I got this domain with GitHub Pro (Student Developer Pack)\n\nLast Updated: 25 May 2026",
-    "story": "",
+    "description": "A site about me and stuff about me like my projects and my astrophotographs I used HTML, CSS and JavaScript to make my personal site\n\nVisit it here: www.Hridhaan.me\n\n*Fun Fact I got this domain with GitHub Pro (Student Developer Pack)\nand then i maintained the same domain and renewed from my grants from Hack Club :)",
+    "story": "Built with plain HTML, CSS and JavaScript. No framework, no build step — open index.html and it runs.\n\n/achievements, /astrophotography, /blog, /links. Home shows every home section; the section routes show only theirs. go() in js/main.js fades the view out (150 ms), swaps, jumps to the top and fades back in (250 ms). Back and forward work through popstate. No fade with reduced motion.\n\n) and a canvas starfield that only runs on that page and pauses when the tab is hidden. Gallery thumbnails are local WebP files; the lightbox opens the CDN originals.\n\nHack Club CDN, which allows cross-origin fetches) once the book scrolls near. Two-page spreads on wide screens, single pages on phones.\n\nDrive preview only loads when opened.",
     "impact": [],
     "date": "2026-01-02",
     "status": "completed",
@@ -230,6 +230,7 @@
       "CSS",
       "JavaScript"
     ],
+    "skills": [],
     "tags": [
       "social",
       "open-source",
@@ -246,8 +247,7 @@
       "https://cdn.hackclub.com/019e8ce2-dd5e-7718-8588-1ad437b83aa6/screenshot_2026-06-03_151728.png",
       "https://cdn.hackclub.com/019e8ce2-df31-7cd2-a6f2-0aacc51ef826/screenshot_2026-06-03_151736.png",
       "https://cdn.hackclub.com/019e8ce2-e0f4-776f-aeb8-23bc372cb367/screenshot_2026-06-03_151745.png"
-    ],
-    "skills": []
+    ]
   },
   {
     "id": "hack-yap",
