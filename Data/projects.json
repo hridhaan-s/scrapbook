@@ -560,6 +560,7 @@
     "github": "https://github.com/hackclub/3am-ysws",
     "live": "https://3am.hackclub.com",
     "featured": true,
+    "pinned": true,
     "coverImage": "uploads/3am-ysws/mxfubegh-live-site.webp",
     "technologies": [
       "HTML",
