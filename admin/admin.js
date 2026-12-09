@@ -9,7 +9,7 @@ const VAULT_KEY = "scrapbook-admin-vault";
 const WAIT_KEY = "scrapbook-admin-wait";
 const PBKDF2_ROUNDS = 600000;
 const IDLE_LOCK_MS = 30 * 60 * 1000;
-const FIELD_ORDER = ["id", "title", "slug", "description", "story", "impact", "date", "status", "type", "github", "live", "featured", "coverImage", "technologies", "skills", "tags", "gallery", "hackatime", "hackatimeSeconds"];
+const FIELD_ORDER = ["id", "title", "slug", "description", "story", "impact", "date", "status", "type", "github", "live", "featured", "pinned", "coverImage", "technologies", "skills", "tags", "gallery", "hackatime", "hackatimeSeconds"];
 
 const $ = (id) => document.getElementById(id);
 const db = { projects: [], drafts: { watchSince: "", drafts: [], ignored: [] }, repos: [], hack: [], languages: {} };
@@ -399,6 +399,15 @@ function fillOptions() {
   });
 }
 
+const PIN_MAX = 8;
+
+function pinCount() {
+  const f = $("entryForm").elements;
+  const others = db.projects.filter((p) => p.pinned && p.slug !== ed.origSlug).length;
+  const n = others + (f.pinned.checked ? 1 : 0);
+  $("pinCount").textContent = n > PIN_MAX ? `${n} pinned, only the newest ${PIN_MAX} show` : `${n} of ${PIN_MAX} pinned`;
+}
+
 function openEditor(entry, source) {
   ed.entry = JSON.parse(JSON.stringify(entry));
   ed.origSlug = source === "new" || source === "repo" ? null : entry.slug;
@@ -420,6 +429,8 @@ function openEditor(entry, source) {
   f.type.value = entry.type || "";
   f.status.value = entry.status || "active";
   f.featured.checked = !!entry.featured;
+  f.pinned.checked = !!entry.pinned;
+  pinCount();
   f.description.value = entry.description || "";
   f.story.value = entry.story || "";
   f.impact.value = (entry.impact || []).join("\n");
@@ -532,6 +543,7 @@ function collect() {
     github: f.github.value.trim(),
     live: f.live.value.trim(),
     featured: f.featured.checked,
+    ...(f.pinned.checked ? { pinned: true } : {}),
     coverImage: f.coverImage.value.trim(),
     technologies: ed.lists.technologies.slice(),
     skills: ed.lists.skills.slice(),
@@ -1089,7 +1101,8 @@ function bind() {
     markDirty();
   });
   formEl.addEventListener("change", (e) => {
-    if (e.target.matches("input[type=checkbox][name=featured], select")) markDirty();
+    if (e.target.matches("input[type=checkbox][name=featured], input[type=checkbox][name=pinned], select")) markDirty();
+    if (e.target.matches("input[type=checkbox][name=pinned]")) pinCount();
   });
   formEl.addEventListener("submit", (e) => e.preventDefault());
 

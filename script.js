@@ -36,7 +36,8 @@ function card(p) {
 }
 
 function pinned() {
-  const picks = projects.filter((p) => p.featured || p.type === "flagship").sort((a, b) => b._date - a._date).slice(0, 4);
+  const pins = projects.filter((p) => p.pinned);
+  const picks = (pins.length ? pins : projects.filter((p) => p.featured || p.type === "flagship")).sort((a, b) => b._date - a._date).slice(0, pins.length ? 8 : 4);
   $("pinnedGrid").innerHTML = picks.map(card).join("");
   if (!picks.length) $("pinned").hidden = true;
 }
