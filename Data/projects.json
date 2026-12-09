@@ -521,6 +521,10 @@
       "JavaScript",
       "APIs"
     ],
+    "skills": [
+      "Cyber Security",
+      "Geolocation Mapping"
+    ],
     "tags": [
       "cybersecurity",
       "travel",
@@ -532,10 +536,10 @@
     "gallery": [
       "https://cdn.hackclub.com/019ed1b3-426f-730f-aa91-d07d2948877e/screenshot_2026-06-17_000000.png"
     ],
-    "skills": [
-      "Cyber Security",
-      "Geolocation Mapping"
-    ]
+    "hackatime": [
+      "scam-shield"
+    ],
+    "hackatimeSeconds": 18537
   },
   {
     "id": "3am-ysws",
