@@ -92,7 +92,7 @@
     "type": "web-app",
     "github": "https://github.com/hridhaan-s/mach",
     "live": "",
-    "featured": false,
+    "featured": true,
     "coverImage": "uploads/mach/mxfsu3ds-readme-1.webp",
     "technologies": [
       "Kotlin"
