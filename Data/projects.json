@@ -85,7 +85,7 @@
     "title": "Mach",
     "slug": "mach",
     "description": "Flight HUD app for the Lifelong LLCDRR01 Wi-Fi drone",
-    "story": "",
+    "story": "The other day I was flying my drone and wondered what it was actually sending to my phone. So I watched the traffic from my laptop with Wireshark and Nmap, and worked out how the drone talks to its stock app, Nabhyan. Nabhyan is a decent app for beginners, but I wanted more out of my drone and to test-pilot it up to its limits.\n\nMach is the app I built for that. It puts a cockpit-style heads-up display on top of the live feed, with real altitude, battery levels and an idea of how much flying time you have left. The drone was already sending all of this to the phone. The original app just never showed it to you.\n\nDownload the latest APK for Android 10 or newer. Your phone will ask you to allow installs from your browser the first time.\n\nThe drone streams 720p H.264 over its own Wi-Fi network. Mach decodes that stream directly and draws the HUD over it. At the top you get the link quality (resolution, frame rate, bitrate and packet loss), the time, the drone battery, the remote's battery and an estimate of the minutes left. That estimate comes from how fast the battery has been dropping during this flight, and it keeps 15% in reserve so \"0 min\" still means you can land. I wanted the app to push you toward landing safely, not run the battery flat in the air.\n\nOn the left is the altitude card. It shows height in metres or feet, the climb rate and a small chart of the last minute. A tape on the right edge shows the same height with your limit marked in orange. You pick the limit in settings (10, 15, 20 or 30 m). When you get close to it the number turns orange, and over it a warning appears at the top. Mach also talks to you while you fly, so you don't have to look down at the phone. It notices on its own when you take off and when you land, and says so. It calls out your height every 5 m on the way up and warns you before you reach the limit. It also tells you when the battery hits 50, 30, 20 and 10 percent and when about two minutes of flying are left. When you land you hear how long the flight was and how high you went. Lost signal, the drone flying itself home, and starting or stopping a recording all get a callout too, and the urgent ones vibrate the phone as well.\n\nRecording saves the drone's H.264 stream straight into an MP4 without re-encoding it, so you get exactly what the camera sent. Photos are grabbed from the feed and lightly sharpened and color corrected if Enhance is on. The photo and record buttons on the physical remote work too. Everything lands in Pictures/Mach and Movies/Mach, and there's a gallery inside the app for looking back at it.",
     "impact": [],
     "date": "2026-12-02",
     "status": "active",
@@ -93,6 +93,7 @@
     "github": "https://github.com/hridhaan-s/mach",
     "live": "",
     "featured": true,
+    "pinned": true,
     "coverImage": "uploads/mach/mxfsu3ds-readme-1.webp",
     "technologies": [
       "Kotlin"
