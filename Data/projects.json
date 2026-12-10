@@ -11,7 +11,7 @@
     "type": "cybersecurity",
     "github": "https://github.com/hridhaan-s/ctf-ysws",
     "live": "https://ctf-ysws.vercel.app",
-    "featured": false,
+    "featured": true,
     "pinned": true,
     "coverImage": "uploads/ctf-ysws/mxhmd96o-live-site.webp",
     "technologies": [
