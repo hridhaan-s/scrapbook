@@ -1,5 +1,33 @@
 [
   {
+    "id": "ctf-ysws",
+    "title": "Ctf YSWS",
+    "slug": "ctf-ysws",
+    "description": "You build a CTF challenge, we ship you a prize. Your challenge then lives in the library forever, so other Hack Clubbers can practise on it whenever they want.",
+    "story": "Hack Club CTF used to be a one-weekend thing. Now it's a YSWS (You Ship, We Ship).\n\nYou build a CTF challenge, we ship you a prize. Your challenge then lives in the library forever, so other Hack Clubbers can practise on it whenever they want.\n\nStuck on a challenge or want to show off a solve? Come to #ctf on the Hack Club Slack.",
+    "impact": [],
+    "date": "2026-12-10",
+    "status": "active",
+    "type": "cybersecurity",
+    "github": "https://github.com/hridhaan-s/ctf-ysws",
+    "live": "https://ctf-ysws.vercel.app",
+    "featured": false,
+    "pinned": true,
+    "coverImage": "uploads/ctf-ysws/mxhmd96o-live-site.webp",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "skills": [
+      "linux"
+    ],
+    "tags": [
+      "cybersecurity"
+    ],
+    "gallery": []
+  },
+  {
     "id": "spy-on-the-gappies",
     "title": "SpyonHQ",
     "slug": "spy-on-the-gappies",
