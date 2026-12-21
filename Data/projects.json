@@ -12,7 +12,7 @@
     "github": "https://github.com/hridhaan-s/hacky-holidays-v2",
     "live": "https://hacky-holidays-v2.vercel.app",
     "featured": false,
-    "coverImage": "https://opengraph.githubassets.com/1/hridhaan-s/hacky-holidays-v2",
+    "coverImage": "uploads/hacky-holidays-v2/mxxf7j87-live-site.webp",
     "technologies": [
       "HTML",
       "CSS",
@@ -25,7 +25,8 @@
       "hardware"
     ],
     "gallery": [
-      "uploads/hacky-holidays-v2/mxxf6es7-live-site.webp"
+      "uploads/hacky-holidays-v2/mxxf6es7-live-site.webp",
+      "uploads/hacky-holidays-v2/mxxf7k1y-live-site.webp"
     ]
   },
   {
