@@ -1,5 +1,34 @@
 [
   {
+    "id": "hacky-holidays-v2",
+    "title": "Hacky Holidays V2",
+    "slug": "hacky-holidays-v2",
+    "description": "The site for Hacky Holidays v2, a Hack Club program where you design a holiday PCB and get a grant to build it.",
+    "story": "The site for Hacky Holidays v2, a Hack Club program where you design a holiday PCB and get a grant to build it.\n\nYou pick a holiday, design a board for it, and track your time with Lapse or a build journal. Every tracked hour is worth $5 of grant money for getting the board made: PCBs, parts and shipping. Submissions close January 6th.\n\nLive at https://hacky-holidays-v2.vercel.app\n\nIt's plain HTML, CSS and JS. No build step, no framework, no backend.",
+    "impact": [],
+    "date": "2026-12-20",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/hacky-holidays-v2",
+    "live": "https://hacky-holidays-v2.vercel.app",
+    "featured": false,
+    "coverImage": "https://opengraph.githubassets.com/1/hridhaan-s/hacky-holidays-v2",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "skills": [],
+    "tags": [
+      "hack-club",
+      "hardware"
+    ],
+    "gallery": [
+      "uploads/hacky-holidays-v2/mxxf6es7-live-site.webp"
+    ]
+  },
+  {
     "id": "ctf-ysws",
     "title": "Ctf YSWS",
     "slug": "ctf-ysws",
