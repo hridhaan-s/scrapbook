@@ -1,5 +1,30 @@
 [
   {
+    "id": "vayu-flight",
+    "title": "Vayu Flight",
+    "slug": "vayu-flight",
+    "description": "Fighter flight simulator in the browser: real-world satellite terrain, 6-DOF physics, ATC radio. Fan-made.",
+    "story": "VAYU is a fighter jet flight simulator that runs in a web browser. You fly one of nine jets (Su-30MKI, Rafale, Tejas Mk 1, Mirage 2000, MiG-29UPG, MiG-21 Bison, Jaguar, MiG-27, and the AMCA, which is a concept that has not flown yet) or the LCH Prachand attack helicopter over the real Earth, drawn from satellite photos and real ground heights, and you can take off and land at about 6,400 real airports. On top of free flying there are dogfights against computer pilots, scrambles, emergencies, scripted missions and a test pilot mode where you change the aircraft and see what happens. It also has a flight academy with five lessons and a time trial through 14 gates, both on made-up terrain that works offline.\n\nPlay it at https://vayu-flight.vercel.app. It works with a keyboard and mouse, a gamepad, and by touch on tablets and phones.\n\nMade by Hridhaan Sahay. Open source under the MIT licence.\n\nFan-made. Not affiliated with the Indian Air Force.\n\nFor entertainment. Not for flight training or navigation.\n\nOn the menu, pick a mode on the left, then an aircraft, an air base, the time of day and the clouds. Press Fly now or Enter. World map lets you start at any airport or map point instead.",
+    "impact": [],
+    "date": "2026-12-29",
+    "status": "active",
+    "type": "web-app",
+    "github": "https://github.com/hridhaan-s/vayu-flight",
+    "live": "https://vayu-flight.vercel.app",
+    "featured": false,
+    "coverImage": "uploads/vayu-flight/mya1bg2k-live-site.webp",
+    "technologies": [
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "Python",
+      "Shell"
+    ],
+    "skills": [],
+    "tags": [],
+    "gallery": []
+  },
+  {
     "id": "hacky-holidays-v2",
     "title": "Hacky Holidays V2",
     "slug": "hacky-holidays-v2",
