@@ -173,6 +173,32 @@ kbd {
 
 .brand:hover { color: var(--heading); }
 
+.head-actions { display: flex; align-items: center; gap: var(--s2); }
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--heading);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color .15s ease;
+}
+
+.back-home .arrow { color: var(--link); transition: transform .15s ease; }
+.back-home:hover { color: var(--heading); border-color: var(--link); }
+.back-home:hover .arrow { transform: translateX(-3px); }
+
+@media (max-width: 440px) {
+  .back-home .long { display: none; }
+}
+
 #themeToggle {
   display: grid;
   place-items: center;

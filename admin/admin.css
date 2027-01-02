@@ -179,6 +179,10 @@ code {
 }
 
 .tabs button {
+  appearance: none;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
   padding: 12px 18px;
   font-family: var(--font);
   font-size: 12px;
@@ -845,4 +849,38 @@ code {
   color: var(--muted);
   font-size: 13px;
   line-height: 1.45;
+}
+
+.row.rec {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.record-form {
+  max-width: 760px;
+}
+
+.advisory-row {
+  display: flex;
+  gap: 8px;
+}
+
+.advisory-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.advisory-row .btn {
+  white-space: nowrap;
+}
+
+.back-link {
+  appearance: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+}
+
+.back-link:hover {
+  color: var(--heading);
 }

@@ -228,6 +228,7 @@ async function loadAll() {
       .then((r) => r.json())
       .then((j) => (j.data && j.data.projects) || [])
       .catch(() => []),
+    loadRecords(),
   ]);
   db.projects = projects;
   db.drafts = { watchSince: drafts.watchSince || "", drafts: drafts.drafts || [], ignored: drafts.ignored || [] };
@@ -244,6 +245,7 @@ function renderDash() {
   $("countPublished").textContent = counts.published;
   $("countOlder").textContent = counts.older || "";
   $("countHidden").textContent = counts.hidden || "";
+  countRecords();
   document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === ui.tab));
   $("greeting").textContent = counts.inbox
     ? `${counts.inbox} new repo${counts.inbox === 1 ? "" : "s"} waiting to be written up ↓`
@@ -255,7 +257,9 @@ function renderDash() {
   const match = (...xs) => !q || xs.join(" ").toLowerCase().includes(q);
   let html = "";
 
-  if (ui.tab === "inbox" || ui.tab === "older" || ui.tab === "hidden") {
+  if (isRecordTab(ui.tab)) {
+    html = recordRows(ui.tab, match);
+  } else if (ui.tab === "inbox" || ui.tab === "older" || ui.tab === "hidden") {
     const list = s[ui.tab].filter((r) => match(r.name, r.description));
     html = list
       .map(
@@ -386,6 +390,7 @@ function show(view) {
   $("gate").hidden = view !== "gate";
   $("dash").hidden = view !== "dash";
   $("editor").hidden = view !== "editor";
+  $("recordEditor").hidden = view !== "recordEditor";
   $("signOut").hidden = view === "gate";
   window.scrollTo(0, 0);
 }
@@ -1057,7 +1062,7 @@ function bind() {
   });
 
   $("refreshBtn").addEventListener("click", () => loadAll().then(() => toast("Up to date.")));
-  $("newBtn").addEventListener("click", () => openEditor(blankEntry(), "new"));
+  $("newBtn").addEventListener("click", () => (isRecordTab(ui.tab) ? openRecord(ui.tab, null) : openEditor(blankEntry(), "new")));
 
   $("list").addEventListener("click", async (e) => {
     const b = e.target.closest("button[data-act]");
@@ -1228,7 +1233,7 @@ function gate(message) {
 
 function lock(message) {
   if (!$("gate").hidden) return;
-  lastView = !$("editor").hidden ? "editor" : "dash";
+  lastView = !$("editor").hidden ? "editor" : !$("recordEditor").hidden ? "recordEditor" : "dash";
   token = "";
   gate(message);
 }

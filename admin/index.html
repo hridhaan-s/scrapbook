@@ -96,6 +96,8 @@
           <button type="button" role="tab" data-tab="published">Published <i id="countPublished"></i></button>
           <button type="button" role="tab" data-tab="older">Older repos <i id="countOlder"></i></button>
           <button type="button" role="tab" data-tab="hidden">Hidden <i id="countHidden"></i></button>
+          <button type="button" role="tab" data-tab="security">Security <i id="countSecurity"></i></button>
+          <button type="button" role="tab" data-tab="openSource">Open source <i id="countOpenSource"></i></button>
         </div>
 
         <label class="search admin-search">
@@ -243,10 +245,48 @@
           </aside>
         </form>
       </section>
+
+      <section class="editor" id="recordEditor" hidden>
+        <div class="editor-bar">
+          <button type="button" class="back-link" id="closeRecord">← back to the desk</button>
+          <div class="editor-state" id="recState"></div>
+          <div class="editor-actions">
+            <button type="button" class="btn btn-ghost danger" id="recDelete">Delete</button>
+            <button type="button" class="btn btn-ink" id="recSave">Publish</button>
+          </div>
+        </div>
+
+        <form id="recordForm" class="editor-main record-form" novalidate>
+          <p class="prose-sm" data-for="security">Saving goes public straight away. Only add security findings that are already published.</p>
+          <p class="prose-sm" data-for="openSource">This is one row in the table on hridhaan.me. The full write-up lives in its scrapbook entry.</p>
+          <div class="field" id="advisoryPull" data-for="security">
+            <span>GitHub advisory link <em>fills in the form, and only works once it is public</em></span>
+            <div class="advisory-row">
+              <input id="advisoryUrl" type="url" placeholder="https://github.com/…/security/advisories/GHSA-…" aria-label="GitHub advisory link">
+              <button type="button" class="btn" id="advisoryBtn">Fill from advisory</button>
+            </div>
+          </div>
+          <label class="field"><span>Title</span><input name="title" required></label>
+          <div class="field-row">
+            <label class="field"><span>Project</span><input name="project" required></label>
+            <label class="field"><span id="recResultLabel">Result</span><input name="result" required></label>
+          </div>
+          <label class="field" data-for="openSource"><span>Opens this scrapbook entry</span><select name="scrapbook"></select></label>
+          <div class="field-row" data-for="security">
+            <label class="field"><span>Slug <em>the page URL</em></span><input name="slug" required pattern="[a-z0-9-]+"></label>
+            <label class="field"><span>Date <em>optional</em></span><input name="date" type="date"></label>
+          </div>
+          <label class="field" data-for="security"><span>One-line summary <em>shows when the link is shared</em></span><textarea name="summary" rows="2" required></textarea></label>
+          <label class="field" data-for="security"><span>Facts <em>one per line, like “Fixed in: 2.1.0”</em></span><textarea name="facts" rows="6"></textarea></label>
+          <label class="field" data-for="security"><span>Details <em>blank line = new paragraph, ## heading, - list, `code`</em></span><textarea name="details" rows="14"></textarea></label>
+          <label class="field" data-for="security"><span>Links <em>one per line, like “Pull request | https://…”</em></span><textarea name="links" rows="3" spellcheck="false"></textarea></label>
+        </form>
+      </section>
     </main>
   </div>
 
   <div class="toast" id="toast" role="status"></div>
   <script src="/admin/admin.js"></script>
+  <script src="/admin/records.js"></script>
 </body>
 </html>

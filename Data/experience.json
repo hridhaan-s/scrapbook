@@ -1,0 +1,82 @@
+{
+  "security": [
+    {
+      "slug": "fireshare-private-video-ids",
+      "title": "Missing authorization exposes private video IDs",
+      "project": "Fireshare",
+      "date": "2027-01-01",
+      "result": "Moderate",
+      "summary": "Any signed-in account could read the IDs of other people's private videos through one API endpoint.",
+      "facts": [
+        [
+          "Advisory",
+          "GHSA-vgpj-g659-9xv8"
+        ],
+        [
+          "CVE",
+          "Requested"
+        ],
+        [
+          "Weakness",
+          "CWE-862, missing authorization"
+        ],
+        [
+          "CVSS",
+          "5.3"
+        ],
+        [
+          "Affected",
+          "1.8.0 to 2.0.4"
+        ],
+        [
+          "Fixed in",
+          "2.1.0"
+        ]
+      ],
+      "details": "## What was wrong\n\nThe endpoint `GET /api/folder-suggestions` only checked that you were signed in. Its response listed the ID of every video in each folder with a pending game suggestion, private videos included.\n\nIn Fireshare a private video is link-only, so its ID is its link. An account with no permissions at all could read those IDs and then open the videos, even though every normal listing hid them.\n\n## When it applied\n\n- Game suggestions were on, which is the default.\n- Someone had run a game scan and a folder suggestion was still pending.\n- The attacker had any account on that server.\n\n## The fix\n\nThe route that dismisses a suggestion already needed the `manage_games` permission. I suggested the same check on the route that reads the list. It was fixed in Fireshare 2.1.0.\n\n## How I tested it\n\nOnly on my own local copy, in a container with no network access, using test videos. I reported it privately and it was published after the fix.",
+      "links": [
+        [
+          "Read the advisory",
+          "https://github.com/fireshare-app/fireshare/security/advisories/GHSA-vgpj-g659-9xv8"
+        ]
+      ]
+    }
+  ],
+  "openSource": [
+    {
+      "slug": "ysws-platform",
+      "title": "YSWS Platform redesign",
+      "project": "Hack Club",
+      "result": "3 PRs merged",
+      "scrapbook": "ysws-catalog"
+    },
+    {
+      "slug": "keeb-rewards-shop",
+      "title": "Rewards shop for Keeb",
+      "project": "Hack Club",
+      "result": "Merged",
+      "scrapbook": "keeb-rewards-store"
+    },
+    {
+      "slug": "help-center",
+      "title": "Help Center improvements",
+      "project": "Hack Club",
+      "result": "Merged",
+      "scrapbook": "hack-club-help-contribution"
+    },
+    {
+      "slug": "twilara-club-lead",
+      "title": "Club Lead",
+      "project": "Twilara",
+      "result": "Community",
+      "scrapbook": ""
+    },
+    {
+      "slug": "hackathons",
+      "title": "Hackathons",
+      "project": "Various",
+      "result": "Community",
+      "scrapbook": ""
+    }
+  ]
+}
